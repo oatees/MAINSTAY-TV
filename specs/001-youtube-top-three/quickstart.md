@@ -72,5 +72,7 @@ contains exactly three unique positions, all required rights and approval detail
 and one consistent publication outcome. Confirm that an unresolved attempt cannot
 be silently marked published or retried as a second upload.
 
-The current repository has no implemented feature or test command; no shell
-commands are provided until implementation defines one.
+The YouTube Top 3 feature is implemented via `.kiro/hooks/weekly-youtube-top3.json`,
+the `weekly_top3_*` tables in `agent/init-db.sql`, `.kiro/steering/mainstay-agent.md`,
+and `agent/README.md`. There is no automated test command; validation is manual per
+the scenarios above.

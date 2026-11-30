@@ -142,4 +142,4 @@ policy review and approved scope.
 
 ## Phase 6: Convergence
 
-- [ ] T010 Update the stale implementation-status note in specs/001-youtube-top-three/quickstart.md (line 75) that states the repository has no implemented feature or test command so it reflects that the YouTube Top 3 feature is implemented (hook, schema, steering, README) while no automated test command exists (partial)
+- [X] T010 Update the stale implementation-status note in `specs/001-youtube-top-three/quickstart.md` (line 75) that states the repository has no implemented feature or test command so it reflects that the YouTube Top 3 feature is implemented (hook, schema, steering, README) while no automated test command exists (partial)
