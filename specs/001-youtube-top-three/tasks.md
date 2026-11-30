@@ -139,3 +139,7 @@ policy review and approved scope.
 - [X] T007 Create the missing user-triggered weekly YouTube Top 3 workflow in `.kiro/hooks/weekly-youtube-top3.json` with three distinct ordered tracks, rights confirmations, explicit approval gate, and unresolved-retry handling per US1/AC1 (missing)
 - [X] T008 Update `.kiro/steering/mainstay-agent.md` to remove the engagement-based ranking statement that conflicts with FR-002 and add the YouTube Top 3 scope and safety rules per FR-002 (contradicts)
 - [X] T009 Document the YouTube-only weekly Top 3 workflow, entry point, and unresolved retry rule in `agent/README.md` per FR-006 (missing)
+
+## Phase 6: Convergence
+
+- [ ] T010 Update the stale implementation-status note in specs/001-youtube-top-three/quickstart.md (line 75) that states the repository has no implemented feature or test command so it reflects that the YouTube Top 3 feature is implemented (hook, schema, steering, README) while no automated test command exists (partial)
