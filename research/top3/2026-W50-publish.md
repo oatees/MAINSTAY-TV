@@ -14,11 +14,15 @@ either wait for the channel or swap that line for a track list.
 | Asset | Path |
 |---|---|
 | Video (16:9, 1:26) | `Content-data/top3/2026-W50/top3-2026-W50.mp4` |
+| Video vertical (9:16, 1:26, 1080×1920) | `Content-data/top3/2026-W50/top3-2026-W50-vertical.mp4` |
 | Thumbnail (1280×720) | `brand/graphics/yt-top3-2026-W50.png` |
 
-The video is 16:9. TikTok, Reels and Status are 9:16 surfaces, so it will
-letterbox. A native vertical cut can be built on request; TikTok also prefers
-under 60s, this cut is 1:26.
+The main cut is 16:9, letterboxed on TikTok/Reels/Shorts. Use the native
+1080×1920 cut (`top3-2026-W50-vertical.mp4`, built with
+`tools/make_top3_vertical.py`) on those surfaces instead: blurred full-frame
+background, the excerpt centred, title above and handle below. Both cuts are
+1:26; TikTok prefers under 60s, so trim #3 to ~12s and #2 to ~15s, keeping
+Jollof at ~25s.
 
 ## Accounts
 
@@ -56,9 +60,8 @@ Which one you running back first?
 #SAHipHop #MainStayTop3 #SouthAfricanMusic #HipHopTikTok
 ```
 
-Steps: upload the video → paste caption → pick a cover frame → post. Links in
-TikTok captions are not clickable, so the track list carries the context. For a
-sub-60s TikTok cut, trim #3 to ~12s and #2 to ~15s, keep Jollof at ~25s.
+Steps: upload the vertical cut → paste caption → pick a cover frame → post. Links
+in TikTok captions are not clickable, so the track list carries the context.
 
 ## Instagram — @mainstaytv (Reel)
 
@@ -79,7 +82,8 @@ New Top 3 every week. Follow @mainstaytv.
 #SAHipHop #MainStayTop3 #SouthAfricanMusic #HipHop #MusicDiscovery
 ```
 
-Steps: Create → Reel → upload → paste caption → cover from frame → share to feed.
+Steps: Create → Reel → upload the vertical cut → paste caption → cover from
+frame → share to feed.
 
 ## WhatsApp channel
 
