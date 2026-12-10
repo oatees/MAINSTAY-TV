@@ -1,8 +1,13 @@
 # Quickstart: Validate YouTube-First Weekly Top 3
 
-This is a manual acceptance guide for the planned agent workflow. The repository
+This is a manual acceptance guide for the agent workflow. The repository
 does not currently provide a product test runner or an automated YouTube integration.
 Do not use uncleared media or publish a test video publicly.
+
+**Live channel:** MainStay TV — https://www.youtube.com/@mainstaytv
+(`UCIkNo1mgvYIamIsy4ALP9sQ`), handle `@mainstaytv` (`@mainstay` was unavailable).
+Upload default is Private; playlists: Top 3, Artists. See
+`brand/youtube/channel-setup.md` for the full setup record.
 
 ## Prerequisites
 
@@ -10,9 +15,10 @@ Do not use uncleared media or publish a test video publicly.
 - A test package with three editor-selected, non-duplicate tracks.
 - A finished test video and thumbnail for which the editor has confirmed publication
   rights.
-- Access to the intended YouTube channel. For end-to-end upload validation, use a
-  controlled test channel and keep the test upload private; do not test with a
-  public release.
+- Access to the intended YouTube channel. The production channel is **MainStay
+  TV** (`youtube.com/@mainstay`), a Brand Account separate from the editor's
+  personal channel. For end-to-end upload validation, use a controlled test
+  channel and keep the test upload private; do not test with a public release.
 - No Spotify Platform access, Spotify Content, or Spotify-derived ranking data.
 
 ## Validation scenarios
