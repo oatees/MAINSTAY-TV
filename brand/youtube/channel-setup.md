@@ -54,7 +54,7 @@ phone, desktop and TV crops.
 
 ## Checklist
 
-- [ ] Google identity re-verification completed by the editor (confirm explicitly — creation succeeded)
+- [X] Google identity re-verification completed by the editor (confirm explicitly — creation succeeded)
 - [X] Brand Account channel created: MainStay TV (`UCIkNo1mgvYIamIsy4ALP9sQ`)
 - [X] Handle set: @mainstaytv (planned @mainstay was taken)
 - [X] Avatar uploaded (`yt-avatar.png`)

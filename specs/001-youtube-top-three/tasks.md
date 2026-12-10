@@ -143,3 +143,13 @@ policy review and approved scope.
 ## Phase 6: Convergence
 
 - [X] T010 Update the stale implementation-status note in `specs/001-youtube-top-three/quickstart.md` (line 75) that states the repository has no implemented feature or test command so it reflects that the YouTube Top 3 feature is implemented (hook, schema, steering, README) while no automated test command exists (partial)
+
+## Phase 7: Convergence
+
+- [ ] T011 Enforce that `weekly_top3_packages` cannot reach `approved` or any later status without a non-empty `video_ref`, `title`, `description`, and `thumbnail_ref` in `agent/init-db.sql` per FR-003 (partial)
+- [ ] T012 Enforce exactly three `weekly_top3_tracks` rows per package before the package can be approved, keeping the unique position rule limited to 1, 2, and 3, in `agent/init-db.sql` per FR-001 (partial)
+- [ ] T013 Require `rights_confirmed_by` and `rights_confirmed_at` on every track entry before its package can be approved in `agent/init-db.sql` per FR-004 (partial)
+- [ ] T014 Require confirmed `weekly_top3_clearances` records for the finished video, the thumbnail, and every included media reference before a package can be approved in `agent/init-db.sql` per FR-004 (partial)
+- [ ] T015 Require `approved_by` and `approved_at` whenever a package is `approved`, `publishing`, or `published` in `agent/init-db.sql` per FR-005 (partial)
+- [ ] T016 Restrict `youtube_publication_attempts` inserts to packages in `approved` or `publishing` so an attempt cannot be opened for a draft, rejected, or unresolved package in `agent/init-db.sql` per plan: storage decision (partial)
+- [ ] T017 Validate that `weekly_top3_packages.video_ref` refers to an existing project asset, for example by referencing `assets.filepath` or a trigger, before approval in `agent/init-db.sql` per data-model: video asset reference (partial)

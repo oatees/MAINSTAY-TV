@@ -9,7 +9,8 @@ not a YouTube API specification.
 - Approved weekly package containing exactly three editor-selected track entries.
 - Finished video, title, description, thumbnail, and confirmed publication rights
   for every included work and media item.
-- Editor's authenticated YouTube session and confirmation of the intended channel.
+- Editor's authenticated YouTube session and confirmation of the intended channel
+  (**MainStay TV**, `youtube.com/@mainstay`).
 
 ## Preconditions
 
@@ -46,7 +47,9 @@ not a YouTube API specification.
 
 - Never store account passwords or expose private account credentials in package
   records, notes, reports, or screenshots.
-- Stop if the signed-in channel is not the intended MainStay TV channel.
+- Stop if the signed-in channel is not the intended MainStay TV channel. The
+  editor's personal channel and every other channel are out of scope, even when
+  they are signed in to the same Google account.
 - Do not mark an attempt `published` based only on initiating upload or seeing a
   progress indicator.
 - For an unresolved attempt, check the channel's recent videos before retrying.

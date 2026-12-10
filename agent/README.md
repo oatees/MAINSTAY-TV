@@ -6,7 +6,8 @@ is part of the programming, while the editorial identity can also cover other
 stories, media, and moments that fit MainStay's point of view.
 
 ## What it is now
-- One account, several surfaces: TikTok, Instagram, WhatsApp.
+- One account, several surfaces: TikTok, Instagram, WhatsApp, and YouTube
+  (MainStay TV, weekly Top 3).
 - One voice across those surfaces — captions read like the channel, not like
   a template with a handle pasted in.
 - One weekly music ritual: the Top-3, an editorial pick of the tracks and
@@ -60,6 +61,10 @@ YouTube only. The workflow is user-triggered via
 (`weekly_top3_packages`, `weekly_top3_tracks`, `weekly_top3_clearances`,
 `youtube_publication_attempts`).
 
+Candidate picks that are not yet a package are tracked in
+`research/top3_candidates.md`. A candidate only becomes a package once three tracks
+are chosen, rights are confirmed, and the workflow runs.
+
 Requirements:
 - Exactly three distinct, ordered, editor-selected tracks with non-Spotify
   editorial sources.
@@ -81,6 +86,11 @@ Requirements:
 | TikTok | @mainstay |
 | Instagram | @mainstay |
 | WhatsApp | MainStay channel |
+| YouTube | @mainstay — MainStay TV |
+
+The YouTube channel is a Brand Account under the editor's Google account, kept
+separate from their personal channel. Channel copy, art and setup checklist:
+`brand/youtube/channel-setup.md`.
 
 Automation for each surface is Playwright (browser) when a surface allows it;
 when a surface blocks automation, the agent outputs a manual guide with a

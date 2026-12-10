@@ -6,6 +6,11 @@ research/**/contact_*.jpg
 research/canva_candidates/
 research/**/banner.png
 
+# Local SQLite database (generated from agent/init-db.sql)
+agent/*.db
+agent/*.db-wal
+agent/*.db-shm
+
 # Python
 __pycache__/
 *.pyc

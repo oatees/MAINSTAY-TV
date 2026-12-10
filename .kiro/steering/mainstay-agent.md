@@ -17,6 +17,11 @@ MainStay is an entertainment and culture curation channel — an editorial ident
 | TikTok | @mainstay | Video content |
 | Instagram | @mainstay | Reels, Stories, Posts |
 | WhatsApp | MainStay channel | Broadcast Channel |
+| YouTube | @mainstay (MainStay TV) | Weekly Top 3 video |
+
+The YouTube channel is a Brand Account named **MainStay TV**; setup record and
+channel copy live in `brand/youtube/channel-setup.md`. It is not the editor's
+personal channel.
 
 ## Current Artist Roster
 - **Delah Dube** — singer/songwriter (track: "Songbird Interlude")

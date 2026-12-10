@@ -1,0 +1,127 @@
+# Top 3 — Week 50 — publish & post kit
+
+Package `2026-W50-top3` is **approved** (oatees (@mainstay), 2026-12-10). All
+clearances confirmed. Public posting is done by the editor — the agent prepares
+copy and assets, it does not log in or publish unattended.
+
+**YouTube publish is currently blocked**: the MainStay TV channel is still at
+Google's "Verify it's you" step in `studio.youtube.com`. Everything else in this
+kit can go out without it, but the WhatsApp message wants the YouTube link, so
+either wait for the channel or swap that line for a track list.
+
+## Assets
+
+| Asset | Path |
+|---|---|
+| Video (16:9, 1:26) | `Content-data/top3/2026-W50/top3-2026-W50.mp4` |
+| Thumbnail (1280×720) | `brand/graphics/yt-top3-2026-W50.png` |
+
+The video is 16:9. TikTok, Reels and Status are 9:16 surfaces, so it will
+letterbox. A native vertical cut can be built on request; TikTok also prefers
+under 60s, this cut is 1:26.
+
+## Accounts
+
+| Platform | Account |
+|---|---|
+| YouTube | MainStay TV (Brand Account) — blocked at verification |
+| TikTok | https://www.tiktok.com/@mainstaytv267 |
+| Instagram | https://www.instagram.com/mainstaytv/ |
+| WhatsApp channel | https://whatsapp.com/channel/0029Vb6nwGOATRStcXTDpb2B |
+
+Live handles are `@mainstaytv` (IG) and `@mainstaytv267` (TikTok); the brand kit's
+`@mainstay` is the YouTube handle. Captions below use the live handles.
+
+## YouTube (package destination)
+
+1. Upload `top3-2026-W50.mp4` to the MainStay TV channel *(blocked until verification)*.
+2. Title: `Top 3 SA Hip-Hop This Week: Jollof, 4Sho, GIMBA | MainStay`
+3. Description: copy from `research/top3/2026-W50.md`.
+4. Thumbnail: `yt-top3-2026-W50.png`.
+5. Publish, then record the video URL against the package (status → `published`).
+
+## TikTok — @mainstaytv267
+
+**Caption**
+
+```
+Three SA hip-hop videos that ran this week. No algorithm, just the desk.
+
+3. GIMBA - Hurricane Dan Fischer
+2. 4Sho - Flow Jones Jr. ft. Yung Tyran
+1. Jollof - G-TECH 2bit, Priddy Ugly, Giftinperson & Roiii
+
+Which one you running back first?
+
+#SAHipHop #MainStayTop3 #SouthAfricanMusic #HipHopTikTok
+```
+
+Steps: upload the video → paste caption → pick a cover frame → post. Links in
+TikTok captions are not clickable, so the track list carries the context. For a
+sub-60s TikTok cut, trim #3 to ~12s and #2 to ~15s, keep Jollof at ~25s.
+
+## Instagram — @mainstaytv (Reel)
+
+**Caption**
+
+```
+Three videos. One week. Picked by the desk, not an algorithm.
+
+3. GIMBA - Hurricane Dan Fischer
+2. 4Sho - Flow Jones Jr. ft. Yung Tyran
+1. Jollof - G-TECH 2bit, Priddy Ugly, Giftinperson & Roiii
+
+One Soweto block as a film set. One house as a whole world. One yard as a
+festival. Three ways to make a small budget look like a scene.
+
+New Top 3 every week. Follow @mainstaytv.
+
+#SAHipHop #MainStayTop3 #SouthAfricanMusic #HipHop #MusicDiscovery
+```
+
+Steps: Create → Reel → upload → paste caption → cover from frame → share to feed.
+
+## WhatsApp channel
+
+**Message**
+
+```
+TOP 3 - WEEK 50
+
+This week's three, picked by the desk:
+
+3. GIMBA - Hurricane Dan Fischer
+2. 4Sho - Flow Jones Jr. ft. Yung Tyran
+1. Jollof - G-TECH 2bit, Priddy Ugly, Giftinperson & Roiii
+
+Full countdown: [paste the YouTube link]
+
+New Top 3 every week.
+```
+
+WhatsApp is broadcast-only: one post, video attached, no follow-up spam.
+
+## Companion Shorts (optional, already scripted)
+
+Three 45-60s artist-spotlight scripts are ready in `scripts/`:
+
+| Script | Focus | Length |
+|---|---|---|
+| `scripts/jollof_short.md` | Who is G-TECH 2bit? | ~54s |
+| `scripts/4sho_short.md` | Who is Flow Jones Jr.? | ~51s |
+| `scripts/gimba_short.md` | Who is Hurricane Dan Fischer? | ~49s |
+
+Post them as follow-ups after the Top 3, one per day, to stretch the week.
+
+## Order
+
+1. YouTube (if unblocked this week) — get the link.
+2. TikTok and Instagram Reel.
+3. WhatsApp last, carrying the YouTube link.
+
+## Rules that still apply
+
+- No Spotify links or Spotify-derived data anywhere in the copy.
+- Do not post the same asset twice on the same platform within 48 hours.
+- If a platform blocks the upload, keep the post as `manual-required` and fix it
+  by hand rather than marking it published.

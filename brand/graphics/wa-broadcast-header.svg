@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1910" height="1000" viewBox="0 0 1910 1000">
+  <defs>
+    <linearGradient id="wash" x1="0.55" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0B1F3A" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#2563EB" stop-opacity="0.18"/>
+    </linearGradient>
+  </defs>
+  <rect width="1910" height="1000" fill="#0B1F3A"/>
+  <rect width="1910" height="1000" fill="url(#wash)"/>
+
+  <text x="120" y="170" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="700" fill="#6FA8FF" letter-spacing="3">MAINSTAY  ·  WHATSAPP CHANNEL</text>
+  <text x="120" y="370" font-family="Arial Black, Arial, sans-serif" font-size="150" font-weight="900" fill="#FFFFFF">STAY</text>
+  <text x="120" y="530" font-family="Arial Black, Arial, sans-serif" font-size="150" font-weight="900" fill="#2563EB">CONNECTED</text>
+  <rect x="120" y="570" width="200" height="6" fill="#2563EB"/>
+  <text x="120" y="640" font-family="Segoe UI, Arial, sans-serif" font-size="44" fill="#C9D6E5">Drops, Top 3 and culture — straight to your phone.</text>
+  <text x="120" y="920" font-family="Segoe UI, Arial, sans-serif" font-size="36" fill="#8FA8C4">@mainstay</text>
+
+</svg>
