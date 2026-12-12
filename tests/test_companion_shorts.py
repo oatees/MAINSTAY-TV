@@ -250,6 +250,30 @@ class SfxAndAudioTests(unittest.TestCase):
                               Path(tmp) / "cue.wav")
             assert probe_peak_time(out, window=(4.8, 5.5)) is not None
 
+    def test_cue_changes_audio_only_at_its_caption_time(self):
+        # The probe above cannot fail here: source_video()'s tone is already
+        # above its threshold. Compare the mix against a no-cue mix instead.
+        with tempfile.TemporaryDirectory() as tmp:
+            tmp = Path(tmp)
+            src = source_video()
+            with_cue = build_audio(src, 18.0, 20.0, [(5.0, "scratch")], False,
+                                   tmp / "with.wav")
+            without = build_audio(src, 18.0, 20.0, [], False, tmp / "without.wav")
+            delta = np.abs(_decode_pcm(with_cue).astype(np.float64)
+                           - _decode_pcm(without).astype(np.float64))
+
+            def rms(window: np.ndarray) -> float:
+                if window.size == 0:
+                    return 0.0
+                return float(np.sqrt(np.mean((window / 32768.0) ** 2)))
+
+            cue = rms(delta[int(4.8 * SAMPLE_RATE):int(5.5 * SAMPLE_RATE)])
+            before = rms(delta[:int(4.0 * SAMPLE_RATE)])
+            after = rms(delta[int(8.0 * SAMPLE_RATE):int(12.0 * SAMPLE_RATE)])
+            assert cue > 0.01, f"scratch cue missing at 5 s (delta={cue})"
+            assert before < 1e-4, f"cue leaked before 5 s (delta={before})"
+            assert after < 1e-4, f"cue leaked after 5 s (delta={after})"
+
 
 if __name__ == "__main__":
     unittest.main()
