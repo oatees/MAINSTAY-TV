@@ -15,7 +15,12 @@ either wait for the channel or swap that line for a track list.
 |---|---|
 | Video (16:9, 1:26) | `Content-data/top3/2026-W50/top3-2026-W50.mp4` |
 | Video vertical (9:16, 1:26, 1080×1920) | `Content-data/top3/2026-W50/top3-2026-W50-vertical.mp4` |
-| Thumbnail (1280×720) | `brand/graphics/yt-top3-2026-W50.png` |
+| Overdrive video (16:9, 1:26) | `Content-data/top3/2026-W50/top3-2026-W50-overdrive.mp4` |
+| Overdrive vertical (9:16, 1:26, 1080×1920) | `Content-data/top3/2026-W50/top3-2026-W50-overdrive-vertical.mp4` |
+| YouTube thumbnail (1280×720) | `brand/graphics/yt-top3-2026-W50.png` |
+| Instagram graphic (1080×1350) | `brand/graphics/ig-top3-2026-W50.png` |
+| TikTok graphic (1080×1920) | `brand/graphics/tiktok-top3-2026-W50.png` |
+| WhatsApp graphic (1080×1080) | `brand/graphics/whatsapp-top3-2026-W50.png` |
 
 The main cut is 16:9, letterboxed on TikTok/Reels/Shorts. Use the native
 1080×1920 cut (`top3-2026-W50-vertical.mp4`, built with
@@ -120,8 +125,8 @@ Post them as follow-ups after the Top 3, one per day, to stretch the week.
 ## Order
 
 1. YouTube (if unblocked this week) — get the link.
-2. TikTok and Instagram Reel.
-3. WhatsApp last, carrying the YouTube link.
+2. TikTok and Instagram Reel — use the overdrive vertical cut for the countdown and the matching platform graphics as covers.
+3. WhatsApp last — use the 1080×1080 graphic and carry the YouTube link.
 
 ## Rules that still apply
 

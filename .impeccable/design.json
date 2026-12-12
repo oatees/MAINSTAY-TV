@@ -1,0 +1,120 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "title": "Design System: MainStay TV",
+  "extensions": {
+    "colorMeta": {
+      "ink": {
+        "role": "primary",
+        "displayName": "Ink",
+        "canonical": "#111827",
+        "tonalRamp": ["#0b1018", "#131b28", "#1c2738", "#27344a", "#3d4b63", "#5b6b84", "#8997ac", "#d6dde7"]
+      },
+      "paper": {
+        "role": "primary",
+        "displayName": "Paper",
+        "canonical": "#ffffff",
+        "tonalRamp": ["#1a1a1a", "#333333", "#4d4d4d", "#666666", "#808080", "#999999", "#b3b3b3", "#ffffff"]
+      },
+      "signal-blue": {
+        "role": "primary",
+        "displayName": "Signal Blue",
+        "canonical": "#2563eb",
+        "tonalRamp": ["#101d3d", "#172a55", "#1d3a75", "#2050a0", "#2563eb", "#4a82f0", "#8fb4f7", "#d9e6fd"]
+      },
+      "muted-slate": {
+        "role": "neutral",
+        "displayName": "Muted Slate",
+        "canonical": "#cbd5e1",
+        "tonalRamp": ["#1b2430", "#2d3b4b", "#415367", "#5b7087", "#8295aa", "#aebdcd", "#cbd5e1", "#f2f5f8"]
+      }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Artist Display", "purpose": "The artist name, bottom-anchored and uppercase." },
+      "title": { "displayName": "Track Title", "purpose": "The quoted track name beneath the artist." },
+      "label": { "displayName": "Tracked Label", "purpose": "Brand lockup and series tag at the top edge." }
+    },
+    "shadows": [],
+    "motion": [],
+    "breakpoints": [
+      { "name": "tiktok", "value": "1080x1920" },
+      { "name": "instagram", "value": "1080x1350" },
+      { "name": "whatsapp", "value": "1080x1080" },
+      { "name": "youtube", "value": "1280x720" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary CTA",
+      "kind": "button",
+      "refersTo": "cta",
+      "description": "The only filled surface on a card; names the play action.",
+      "html": "<span class=\"ds-cta\"><svg class=\"ds-cta-icon\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M8 5.2v13.6L19 12 8 5.2Z\"/></svg>PLAY ON YOUTUBE</span>",
+      "css": ".ds-cta { display: inline-flex; align-items: center; gap: 20px; background: #ffffff; color: #111827; border-radius: 3px; padding: 36px 52px; font-family: Archivo, sans-serif; font-size: 37px; font-weight: 800; line-height: 1; letter-spacing: 0.06em; text-transform: uppercase; } .ds-cta-icon { width: 34px; height: 34px; flex: none; fill: #2563eb; } .ds-cta:hover { background: #d9e6fd; } .ds-cta:focus-visible { outline: 3px solid #2563eb; outline-offset: 4px; } .ds-cta:active { background: #8fb4f7; }"
+    },
+    {
+      "name": "Series Tag",
+      "kind": "chip",
+      "refersTo": "series-tag",
+      "description": "Hairline-bordered marker for the Weekly Top 3 ritual.",
+      "html": "<span class=\"ds-series\">Weekly Top 3</span>",
+      "css": ".ds-series { display: inline-block; color: #ffffff; border: 1.5px solid rgba(255,255,255,0.42); border-radius: 2px; padding: 0.72em 0.95em; font-family: Archivo, sans-serif; font-size: 23px; font-weight: 700; line-height: 1; letter-spacing: 0.14em; text-transform: uppercase; white-space: nowrap; }"
+    },
+    {
+      "name": "Brand Lockup",
+      "kind": "custom",
+      "description": "The blue square and MainStay TV wordmark at the top-left of every card.",
+      "html": "<span class=\"ds-brand\"><span class=\"ds-brand-mark\" aria-hidden=\"true\"></span>MainStay TV</span>",
+      "css": ".ds-brand { display: inline-flex; align-items: center; gap: 14px; color: #ffffff; font-family: Archivo, sans-serif; font-size: 30px; font-weight: 800; line-height: 1; letter-spacing: 0.12em; text-transform: uppercase; white-space: nowrap; } .ds-brand-mark { width: 0.62em; height: 0.62em; flex: none; background: #2563eb; border-radius: 2px; }"
+    },
+    {
+      "name": "Play Icon",
+      "kind": "custom",
+      "description": "The single filled blue triangle inside the CTA.",
+      "html": "<svg class=\"ds-play\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M8 5.2v13.6L19 12 8 5.2Z\"/></svg>",
+      "css": ".ds-play { width: 34px; height: 34px; fill: #2563eb; }"
+    },
+    {
+      "name": "Hero Rule",
+      "kind": "custom",
+      "description": "A hard-edged blue rectangle anchored above the artist name.",
+      "html": "<span class=\"ds-rule\" aria-hidden=\"true\"></span>",
+      "css": ".ds-rule { display: block; width: 132px; height: 9px; background: #2563eb; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Category Standard",
+    "overview": "MainStay TV's visual identity is the arrangement the category already ships, executed without compromise: real artist photography under a dark ink field, the track set in heavy white display type, and one unambiguous play action. The direction was chosen deliberately as the standing exit — convention is the commitment here, not a starting point to subvert. There is no irony, no smuggled quirk, and no attempt to look novel for its own sake. The craft bar is set by Spotify Wrapped, Boiler Room and OkayAfrica: confident type, authentic imagery, and editorial restraint.\n\nThe system is built for the formats the channel actually publishes to — TikTok, Instagram, WhatsApp and YouTube — and keeps one palette, one typeface and one component language across all four. What changes per surface is the canvas and the scale, never the identity. The photograph carries the emotion; the type carries the fact; the blue accent carries the signal.",
+    "keyCharacteristics": [
+      "Real artist photography only; no generated stand-ins or decorative gradients standing in for a subject.",
+      "A dark ink field built from a scrim, so white type always has a legible ground.",
+      "One accent — signal blue — used for the mark, the rule and the play icon.",
+      "Heavy Archivo display with tight tracking, set against small widely-tracked labels.",
+      "Bottom-anchored hero on portrait formats; a left-to-right type field on landscape."
+    ],
+    "rules": [
+      {
+        "name": "The One Accent Rule",
+        "body": "Blue appears only on the mark, the hero rule and the play icon. When a new element needs emphasis, it earns it through scale or weight, not a second colour.",
+        "section": "colors"
+      },
+      {
+        "name": "The Two Voices Rule",
+        "body": "Display is tight and heavy; labels are small and widely tracked. A label must never grow into a second headline.",
+        "section": "typography"
+      }
+    ],
+    "dos": [
+      "Do use real photography from Content-data/; copy the asset into the build folder, never move the original.",
+      "Do keep the scrim between the photograph and every piece of type.",
+      "Do name the action on the CTA and keep it as the only filled surface.",
+      "Do scale the type ramp per format while keeping the palette and component language fixed."
+    ],
+    "donts": [
+      "Don't add a second accent colour or let blue become decoration.",
+      "Don't invent claims — availability, metrics, rankings or integrations — to fill space.",
+      "Don't use a generated or stock face as a stand-in for an artist.",
+      "Don't replace the category-standard composition with a novelty layout; convention is the commitment."
+    ]
+  }
+}
