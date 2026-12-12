@@ -18,7 +18,12 @@ from pathlib import Path
 import imageio_ffmpeg
 import numpy as np
 
-from tools.make_companion_shorts import parse_captions
+from tools.make_companion_shorts import (
+    Caption,
+    detect_beats,
+    parse_captions,
+    snap_captions,
+)
 
 ROOT = Path(__file__).resolve().parent.parent
 SAMPLE_RATE = 22050
@@ -193,6 +198,32 @@ class ParseCaptionsTests(unittest.TestCase):
         assert "Two hundred and sixty-four views" in gimba[32.0]
         four = {c.start: c.text for c in parse_captions(ROOT / "scripts/4sho_short.md")}
         assert "algorithm's asleep" in four[34.0]
+
+
+class BeatDetectionTests(unittest.TestCase):
+    def test_detects_regular_click_track(self):
+        with tempfile.TemporaryDirectory() as tmp_path:
+            wav = make_click_track(Path(tmp_path), interval=0.5, count=8)
+            beats = detect_beats(wav)
+            assert len(beats) >= 6
+            for expected, actual in zip([i * 0.5 for i in range(6)], beats[:6]):
+                assert abs(actual - expected) < 0.08
+
+    def test_silence_has_no_beats(self):
+        with tempfile.TemporaryDirectory() as tmp_path:
+            wav = make_silence(Path(tmp_path), seconds=2)
+            assert detect_beats(wav) == []
+
+
+class SnapCaptionsTests(unittest.TestCase):
+    def test_snap_prefers_nearer_beat_and_earlier_on_tie(self):
+        cards = [Caption(0.12, "a"), Caption(0.88, "b")]
+        snapped = snap_captions(cards, [0.0, 0.5, 1.0], max_shift=0.15)
+        assert [c.start for c in snapped] == [0.0, 1.0]
+
+    def test_snap_leaves_cards_beyond_max_shift_untouched(self):
+        cards = [Caption(3.0, "a")]
+        assert snap_captions(cards, [0.0, 0.5], 0.15)[0].start == 3.0
 
 
 if __name__ == "__main__":
