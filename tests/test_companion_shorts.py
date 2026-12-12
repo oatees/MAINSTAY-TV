@@ -20,7 +20,9 @@ import numpy as np
 
 from tools.make_companion_shorts import (
     Caption,
+    build_audio,
     detect_beats,
+    make_sfx,
     parse_captions,
     snap_captions,
 )
@@ -224,6 +226,29 @@ class SnapCaptionsTests(unittest.TestCase):
     def test_snap_leaves_cards_beyond_max_shift_untouched(self):
         cards = [Caption(3.0, "a")]
         assert snap_captions(cards, [0.0, 0.5], 0.15)[0].start == 3.0
+
+
+class SfxAndAudioTests(unittest.TestCase):
+    def test_each_sfx_is_non_silent_and_short(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            for name in ("clink", "taxi", "scratch", "drop"):
+                p = make_sfx(name, Path(tmp) / f"{name}.wav")
+                assert p.exists()
+                assert 0.05 <= probe_duration(p) <= 1.5
+                assert probe_mean_volume(p) > -60  # dB, not silence
+
+    def test_gimba_dropout_is_silent_only_between_32_and_38(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            out = build_audio(source_video(), 14.0, 55.0, [], True, Path(tmp) / "mix.wav")
+            assert -70 < probe_mean_volume(out, start=30.0, end=31.5) < 0
+            assert probe_mean_volume(out, start=33.0, end=37.0) < -60
+            assert -70 < probe_mean_volume(out, start=39.0, end=40.5) < 0
+
+    def test_sfx_cues_are_placed_at_their_caption_times(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            out = build_audio(source_video(), 18.0, 20.0, [(5.0, "scratch")], False,
+                              Path(tmp) / "cue.wav")
+            assert probe_peak_time(out, window=(4.8, 5.5)) is not None
 
 
 if __name__ == "__main__":

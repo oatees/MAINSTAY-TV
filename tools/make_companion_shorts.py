@@ -4,11 +4,14 @@ from __future__ import annotations
 
 import re
 import subprocess
+import tempfile
 from dataclasses import dataclass
 from pathlib import Path
 
 import imageio_ffmpeg
 import numpy as np
+
+FFMPEG = imageio_ffmpeg.get_ffmpeg_exe()
 
 _MARKER = re.compile(r"^\[(\d+):(\d{2})\]")
 
@@ -17,6 +20,39 @@ _HOP_SECONDS = 0.01
 _PEAK_RATIO = 1.3
 _MIN_BEAT_GAP = 0.25
 _SILENCE_FLOOR = 0.01  # ~ -40 dBFS; digital silence must never yield a beat
+
+# Source expression and finishing filters for each named sound effect.  Each
+# cue is short, mono and synthesised from a single lavfi source so `make_sfx`
+# needs no external audio assets.
+_SFX_SPECS = {
+    "clink": (
+        "sine=frequency=1760:sample_rate=22050:duration=0.30",
+        "afade=t=in:st=0:d=0.005,afade=t=out:st=0.02:d=0.28,volume=0.7",
+    ),
+    "taxi": (
+        "anoisesrc=color=brown:sample_rate=22050:duration=0.55",
+        "bandpass=f=420:width_type=o:w=1.6,afade=t=in:st=0:d=0.02,"
+        "afade=t=out:st=0.15:d=0.40,volume=2.0",
+    ),
+    "scratch": (
+        "anoisesrc=color=white:sample_rate=22050:duration=0.35",
+        "highpass=f=900,afade=t=in:st=0:d=0.01,"
+        "afade=t=out:st=0.08:d=0.27,volume=0.5",
+    ),
+    "drop": (
+        "sine=frequency=110:sample_rate=22050:duration=0.65",
+        "lowpass=f=400,afade=t=in:st=0:d=0.01,"
+        "afade=t=out:st=0.05:d=0.60,volume=0.8",
+    ),
+}
+
+
+def run(args: list[str]) -> None:
+    """Run ffmpeg (or any command), raising with its tail on failure."""
+    result = subprocess.run(args, capture_output=True, text=True, errors="ignore")
+    if result.returncode != 0:
+        tail = "\n".join(result.stderr.splitlines()[-25:])
+        raise RuntimeError(f"ffmpeg failed:\n{tail}")
 
 
 @dataclass(frozen=True)
@@ -141,3 +177,71 @@ def snap_captions(
         else:
             snapped.append(caption)
     return snapped
+
+
+def make_sfx(name: str, out: Path) -> Path:
+    """Synthesise one named cue as a short mono WAV and return its path."""
+    if name not in _SFX_SPECS:
+        raise ValueError(f"unknown SFX cue: {name!r}")
+    source, filters = _SFX_SPECS[name]
+    out = Path(out)
+    out.parent.mkdir(parents=True, exist_ok=True)
+    run([
+        FFMPEG, "-y", "-f", "lavfi", "-i", source,
+        "-af", filters, "-ac", "1", "-ar", str(_SAMPLE_RATE),
+        "-c:a", "pcm_s16le", str(out),
+    ])
+    return out
+
+
+def build_audio(
+    source: Path,
+    start: float,
+    duration: float,
+    cues: list[tuple[float, str]],
+    gimba_dropout: bool,
+    out: Path,
+) -> Path:
+    """Trim, normalise and mix the source music with delayed SFX cues.
+
+    ``cues`` holds ``(seconds, name)`` pairs measured from the start of the
+    trimmed clip.  When ``gimba_dropout`` is set, the music is muted throughout
+    the 32-38 second window (the on-screen view-count reveal).
+    """
+    out = Path(out)
+    out.parent.mkdir(parents=True, exist_ok=True)
+
+    with tempfile.TemporaryDirectory(prefix="companion_sfx_") as tmp:
+        args = [
+            FFMPEG, "-y", "-ss", str(start), "-t", str(duration), "-i", str(source)
+        ]
+        graph = []
+
+        music = "loudnorm=I=-14:TP=-2.5:LRA=11"
+        if gimba_dropout:
+            music += ",volume='if(between(t,32,38),0,1)':eval=frame"
+        graph.append(f"[0:a]{music}[music]")
+        labels = ["[music]"]
+
+        for index, (seconds, name) in enumerate(cues, start=1):
+            cue_path = make_sfx(name, Path(tmp) / f"cue-{index}-{name}.wav")
+            args += ["-i", str(cue_path)]
+            delay_ms = int(round(max(0.0, seconds) * 1000))
+            graph.append(f"[{index}:a]adelay={delay_ms}[c{index}]")
+            labels.append(f"[c{index}]")
+
+        fade_out_st = max(0.0, duration - 0.5)
+        graph.append(
+            "".join(labels) + f"amix=inputs={len(labels)}:normalize=0[body];"
+            f"[body]afade=t=in:st=0:d=0.4,"
+            f"afade=t=out:st={fade_out_st}:d=0.5[aout]"
+        )
+        args += [
+            "-filter_complex", ";".join(graph),
+            "-map", "[aout]", "-t", str(duration),
+            "-ac", "1", "-ar", str(_SAMPLE_RATE),
+            "-c:a", "pcm_s16le", str(out),
+        ]
+        run(args)
+
+    return out
