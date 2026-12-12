@@ -23,6 +23,18 @@ MUTED = (143, 168, 196)
 
 CANVAS_W, CANVAS_H = 1080, 1920
 
+ROOT = Path(__file__).resolve().parent.parent
+BUILD = ROOT / ".tools_cache" / "companion_shorts"
+DEFAULT_OUT_DIR = ROOT / "Content-data" / "shorts"
+
+_FPS = 25
+_FRAME_W, _FRAME_H = 1080, 608       # 16:9 excerpt at full width
+_FRAME_Y = 470                       # top of the excerpt
+_FOOTER_TAIL = 5.0                   # seconds the final caption holds for
+_HOLD_FADE = 0.3
+_HOLD_TOLERANCE = 0.2                # beat snapping can nudge a card start
+_FRAME_INTERVAL = 2.0                # contact-sheet frame sampling interval
+
 _MARKER = re.compile(r"^\[(\d+):(\d{2})\]")
 
 _SAMPLE_RATE = 22050
@@ -71,6 +83,31 @@ class Caption:
 
     start: float
     text: str
+
+
+@dataclass(frozen=True)
+class Short:
+    """One companion short's fixed build configuration."""
+
+    slug: str
+    script: Path
+    source: Path
+    start: float
+    cues: list[tuple[float, str]]      # (seconds, name), relative to the clip
+    holds: dict[float, str]            # card start (seconds) -> hold kind
+
+
+SHORTS = [
+    Short("jollof", ROOT / "scripts/jollof_short.md",
+          ROOT / "research/tBSL3i7DSmI/video.mp4", 18.0,
+          [(0.0, "clink"), (25.0, "drop")], {42.0: "wide"}),
+    Short("gimba", ROOT / "scripts/gimba_short.md",
+          ROOT / "research/Lmv6iRh-LUc/video.mp4", 14.0,
+          [(23.0, "taxi")], {8.0: "drone"}),
+    Short("4sho", ROOT / "scripts/4sho_short.md",
+          ROOT / "research/kOcDw_soA4w/video.mp4", 8.0,
+          [(0.0, "scratch")], {}),
+]
 
 
 def parse_captions(path: Path) -> list[Caption]:
@@ -331,3 +368,151 @@ def render_overlay(caption: Caption, index: int, out: Path) -> Path:
 
     img.save(out)
     return out
+
+
+def _audio_duration(audio: Path) -> float:
+    """Return the duration in seconds of ``audio``'s first audio stream."""
+    return _decode_mono_pcm(audio).size / _SAMPLE_RATE
+
+
+def _held_kind(short: Short, card_start: float) -> str | None:
+    """Find the hold kind for a card, allowing beat-snapping's small nudge."""
+    for start, kind in short.holds.items():
+        if abs(start - card_start) <= _HOLD_TOLERANCE:
+            return kind
+    return None
+
+
+def _hold_frame(short: Short, source_time: float, cache: Path) -> Path:
+    """Return the contact-sheet still representing ``source_time``.
+
+    Sampled frames live beside the source in ``frames/`` and are numbered from
+    1 at 0 s, one every two seconds.  Sources without those samples (e.g. a
+    generated test clip) fall back to extracting the same frame from source.
+    """
+    index = int(round(source_time / _FRAME_INTERVAL)) + 1
+    sample = Path(short.source).parent / "frames" / f"frame_{index:04d}.jpg"
+    if sample.exists():
+        return sample
+
+    still = cache / f"hold-{source_time:.3f}.jpg"
+    run([FFMPEG, "-y", "-ss", str(source_time), "-i", str(short.source),
+         "-frames:v", "1", "-q:v", "2", str(still)])
+    return still
+
+
+def _encode_chunk(
+    source: Path, start: float, duration: float, overlay: Path,
+    still: Path | None, out: Path,
+) -> Path:
+    """Encode one video-only 1080x1920 chunk with the caption overlay burnt in."""
+    if still is not None:
+        video_input = ["-loop", "1", "-framerate", str(_FPS),
+                       "-t", str(duration), "-i", str(still)]
+        fade_out = _HOLD_FADE
+    else:
+        video_input = ["-ss", str(start), "-t", str(duration), "-i", str(source)]
+        fade_out = 0.4
+
+    # Blurred full-frame background, 16:9 excerpt centred, caption layer on top.
+    vf = (
+        "[0:v]split=2[a][b];"
+        f"[b]scale=270:480:force_original_aspect_ratio=increase,crop=270:480,"
+        f"gblur=sigma=14,scale={CANVAS_W}:{CANVAS_H}:flags=bicubic,"
+        "eq=brightness=-0.12:saturation=0.85[bg];"
+        f"[a]scale={_FRAME_W}:{_FRAME_H}:flags=lanczos,setsar=1[fg];"
+        f"[bg][fg]overlay=0:{_FRAME_Y}[base];"
+        f"[base][1:v]overlay=0:0,"
+        f"fade=t=in:st=0:d=0.3,fade=t=out:st={duration - fade_out:.3f}:d={fade_out},"
+        "format=yuv420p,setsar=1[v]"
+    )
+    run([
+        FFMPEG, "-y", *video_input,
+        "-loop", "1", "-framerate", str(_FPS), "-t", str(duration), "-i", str(overlay),
+        "-filter_complex", vf,
+        "-map", "[v]", "-an",
+        "-c:v", "libx264", "-preset", "medium", "-crf", "20",
+        "-pix_fmt", "yuv420p", "-r", str(_FPS), str(out),
+    ])
+    return out
+
+
+def build_short(
+    short: Short, captions: list[Caption], audio: Path, out_dir: Path | None = None,
+) -> Path:
+    """Build one vertical short from caption cards and a ready mixed audio WAV.
+
+    Each card becomes a video-only chunk lasting until the next card (the last
+    one lasts to the end of ``audio``).  Chunks are concatenated without
+    re-encoding, then the mixed audio is muxed into the final MP4.
+    """
+    if not captions:
+        raise ValueError(f"{short.slug}: no caption cards to build")
+
+    audio = Path(audio)
+    out_dir = Path(out_dir) if out_dir is not None else DEFAULT_OUT_DIR
+    out_dir.mkdir(parents=True, exist_ok=True)
+
+    cache = BUILD / short.slug
+    cache.mkdir(parents=True, exist_ok=True)
+    total = _audio_duration(audio)
+
+    with tempfile.TemporaryDirectory(prefix=f"companion_{short.slug}_") as tmp:
+        tmp = Path(tmp)
+        parts: list[Path] = []
+
+        for index, caption in enumerate(captions):
+            next_start = captions[index + 1].start if index + 1 < len(captions) else total
+            duration = max(0.0, next_start - caption.start)
+            if duration <= 0:
+                continue
+
+            overlay = render_overlay(caption, len(parts), cache / f"card-{index:02d}.png")
+            still = None
+            if _held_kind(short, caption.start) is not None:
+                still = _hold_frame(short, short.start + caption.start, cache)
+
+            part = cache / f"chunk-{index:02d}.mp4"
+            _encode_chunk(short.source, short.start + caption.start, duration,
+                          overlay, still, part)
+            parts.append(part)
+
+        if not parts:
+            raise ValueError(f"{short.slug}: no chunks with positive duration")
+
+        listing = tmp / "concat.txt"
+        listing.write_text(
+            "".join(f"file '{part.as_posix()}'\n" for part in parts), encoding="utf-8"
+        )
+        silent = tmp / "video.mp4"
+        run([FFMPEG, "-y", "-f", "concat", "-safe", "0", "-i", str(listing),
+             "-c", "copy", str(silent)])
+
+        final = out_dir / f"{short.slug}-9x16.mp4"
+        run([
+            FFMPEG, "-y", "-i", str(silent), "-i", str(audio),
+            "-map", "0:v:0", "-map", "1:a:0",
+            "-c:v", "copy", "-c:a", "aac", "-b:a", "160k",
+            "-shortest", "-movflags", "+faststart", str(final),
+        ])
+
+    return final
+
+
+def main() -> list[Path]:
+    """Parse, snap, mix and build all three companion shorts in order."""
+    BUILD.mkdir(parents=True, exist_ok=True)
+    outputs: list[Path] = []
+    for short in SHORTS:
+        cards = snap_captions(parse_captions(short.script), detect_beats(short.source))
+        duration = cards[-1].start + _FOOTER_TAIL
+        audio = build_audio(short.source, short.start, duration, short.cues,
+                            short.slug == "gimba", BUILD / short.slug / "mix.wav")
+        final = build_short(short, cards, audio)
+        print(final)
+        outputs.append(final)
+    return outputs
+
+
+if __name__ == "__main__":
+    main()

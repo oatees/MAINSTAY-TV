@@ -20,8 +20,11 @@ import numpy as np
 from PIL import Image
 
 from tools.make_companion_shorts import (
+    SHORTS,
     Caption,
+    Short,
     build_audio,
+    build_short,
     detect_beats,
     make_sfx,
     parse_captions,
@@ -294,6 +297,23 @@ class OverlayRenderingTests(unittest.TestCase):
             img = Image.open(p)
             self.assertIsNotNone(img.getbbox())
             self.assertLessEqual(img.getbbox()[3], 1920)
+
+
+class ShortBuildTests(unittest.TestCase):
+    def test_short_config_matches_spec(self):
+        assert [s.slug for s in SHORTS] == ["jollof", "gimba", "4sho"]
+        assert [s.start for s in SHORTS] == [18.0, 14.0, 8.0]
+
+    def test_build_short_produces_vertical_mp4(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            short = Short("test", ROOT / "scripts/jollof_short.md", source_video(),
+                          18.0, [], {})
+            cards = [Caption(0.0, "Four names. One table."),
+                     Caption(5.0, "MainStay. New music, with context.")]
+            out = build_short(short, cards, mixed_audio(), out_dir=Path(tmp))
+            assert out.exists()
+            assert probe_duration(out) > 5.0
+            assert probe_video_size(out) == (1080, 1920)
 
 
 if __name__ == "__main__":
