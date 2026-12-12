@@ -17,6 +17,7 @@ from pathlib import Path
 
 import imageio_ffmpeg
 import numpy as np
+from PIL import Image
 
 from tools.make_companion_shorts import (
     Caption,
@@ -24,6 +25,7 @@ from tools.make_companion_shorts import (
     detect_beats,
     make_sfx,
     parse_captions,
+    render_overlay,
     snap_captions,
 )
 
@@ -273,6 +275,25 @@ class SfxAndAudioTests(unittest.TestCase):
             assert cue > 0.01, f"scratch cue missing at 5 s (delta={cue})"
             assert before < 1e-4, f"cue leaked before 5 s (delta={before})"
             assert after < 1e-4, f"cue leaked after 5 s (delta={after})"
+
+
+class OverlayRenderingTests(unittest.TestCase):
+    def test_overlay_is_canvas_sized_and_has_panel(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            p = render_overlay(Caption(0.0, "Four names. One table."), 0,
+                               Path(tmp) / "0.png")
+            img = Image.open(p)
+            self.assertEqual(img.size, (1080, 1920))
+            self.assertEqual(img.mode, "RGBA")
+            self.assertGreater(img.getpixel((80, 700))[3], 0)
+
+    def test_long_caption_wraps_within_canvas(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            p = render_overlay(Caption(0.0, "A very long caption " * 12), 1,
+                               Path(tmp) / "1.png")
+            img = Image.open(p)
+            self.assertIsNotNone(img.getbbox())
+            self.assertLessEqual(img.getbbox()[3], 1920)
 
 
 if __name__ == "__main__":

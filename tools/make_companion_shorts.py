@@ -10,8 +10,18 @@ from pathlib import Path
 
 import imageio_ffmpeg
 import numpy as np
+from PIL import Image, ImageDraw, ImageFont
 
 FFMPEG = imageio_ffmpeg.get_ffmpeg_exe()
+FONT_DIR = Path(r"C:\Windows\Fonts")
+
+NAVY = (11, 31, 58)
+BLUE = (37, 99, 235)
+BLUE_SOFT = (111, 168, 255)
+WHITE = (255, 255, 255)
+MUTED = (143, 168, 196)
+
+CANVAS_W, CANVAS_H = 1080, 1920
 
 _MARKER = re.compile(r"^\[(\d+):(\d{2})\]")
 
@@ -244,4 +254,80 @@ def build_audio(
         ]
         run(args)
 
+    return out
+
+
+def font(name: str, size: int) -> ImageFont.FreeTypeFont:
+    """Load a Windows system font by file name."""
+    return ImageFont.truetype(str(FONT_DIR / name), size)
+
+
+def tracked(draw, xy, text, fnt, fill, tracking=3.0):
+    """Draw letter-spaced text; mirrors the Top-3 vertical overlay helper."""
+    x, y = xy
+    for ch in text:
+        draw.text((x, y), ch, font=fnt, fill=fill)
+        x += draw.textlength(ch, font=fnt) + tracking
+
+
+def wrap(draw, text, fnt, max_width):
+    """Break ``text`` into lines no wider than ``max_width``."""
+    words, lines, line = text.split(), [], ""
+    for word in words:
+        candidate = f"{line} {word}".strip()
+        if draw.textlength(candidate, font=fnt) <= max_width:
+            line = candidate
+        else:
+            if line:
+                lines.append(line)
+            line = word
+    if line:
+        lines.append(line)
+    return lines
+
+
+def fit(draw, text, name, max_width, start, minimum):
+    """Return the largest Arial Black font (stepping down by 2) that fits."""
+    size = start
+    while size > minimum and draw.textlength(text, font=font(name, size)) > max_width:
+        size -= 2
+    return font(name, size)
+
+
+def render_overlay(caption: Caption, index: int, out: Path) -> Path:
+    """Render one caption card as a transparent 1080x1920 RGBA PNG.
+
+    The layer holds the branding slug, a small card number, a translucent navy
+    panel with the caption text, and a tiny blue accent bar.  The text is white
+    Arial Black, wrapped into a 920 px column and auto-shrunk to fit it.
+    ``index`` is the zero-based card position, shown for easier editing.
+    """
+    out = Path(out)
+    out.parent.mkdir(parents=True, exist_ok=True)
+
+    img = Image.new("RGBA", (CANVAS_W, CANVAS_H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(img)
+
+    # Branding slug and accent bar near the top of the safe area.
+    tracked(d, (72, 120), "MAINSTAY  ·  @MAINSTAY", font("segoeuib.ttf", 26),
+            BLUE_SOFT, 3.4)
+    d.rectangle([72, 176, 232, 184], fill=BLUE)
+    d.text((240, 168), f"CARD {index + 1:02d}", font=font("segoeui.ttf", 24),
+           fill=MUTED)
+
+    # Caption panel in the upper-middle safe area, sized to the wrapped copy.
+    text_x, text_w = 80, 920
+    text_font = fit(d, caption.text, "ariblk.ttf", text_w, 96, 48)
+    lines = wrap(d, caption.text, text_font, text_w)
+
+    line_h = text_font.size + 18
+    text_y = 656
+    panel_bottom = min(CANVAS_H - 40, max(1000, text_y + len(lines) * line_h + 56))
+    d.rounded_rectangle([56, 600, 1024, panel_bottom], radius=24,
+                        fill=NAVY + (214,))
+    for line in lines:
+        d.text((text_x, text_y), line, font=text_font, fill=WHITE)
+        text_y += line_h
+
+    img.save(out)
     return out
