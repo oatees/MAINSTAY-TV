@@ -423,7 +423,7 @@ def _encode_chunk(
         f"[a]scale={_FRAME_W}:{_FRAME_H}:flags=lanczos,setsar=1[fg];"
         f"[bg][fg]overlay=0:{_FRAME_Y}[base];"
         f"[base][1:v]overlay=0:0,"
-        f"fade=t=in:st=0:d=0.3,fade=t=out:st={duration - fade_out:.3f}:d={fade_out},"
+        f"fade=t=in:st=0:d=0.3,fade=t=out:st={max(0.0, duration - fade_out):.3f}:d={fade_out},"
         "format=yuv420p,setsar=1[v]"
     )
     run([
@@ -504,7 +504,9 @@ def main() -> list[Path]:
     BUILD.mkdir(parents=True, exist_ok=True)
     outputs: list[Path] = []
     for short in SHORTS:
-        cards = snap_captions(parse_captions(short.script), detect_beats(short.source))
+        # detect_beats returns source-absolute timestamps; captions are clip-relative.
+        beats = [b - short.start for b in detect_beats(short.source)]
+        cards = snap_captions(parse_captions(short.script), beats)
         duration = cards[-1].start + _FOOTER_TAIL
         audio = build_audio(short.source, short.start, duration, short.cues,
                             short.slug == "gimba", BUILD / short.slug / "mix.wav")

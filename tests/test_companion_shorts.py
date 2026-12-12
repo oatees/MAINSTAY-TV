@@ -307,7 +307,7 @@ class ShortBuildTests(unittest.TestCase):
     def test_build_short_produces_vertical_mp4(self):
         with tempfile.TemporaryDirectory() as tmp:
             short = Short("test", ROOT / "scripts/jollof_short.md", source_video(),
-                          18.0, [], {})
+                          0.0, [], {})
             cards = [Caption(0.0, "Four names. One table."),
                      Caption(5.0, "MainStay. New music, with context.")]
             out = build_short(short, cards, mixed_audio(), out_dir=Path(tmp))
