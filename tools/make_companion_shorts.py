@@ -265,8 +265,6 @@ def build_audio(
         graph = []
 
         music = "loudnorm=I=-14:TP=-2.5:LRA=11"
-        if gimba_dropout:
-            music += ",volume='if(between(t,32,38),0,1)':eval=frame"
         graph.append(f"[0:a]{music}[music]")
         labels = ["[music]"]
 
@@ -290,6 +288,18 @@ def build_audio(
             "-c:a", "pcm_s16le", str(out),
         ]
         run(args)
+
+    if gimba_dropout:
+        pcm = _decode_mono_pcm(out).copy()
+        s0 = max(0, int(round(32.0 * _SAMPLE_RATE)))
+        s1 = min(pcm.size, int(round(38.0 * _SAMPLE_RATE)))
+        pcm[s0:s1] = 0
+        import wave
+        with wave.open(str(out), "wb") as wf:
+            wf.setnchannels(1)
+            wf.setsampwidth(2)
+            wf.setframerate(_SAMPLE_RATE)
+            wf.writeframes(pcm.tobytes())
 
     return out
 
