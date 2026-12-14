@@ -35,3 +35,10 @@
 ## 2026-12-10 — source: Hurricane Dan Fischer "GIMBA" (Lmv6iRh-LUc)
 - Neighbourhood-as-set (street, taxi van, train tracks, bakkie, junkyard) with a drone opener and a real fisheye gives a 563-sub channel a considered look for almost no location budget.
 - Red title cards over drone footage are a cheap, repeatable signature; they brand the video without a designer.
+
+## 2026-12-13 - ARA Africa batch
+
+- A title over landscape beats a black title card in a slow, single-location video. Source: Mosetsana.
+- Black lyric boxes with white caps read over any background; bare lyric lines need a clean frame. Source: Badimo Ba Mpitsa vs Ba Mpatla.
+- Hiding the performance until the halfway mark makes a lyric video feel like a short film. Source: Not Real.
+- One prop, revisited, can replace a narrative in a freestyle video. Source: Kalahari Freestyle.

@@ -71,3 +71,15 @@ The agent uses `agent/mainstay.db` (SQLite) to track:
 - Stop if the selected YouTube channel is not MainStay TV.
 - Never treat an unconfirmed or interrupted submission as published; unresolved
   attempts must be reconciled against the channel before retry.
+
+## Artist Spotlight Package (local, no publishing)
+
+- The artist spotlight is on-demand (any time), editor-controlled, and local-only; it is not part of the weekly Top 3 schedule and is never ranked by streaming or listening data.
+- Each package is for one artist and exactly five distinct, ordered, editor-selected songs with non-Spotify editorial sources.
+- For each song, use an existing approved artist video when available; if no approved video is available, use a visualiser made from the song audio. Show the substitution to the editor before approval.
+- Each song package must include the source audio, video/visualiser, voiceover, captions, and graphics before approval/finalization.
+- Confirmed rights and explicit editor approval are required before finalization.
+- Finalized output is saved under `Content-data/<artist-name>/`; do not publish or schedule to YouTube, TikTok, Instagram, WhatsApp, or any other platform.
+- Never overwrite an existing finalized spotlight package without an explicit editor choice.
+- Never treat an incomplete or uncertain preparation as finalized; preserve the package for review.
+- This feature must not access, use, display, or distribute Spotify Platform data or Spotify Content.

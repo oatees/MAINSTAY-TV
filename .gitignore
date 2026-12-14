@@ -6,6 +6,9 @@ research/**/contact_*.jpg
 research/canva_candidates/
 research/**/banner.png
 
+# Render scratch (regenerable)
+Content-data/**/tmp/
+
 # Local SQLite database (generated from agent/init-db.sql)
 agent/*.db
 agent/*.db-wal

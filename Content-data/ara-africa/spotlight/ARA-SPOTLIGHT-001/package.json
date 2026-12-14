@@ -1,0 +1,210 @@
+{
+  "package_id": "ARA-SPOTLIGHT-001",
+  "artist_name": "ARA AFRICA",
+  "artist_content_folder": "Content-data/ara-africa",
+  "created_by": "editor (chat prep)",
+  "created_at": "2026-12-13",
+  "status": "finalized",
+  "notes": "Rights confirmed and approved by ARA AFRICA (chat). Draft text assets marked ready; existing YouTube videos used as video assets. No publishing.",
+  "songs": [
+    {
+      "position": 1,
+      "song_title": "Not Real (Official Lyric Music Video)",
+      "artist_name": "ARA AFRICA",
+      "source_audio_ref": "https://www.youtube.com/watch?v=7H8D69ur6zg",
+      "existing_video_ref": "https://www.youtube.com/watch?v=7H8D69ur6zg",
+      "visual_treatment": "existing_video",
+      "editorial_source": "Editor-provided YouTube link (chat, 2026-12-13)",
+      "asset_set": {
+        "video_asset_ref": "https://www.youtube.com/watch?v=7H8D69ur6zg",
+        "voiceover_ref": "Content-data/ara-africa/spotlight/ARA-SPOTLIGHT-001/01-7H8D69ur6zg/voiceover.md",
+        "captions_ref": "Content-data/ara-africa/spotlight/ARA-SPOTLIGHT-001/01-7H8D69ur6zg/captions.txt",
+        "graphics_ref": "Content-data/ara-africa/spotlight/ARA-SPOTLIGHT-001/01-7H8D69ur6zg/graphics_brief.md",
+        "preparation_status": "ready"
+      },
+      "rights_confirmed": true,
+      "rights_confirmed_by": "ARA AFRICA"
+    },
+    {
+      "position": 2,
+      "song_title": "Badimo Ba Mpitsa (Intro) Lyric Visualizer",
+      "artist_name": "ARA AFRICA",
+      "source_audio_ref": "https://www.youtube.com/watch?v=8PCruxdKVbw",
+      "existing_video_ref": "https://www.youtube.com/watch?v=8PCruxdKVbw",
+      "visual_treatment": "existing_video",
+      "editorial_source": "Editor-provided YouTube link (chat, 2026-12-13)",
+      "asset_set": {
+        "video_asset_ref": "https://www.youtube.com/watch?v=8PCruxdKVbw",
+        "voiceover_ref": "Content-data/ara-africa/spotlight/ARA-SPOTLIGHT-001/02-8PCruxdKVbw/voiceover.md",
+        "captions_ref": "Content-data/ara-africa/spotlight/ARA-SPOTLIGHT-001/02-8PCruxdKVbw/captions.txt",
+        "graphics_ref": "Content-data/ara-africa/spotlight/ARA-SPOTLIGHT-001/02-8PCruxdKVbw/graphics_brief.md",
+        "preparation_status": "ready"
+      },
+      "rights_confirmed": true,
+      "rights_confirmed_by": "ARA AFRICA"
+    },
+    {
+      "position": 3,
+      "song_title": "Ba Mpatla featuring @888JackDiasoh (Lyric Visualizer)",
+      "artist_name": "ARA AFRICA",
+      "source_audio_ref": "https://www.youtube.com/watch?v=ZuJvFB0yiV4",
+      "existing_video_ref": "https://www.youtube.com/watch?v=ZuJvFB0yiV4",
+      "visual_treatment": "existing_video",
+      "editorial_source": "Editor-provided YouTube link (chat, 2026-12-13)",
+      "asset_set": {
+        "video_asset_ref": "https://www.youtube.com/watch?v=ZuJvFB0yiV4",
+        "voiceover_ref": "Content-data/ara-africa/spotlight/ARA-SPOTLIGHT-001/03-ZuJvFB0yiV4/voiceover.md",
+        "captions_ref": "Content-data/ara-africa/spotlight/ARA-SPOTLIGHT-001/03-ZuJvFB0yiV4/captions.txt",
+        "graphics_ref": "Content-data/ara-africa/spotlight/ARA-SPOTLIGHT-001/03-ZuJvFB0yiV4/graphics_brief.md",
+        "preparation_status": "ready"
+      },
+      "rights_confirmed": true,
+      "rights_confirmed_by": "ARA AFRICA"
+    },
+    {
+      "position": 4,
+      "song_title": "Mosetsana (Official Performance Video)",
+      "artist_name": "ARA AFRICA",
+      "source_audio_ref": "https://www.youtube.com/watch?v=MpjVgZt7EvU",
+      "existing_video_ref": "https://www.youtube.com/watch?v=MpjVgZt7EvU",
+      "visual_treatment": "existing_video",
+      "editorial_source": "Editor-provided YouTube link (chat, 2026-12-13)",
+      "asset_set": {
+        "video_asset_ref": "https://www.youtube.com/watch?v=MpjVgZt7EvU",
+        "voiceover_ref": "Content-data/ara-africa/spotlight/ARA-SPOTLIGHT-001/04-MpjVgZt7EvU/voiceover.md",
+        "captions_ref": "Content-data/ara-africa/spotlight/ARA-SPOTLIGHT-001/04-MpjVgZt7EvU/captions.txt",
+        "graphics_ref": "Content-data/ara-africa/spotlight/ARA-SPOTLIGHT-001/04-MpjVgZt7EvU/graphics_brief.md",
+        "preparation_status": "ready"
+      },
+      "rights_confirmed": true,
+      "rights_confirmed_by": "ARA AFRICA"
+    },
+    {
+      "position": 5,
+      "song_title": "Kalahari Freestyle (Audio Visual)",
+      "artist_name": "ARA AFRICA",
+      "source_audio_ref": "https://www.youtube.com/watch?v=hAtj86ln-YY",
+      "existing_video_ref": "https://www.youtube.com/watch?v=hAtj86ln-YY",
+      "visual_treatment": "existing_video",
+      "editorial_source": "Editor-provided YouTube link (chat, 2026-12-13)",
+      "asset_set": {
+        "video_asset_ref": "https://www.youtube.com/watch?v=hAtj86ln-YY",
+        "voiceover_ref": "Content-data/ara-africa/spotlight/ARA-SPOTLIGHT-001/05-hAtj86ln-YY/voiceover.md",
+        "captions_ref": "Content-data/ara-africa/spotlight/ARA-SPOTLIGHT-001/05-hAtj86ln-YY/captions.txt",
+        "graphics_ref": "Content-data/ara-africa/spotlight/ARA-SPOTLIGHT-001/05-hAtj86ln-YY/graphics_brief.md",
+        "preparation_status": "ready"
+      },
+      "rights_confirmed": true,
+      "rights_confirmed_by": "ARA AFRICA"
+    }
+  ],
+  "approved_by": "ARA AFRICA",
+  "approved_at": "2026-12-13 00:00:00",
+  "finalized_at": "2026-12-13 00:00:00",
+  "output_location": "Content-data/ara-africa/spotlight/ARA-SPOTLIGHT-001",
+  "breakdown": {
+    "script": "Content-data/ara-africa/spotlight/ARA-SPOTLIGHT-001/breakdown-script.md",
+    "script_end": "3:38",
+    "full_video": "Content-data/ara-africa/spotlight/ARA-SPOTLIGHT-001/song-breakdown-full-3m38.mp4",
+    "short_video_with_audio": "Content-data/ara-africa/spotlight/ARA-SPOTLIGHT-001/song-breakdown-video-with-audio.mp4",
+    "silent_short_video": "Content-data/ara-africa/spotlight/ARA-SPOTLIGHT-001/song-breakdown-video.mp4",
+    "study_notes": [
+      "Content-data/ara-africa/research/7H8D69ur6zg/notes.md",
+      "Content-data/ara-africa/research/8PCruxdKVbw/notes.md",
+      "Content-data/ara-africa/research/ZuJvFB0yiV4/notes.md",
+      "Content-data/ara-africa/research/MpjVgZt7EvU/notes.md",
+      "Content-data/ara-africa/research/hAtj86ln-YY/notes.md"
+    ],
+    "audio_source": "extracted from the artist's own uploads; rights confirmed by ARA AFRICA (chat)",
+    "voiceover": "none (no TTS); timed on-screen captions follow the script",
+    "render_status": "re-rendered 2026-12-14 from the corrected script using the actual source footage (motion, muted) with styled Archivo 900 captions",
+    "analysis_docs": {
+      "7H8D69ur6zg": "https://www.canva.com/design/DAHdkve5sOE/edit"
+    },
+    "video": {
+      "file": "Content-data/ara-africa/spotlight/ARA-SPOTLIGHT-001/song-breakdown-full-3m38.mp4",
+      "duration": "3:48 (228s)",
+      "size": "1080x1920",
+      "codecs": "h264 + aac",
+      "bytes": 43546606
+    },
+    "segment_map": [
+      {
+        "start": 0,
+        "end": 24,
+        "song": "intro",
+        "visual": "motion",
+        "clip": "Content-data/ara-africa/research/7H8D69ur6zg/video.mkv",
+        "clip_start": 0,
+        "audio_start": 0
+      },
+      {
+        "start": 24,
+        "end": 38,
+        "song": "Not Real",
+        "visual": "motion",
+        "clip": "Content-data/ara-africa/research/7H8D69ur6zg/video.mkv",
+        "clip_start": 24,
+        "audio_start": 24
+      },
+      {
+        "start": 38,
+        "end": 60,
+        "song": "Not Real (interior)",
+        "visual": "motion",
+        "clip": "Content-data/ara-africa/research/7H8D69ur6zg/video.mkv",
+        "clip_start": 38,
+        "audio_start": 38
+      },
+      {
+        "start": 60,
+        "end": 92,
+        "song": "Badimo Ba Mpitsa",
+        "visual": "motion",
+        "clip": "Content-data/ara-africa/research/8PCruxdKVbw/video.mkv",
+        "clip_start": 0,
+        "audio_start": 0
+      },
+      {
+        "start": 92,
+        "end": 126,
+        "song": "Ba Mpatla",
+        "visual": "motion",
+        "clip": "Content-data/ara-africa/research/ZuJvFB0yiV4/video.mkv",
+        "clip_start": 0,
+        "audio_start": 0
+      },
+      {
+        "start": 126,
+        "end": 156,
+        "song": "Mosetsana",
+        "visual": "motion",
+        "clip": "Content-data/ara-africa/research/MpjVgZt7EvU/video.mkv",
+        "clip_start": 0,
+        "audio_start": 0
+      },
+      {
+        "start": 156,
+        "end": 186,
+        "song": "Kalahari Freestyle",
+        "visual": "motion",
+        "clip": "Content-data/ara-africa/research/hAtj86ln-YY/video.mkv",
+        "clip_start": 0,
+        "audio_start": 0
+      },
+      {
+        "start": 186,
+        "end": 228,
+        "song": "outro",
+        "visual": "motion",
+        "clip": "Content-data/ara-africa/research/hAtj86ln-YY/video.mkv",
+        "clip_start": 30,
+        "audio_start": 30
+      }
+    ],
+    "previous_render_script": "Content-data/ara-africa/spotlight/ARA-SPOTLIGHT-001/render_full.py",
+    "render_script": "Content-data/ara-africa/spotlight/ARA-SPOTLIGHT-001/render_motion.py",
+    "caption_style": "Archivo 900 uppercase, whitespace, block bottom-aligned at y=1700, signal-blue rule; short beats set at display size",
+    "copy_in_design_folder": "design/spotlights/ara-africa/song-breakdown-full-3m38.mp4"
+  }
+}

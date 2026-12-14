@@ -1,4 +1,4 @@
-# MainStay — channel operating system
+﻿# MainStay â€” channel operating system
 
 MainStay keeps `@mainstay` alive across surfaces. It is an entertainment and
 culture curation channel, not a music channel with a manager attached. Music
@@ -8,7 +8,7 @@ stories, media, and moments that fit MainStay's point of view.
 ## What it is now
 - One account, several surfaces: TikTok, Instagram, WhatsApp, and YouTube
   (MainStay TV, weekly Top 3).
-- One voice across those surfaces — captions read like the channel, not like
+- One voice across those surfaces â€” captions read like the channel, not like
   a template with a handle pasted in.
 - One weekly music ritual: the Top-3, an editorial pick of the tracks and
   artists that mattered this week.
@@ -26,11 +26,11 @@ stories, media, and moments that fit MainStay's point of view.
 ## Structure
 ```
 agent/
-├── mainstay.db          → SQLite database (posts, assets, captions, analytics)
-├── init-db.sql          → Database schema (run once to initialize)
-├── reports/             → Weekly Top-3 markdown reports
-├── schedules/           → Weekly posting calendar exports
-└── screenshots/         → Publish confirmation screenshots
+â”œâ”€â”€ mainstay.db          â†’ SQLite database (posts, assets, captions, analytics)
+â”œâ”€â”€ init-db.sql          â†’ Database schema (run once to initialize)
+â”œâ”€â”€ reports/             â†’ Weekly Top-3 markdown reports
+â”œâ”€â”€ schedules/           â†’ Weekly posting calendar exports
+â””â”€â”€ screenshots/         â†’ Publish confirmation screenshots
 ```
 
 ## Quick Start
@@ -79,6 +79,29 @@ Requirements:
   and are reconciled against the channel before any retry.
 - No Spotify Platform data or Spotify Content is used.
 
+## Artist Spotlight Package (local, no publishing)
+
+MainStay can also prepare an on-demand artist spotlight package. The workflow is
+user-triggered via `.kiro/hooks/artist-spotlight-package.json` and uses the
+existing SQLite schema (`artist_spotlight_packages`,
+`artist_spotlight_song_entries`, `artist_spotlight_asset_sets`,
+`artist_spotlight_rights_confirmations`).
+
+Requirements:
+- One artist and exactly five distinct, ordered, editor-selected songs with
+  non-Spotify editorial sources.
+- For each song: source audio, video or visualiser, voiceover, captions, and
+  graphics.
+- Use an existing approved artist video when available; otherwise use a
+  visualiser made from the song audio, and show the substitution before approval.
+- Confirmed rights for every included song/recording/video/image/voiceover/graphic
+  and explicit editor approval before finalization.
+- Finalized output is saved under `Content-data/<artist-name>/`.
+- Incomplete or uncertain preparation is recorded as `incomplete`, never
+  `finalized`; do not overwrite an existing finalized package without an explicit
+  editor choice.
+- No publishing/scheduling to YouTube, TikTok, Instagram, WhatsApp, or any other
+  platform. No Spotify Platform data or Spotify Content is used.
 ## Platforms
 
 | Platform | Handle |
@@ -86,7 +109,7 @@ Requirements:
 | TikTok | @mainstay |
 | Instagram | @mainstay |
 | WhatsApp | MainStay channel |
-| YouTube | @mainstay — MainStay TV |
+| YouTube | @mainstay â€” MainStay TV |
 
 The YouTube channel is a Brand Account under the editor's Google account, kept
 separate from their personal channel. Channel copy, art and setup checklist:
@@ -109,9 +132,9 @@ never moves assets out of `Content-data/`. The roster can grow or change as
 MainStay's editorial coverage broadens.
 
 ## Operating rules
-- All media assets live in `Content-data/` — never move them
+- All media assets live in `Content-data/` â€” never move them
 - The channel will not post the same content to the same surface within 48 hours
-- WhatsApp is broadcast-only — max 2 posts per week
+- WhatsApp is broadcast-only â€” max 2 posts per week
 - If a surface blocks automation, the agent outputs a manual guide with a
   copy-paste caption
 - The weekly Top-3 is the channel's signature music feature within its broader editorial mix, not an afterthought
@@ -120,5 +143,7 @@ MainStay's editorial coverage broadens.
 - If the roster changes, update `Content-data/` folders and `init-db.sql` seed
   together; the channel name and handles are separate from the roster
 - The DB schema, posts, captions, and analytics carry the surface and the
-  asset — not the channel name directly — so most of the machine survives a
+  asset â€” not the channel name directly â€” so most of the machine survives a
   roster or concept change intact
+
+

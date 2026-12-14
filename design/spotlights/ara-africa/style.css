@@ -1,0 +1,287 @@
+/* MainStay TV — artist spotlight card
+   Direction: category standard (same system as release cards), executed at craft bar.
+   Animate: one authored reveal sequence (rule wipe -> hero rise -> action settle).
+   Colorize: blue-tinted ink scrim depth; one-accent rule preserved (blue only on mark/rule/play icon). */
+
+@font-face {
+  font-family: "Archivo";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("assets/fonts/archivo-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6-02DA,
+    U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191,
+    U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Archivo";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("assets/fonts/archivo-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7,
+    U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F,
+    U+1EF2-1EFF, U+2000, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F,
+    U+A720-A7FF;
+}
+
+:root {
+  --ink: #111827;
+  --paper: #ffffff;
+  --blue: #2563eb;
+  --muted: #cbd5e1; /* blue-tinted slate, never neutral gray */
+  --line: rgba(255, 255, 255, 0.42);
+  /* Colorize: ink field carries a restrained blue cast for depth (not a second accent). */
+  --ink-deep: #0b1220;
+  --ink-blue: #0f1a2e;
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: var(--ink);
+  color: var(--paper);
+  font-family: "Archivo", sans-serif;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: geometricPrecision;
+}
+
+img { display: block; }
+
+.card {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: var(--ink);
+}
+
+.photo {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 28%;
+  filter: saturate(0.82) brightness(0.88) contrast(1.06);
+  transform: scale(1.03);
+}
+
+/* Colorized scrim: ink field with a subtle blue depth, keeping type legible. */
+.scrim {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(
+      to top,
+      var(--ink-deep) 0%,
+      rgba(11, 18, 32, 0.97) 18%,
+      rgba(15, 26, 46, 0.72) 42%,
+      rgba(17, 24, 39, 0.18) 74%,
+      rgba(17, 24, 39, 0.06) 100%
+    ),
+    linear-gradient(
+      135deg,
+      rgba(37, 99, 235, 0.10) 0%,
+      rgba(37, 99, 235, 0.0) 38%
+    );
+}
+
+.topbar {
+  position: absolute;
+  left: var(--gutter);
+  right: var(--gutter);
+  top: var(--gutter);
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  font-size: var(--brand-size);
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--paper);
+  white-space: nowrap;
+}
+
+.brand__mark {
+  width: 0.62em;
+  height: 0.62em;
+  flex: none;
+  background: var(--blue);
+  border-radius: 2px;
+}
+
+.series {
+  font-size: var(--series-size);
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--paper);
+  border: 1.5px solid var(--line);
+  border-radius: 2px;
+  padding: 0.72em 0.95em;
+  white-space: nowrap;
+}
+
+.hero {
+  position: absolute;
+  left: var(--gutter);
+  right: var(--gutter);
+  bottom: var(--bottom);
+  max-width: var(--hero-width, none);
+}
+
+.rule {
+  width: var(--rule-width);
+  height: var(--rule-height);
+  background: var(--blue);
+  margin-bottom: var(--rule-gap);
+  transform-origin: left center;
+}
+
+.meta {
+  font-size: var(--meta-size);
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: var(--meta-gap);
+}
+
+.artist {
+  font-size: var(--artist-size);
+  font-weight: 900;
+  line-height: 0.87;
+  letter-spacing: -0.045em;
+  text-transform: uppercase;
+  color: var(--paper);
+}
+
+.track {
+  font-size: var(--track-size);
+  font-weight: 500;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  color: var(--paper);
+  margin-top: var(--track-gap);
+}
+
+.action {
+  display: flex;
+  align-items: center;
+  gap: var(--action-gap);
+  margin-top: var(--action-top);
+}
+
+.cta {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--cta-gap);
+  background: var(--paper);
+  color: var(--ink);
+  border: 0;
+  border-radius: 3px;
+  padding: var(--cta-pad-y) var(--cta-pad-x);
+  font-family: inherit;
+  font-size: var(--cta-size);
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.cta__icon {
+  width: var(--icon-size);
+  height: var(--icon-size);
+  flex: none;
+  fill: var(--blue);
+}
+
+.handle {
+  font-size: var(--handle-size);
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+/* ── Per-format metrics ── */
+.card--tiktok {
+  --gutter: 76px;
+  --bottom: 150px;
+  --brand-size: 30px;
+  --series-size: 23px;
+  --rule-width: 132px;
+  --rule-height: 9px;
+  --rule-gap: 40px;
+  --meta-size: 29px;
+  --meta-gap: 30px;
+  --artist-size: 140px;
+  --track-size: 58px;
+  --track-gap: 26px;
+  --action-gap: 32px;
+  --action-top: 58px;
+  --cta-gap: 20px;
+  --cta-pad-y: 36px;
+  --cta-pad-x: 52px;
+  --cta-size: 37px;
+  --icon-size: 34px;
+  --handle-size: 27px;
+}
+
+/* ── Motion: one authored reveal (focal) + quiet continuity. ── */
+@keyframes photo-settle {
+  from { transform: scale(1.06); filter: saturate(0.62) brightness(0.78) contrast(1.08); }
+  to { transform: scale(1.03); filter: saturate(0.82) brightness(0.88) contrast(1.06); }
+}
+@keyframes rule-wipe {
+  from { transform: scaleX(0); opacity: 0.6; }
+  to { transform: scaleX(1); opacity: 1; }
+}
+@keyframes rise {
+  from { opacity: 0; transform: translateY(28px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes fade {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.photo { animation: photo-settle 900ms var(--ease-out) both; }
+.topbar { animation: fade 500ms var(--ease-out) 120ms both; }
+.rule { animation: rule-wipe 520ms var(--ease-out) 180ms both; }
+.meta { animation: rise 620ms var(--ease-out) 260ms both; }
+.artist { animation: rise 700ms var(--ease-out) 320ms both; }
+.track { animation: rise 700ms var(--ease-out) 420ms both; }
+.action { animation: rise 700ms var(--ease-out) 520ms both; }
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
