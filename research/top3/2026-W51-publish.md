@@ -1,20 +1,24 @@
 # Top 3 — Week 51 — publish & post kit
 
-Package `2026-W51-top3` is **draft** (not approved, not published). Recording
-rights for the three picks are confirmed 2026-12-17. Title, description,
-thumbnail and social graphics are ready. The finished video is **not rendered**
-yet, so do not post.
+Package `2026-W51-top3` is **draft** (not approved, not published). Track
+recordings for the three picks are confirmed 2026-12-17 by oatees (@mainstay).
+Title, description, thumbnail and social cards are ready for review, in Blue on
+Ink. Source-video excerpt clearance and editor approval are pending.
+
+Only the **30-second silent text-only fallback draft** is rendered. The final
+1:26 source-excerpt cut with audio is **not rendered** because the three source
+clips are missing from the workspace. Do not post yet.
 
 ## Assets
 
 | Asset | Path | State |
 |---|---|---|
-| Video (16:9, 1:26) | `Content-data/top3/2026-W51/top3-2026-W51.mp4` | Missing — render after source clips are placed |
-| Video vertical (9:16, 1:26, 1080×1920) | `Content-data/top3/2026-W51/top3-2026-W51-vertical.mp4` | Missing — render after source clips are placed |
-| YouTube thumbnail (1280×720) | `brand/graphics/yt-top3-2026-W51.png` | Ready, in-house typographic |
-| Instagram graphic (1080×1350) | `brand/graphics/ig-top3-2026-W51.png` | Ready, in-house typographic |
-| TikTok graphic (1080×1920) | `brand/graphics/tiktok-top3-2026-W51.png` | Ready, in-house typographic |
-| WhatsApp graphic (1080×1080) | `brand/graphics/whatsapp-top3-2026-W51.png` | Ready, in-house typographic |
+| Video (16:9) | `Content-data/top3/2026-W51/top3-2026-W51.mp4` | Fallback draft rendered: 30s, silent, text-only Blue on Ink. Final 1:26 source-excerpt cut with audio not rendered (source clips missing). |
+| Video vertical (9:16, 1080×1920) | `Content-data/top3/2026-W51/top3-2026-W51-vertical.mp4` | Fallback draft rendered: 30s, silent, text-only Blue on Ink. Final 1:26 source-excerpt cut with audio not rendered (source clips missing). |
+| YouTube thumbnail (1280×720) | `brand/graphics/yt-top3-2026-W51.png` | Ready for review, in-house Blue on Ink, text-only |
+| Instagram graphic (1080×1350) | `brand/graphics/ig-top3-2026-W51.png` | Ready for review, in-house Blue on Ink, text-only |
+| TikTok graphic (1080×1920) | `brand/graphics/tiktok-top3-2026-W51.png` | Ready for review, in-house Blue on Ink, text-only |
+| WhatsApp graphic (1080×1080) | `brand/graphics/whatsapp-top3-2026-W51.png` | Ready for review, in-house Blue on Ink, text-only |
 
 Use the silent-source-graphic cards as covers. They contain no source stills, so
 they do not depend on thumbnail-imagery clearance. The three-panel
@@ -25,17 +29,17 @@ cleared.
 
 | Platform | Account |
 |---|---|
-| YouTube | MainStay TV (Brand Account) — verify current channel state before upload |
+| YouTube | MainStay TV (Brand Account), `@mainstaytv` — verify current channel state before upload |
 | TikTok | https://www.tiktok.com/@mainstaytv267 |
 | Instagram | https://www.instagram.com/mainstaytv/ |
 | WhatsApp channel | https://whatsapp.com/channel/0029Vb6nwGOATRStcXTDpb2B |
 
-Live handles are `@mainstaytv` (IG) and `@mainstaytv267` (TikTok). The brand
-cards keep the existing `@mainstay` YouTube handle.
+Live handles are `@mainstaytv` (YouTube, Instagram, WhatsApp) and `@mainstaytv267`
+(TikTok). Captions and cards use these handles.
 
 ## YouTube (package destination)
 
-1. Render `top3-2026-W51.mp4`; confirm clip, thumbnail and finished-video clearance.
+1. Place the three source clips in `research/<id>/video.mp4` and render the 1:26 cuts, or approve the text-only fallback as final with audio. Confirm source-excerpt clearance. Confirm review of the thumbnail, social cards, and finished video.
 2. Get explicit editor approval (status → `approved`).
 3. Upload `top3-2026-W51.mp4` to the MainStay TV channel.
 4. Title: `Top 3 SA Hip-Hop This Week: Gino Luka, MACK., ZIS | MainStay`
@@ -64,7 +68,7 @@ New Top 3 every week. Subscribe for the next one.
 Music and rights remain with the artists and their rights holders. Featured for editorial coverage.
 ```
 
-6. Thumbnail: `yt-top3-2026-W51.png`.
+6. Thumbnail: `yt-top3-2026-W51.png` (Blue on Ink, text-only).
 7. Publish, then record the video URL against the package (status → `published`).
 
 ## TikTok — @mainstaytv267
