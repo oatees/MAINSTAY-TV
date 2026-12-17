@@ -24,11 +24,18 @@ FONT_PATH = Path(os.environ.get("MAINSTAY_FONT", "/tmp/fonts/Archivo.ttf"))
 
 WEEK = "2026-W51"
 DISPLAY_WEEK = "WEEK 51"
+<<<<<<< Updated upstream
 CATEGORY = "SA HIP-HOP"
 TRACKS = [
     ("Crash Out Like Ye", "Gino Luka"),
     ("Time O’clock", "MACK."),
     ("Deep In My Heart", "ZIS & The Curator"),
+=======
+TRACKS = [
+    ("01", "Deep In My Heart", "ZIS & The Curator", "cxVWKLM7QjA"),
+    ("02", "Time O’clock", "MACK.", "31NhhaS12DU"),
+    ("03", "Crash Out Like Ye", "Gino Luka", "bSFHXYu2Rnk"),
+>>>>>>> Stashed changes
 ]
 
 HANDLE_YT = "@mainstaytv"
@@ -229,9 +236,17 @@ def make_instagram():
     draw.rectangle([0, 0, 13, h], fill=BLUE)
     left, right = 72, w - 72
 
+<<<<<<< Updated upstream
     lockup(draw, left, 70, 22, 14)
     sticker(img, right - sticker_width(DISPLAY_WEEK, 22), 58, DISPLAY_WEEK, size=22)
     draw = ImageDraw.Draw(img)
+=======
+    hero = Image.open(ROOT / "research" / "thumbnails" / "bSFHXYu2Rnk.jpg").convert("RGB")
+    hero = cover(hero, (1080, 760))
+    hero = hero.filter(ImageFilter.GaussianBlur(0.2)).convert("RGBA")
+    hero = Image.alpha_composite(hero, Image.new("RGBA", (1080, 760), (11, 31, 58, 72)))
+    img.paste(hero.convert("RGB"), (0, 0))
+>>>>>>> Stashed changes
 
     hero_size = 300
     hero_y = 138
@@ -241,6 +256,7 @@ def make_instagram():
     hero_bbox = draw.textbbox((left - 8, hero_y), "TOP", font=tf)
     draw.text((left - 8 + top_w + 34, hero_y), "3", font=tf, fill=BLUE)
 
+<<<<<<< Updated upstream
     rule_y = hero_bbox[3] + 38
     draw.rectangle([left, rule_y, left + 148, rule_y + 8], fill=BLUE)
 
@@ -248,11 +264,22 @@ def make_instagram():
     cat_y = rule_y + 32
     draw.text((left, cat_y), CATEGORY, font=cat_font, fill=TEXT)
     cat_bbox = draw.textbbox((left, cat_y), CATEGORY, font=cat_font)
+=======
+    d.text((64, 154), "01", font=f("ariblk.ttf", 210), fill=BLUE)
+    title = f("ariblk.ttf", 124)
+    d.text((64, 430), "CRASH OUT", font=title, fill=WHITE)
+    d.text((64, 548), "LIKE YE", font=title, fill=WHITE)
+
+    d.rectangle((64, 790, 1016, 792), fill=(203, 213, 225, 110))
+    d.text((64, 835), "THIS WEEK'S", font=f("segoeuib.ttf", 28), fill=SLATE)
+    d.text((64, 872), "TOP 3 · WEEK 51", font=f("ariblk.ttf", 82), fill=WHITE)
+>>>>>>> Stashed changes
 
     sub_y = cat_bbox[3] + 28
     tracked(draw, (left, sub_y), "NEW TOP 3 EVERY WEEK", font(20, 700), MUTED, 3.0)
     sub_bottom = sub_y + 22
 
+<<<<<<< Updated upstream
     track_rows(draw, left, right, top=sub_bottom + 76, row_h=212, title_size=60,
                artist_size=28, artist_gap=74, rule_gap=172, num_size=27)
 
@@ -261,6 +288,11 @@ def make_instagram():
     path = OUT / f"ig-top3-{WEEK}.png"
     img.save(path, "PNG", optimize=True)
     return path
+=======
+    d.rectangle((64, 1268, 210, 1274), fill=BLUE)
+    d.text((64, 1288), "@mainstay", font=f("segoeui.ttf", 22), fill=MUTED)
+    img.save(OUT / f"ig-top3-{WEEK}.png", optimize=True)
+>>>>>>> Stashed changes
 
 
 def make_tiktok():
@@ -270,9 +302,23 @@ def make_tiktok():
     draw.rectangle([0, 0, 15, h], fill=BLUE)
     left, right = 72, w - 72
 
+<<<<<<< Updated upstream
     lockup(draw, left, 138, 24, 15)
     sticker(img, right - sticker_width(DISPLAY_WEEK, 24), 126, DISPLAY_WEEK, size=24)
     draw = ImageDraw.Draw(img)
+=======
+    # Real video thumbnail strip; no stock imagery.
+    source = [
+        (ROOT / "research" / "thumbnails" / "cxVWKLM7QjA.jpg", "DEEP IN MY HEART", "03"),
+        (ROOT / "research" / "thumbnails" / "31NhhaS12DU.jpg", "TIME O’CLOCK", "02"),
+        (ROOT / "research" / "thumbnails" / "bSFHXYu2Rnk.jpg", "CRASH OUT LIKE YE", "01"),
+    ]
+    strip_h = 830
+    for i, (path, title_text, num) in enumerate(source):
+        box_y = i * 770
+        photo = cover(Image.open(path).convert("RGB"), (1080, 770))
+        img.paste(photo, (0, box_y))
+>>>>>>> Stashed changes
 
     hero_size = 310
     hero_y = 236
@@ -282,14 +328,23 @@ def make_tiktok():
     hero_bbox = draw.textbbox((left - 8, hero_y), "TOP", font=tf)
     draw.text((left - 8 + top_w + 36, hero_y), "3", font=tf, fill=BLUE)
 
+<<<<<<< Updated upstream
     rule_y = hero_bbox[3] + 42
     draw.rectangle([left, rule_y, left + 164, rule_y + 9], fill=BLUE)
+=======
+    d.rectangle((0, 0, w, 260), fill=(11, 31, 58, 238))
+    d.rectangle((64, 84, 118, 92), fill=BLUE)
+    logo(d, 64, 112, 1.0)
+    d.text((64, 270), DISPLAY_WEEK, font=f("segoeuib.ttf", 32), fill=SLATE)
+    d.text((64, 318), "TOP 3", font=f("ariblk.ttf", 130), fill=WHITE)
+>>>>>>> Stashed changes
 
     cat_font = font(72, 900)
     cat_y = rule_y + 34
     draw.text((left, cat_y), CATEGORY, font=cat_font, fill=TEXT)
     cat_bbox = draw.textbbox((left, cat_y), CATEGORY, font=cat_font)
 
+<<<<<<< Updated upstream
     sub_y = cat_bbox[3] + 28
     tracked(draw, (left, sub_y), "NEW TOP 3 EVERY WEEK", font(22, 700), MUTED, 3.4)
     sub_bottom = sub_y + 24
@@ -302,6 +357,11 @@ def make_tiktok():
     path = OUT / f"tiktok-top3-{WEEK}.png"
     img.save(path, "PNG", optimize=True)
     return path
+=======
+    d.rectangle((64, 1794, 210, 1800), fill=BLUE)
+    d.text((64, 1820), "@mainstaytv267", font=f("segoeui.ttf", 24), fill=MUTED)
+    img.save(OUT / f"tiktok-top3-{WEEK}.png", optimize=True)
+>>>>>>> Stashed changes
 
 
 def make_whatsapp():
@@ -311,6 +371,7 @@ def make_whatsapp():
     draw.rectangle([0, 0, 13, h], fill=BLUE)
     left, right = 64, w - 64
 
+<<<<<<< Updated upstream
     lockup(draw, left, 50, 19, 12)
     sticker(img, right - sticker_width(DISPLAY_WEEK, 20), 40, DISPLAY_WEEK, size=20)
     draw = ImageDraw.Draw(img)
@@ -322,6 +383,15 @@ def make_whatsapp():
     top_w = draw.textlength("TOP", font=tf)
     hero_bbox = draw.textbbox((left - 6, hero_y), "TOP", font=tf)
     draw.text((left - 6 + top_w + 24, hero_y), "3", font=tf, fill=BLUE)
+=======
+    photo = cover(Image.open(ROOT / "research" / "thumbnails" / "bSFHXYu2Rnk.jpg").convert("RGB"), (1080, 650))
+    img.paste(photo, (0, 0))
+
+    d = ImageDraw.Draw(img)
+    d.rectangle((64, 84, 118, 92), fill=BLUE)
+    logo(d, 64, 112, 1.0)
+    d.text((64, 180), DISPLAY_WEEK, font=f("segoeuib.ttf", 34), fill=SLATE)
+>>>>>>> Stashed changes
 
     rule_y = hero_bbox[3] + 30
     draw.rectangle([left, rule_y, left + 124, rule_y + 7], fill=BLUE)
@@ -331,6 +401,7 @@ def make_whatsapp():
     draw.text((left, cat_y), CATEGORY, font=cat_font, fill=TEXT)
     cat_bbox = draw.textbbox((left, cat_y), CATEGORY, font=cat_font)
 
+<<<<<<< Updated upstream
     sub_y = cat_bbox[3] + 22
     tracked(draw, (left, sub_y), "NEW TOP 3 EVERY WEEK", font(17, 700), MUTED, 2.6)
     sub_bottom = sub_y + 20
@@ -350,3 +421,17 @@ if __name__ == "__main__":
     for make in (make_youtube, make_instagram, make_tiktok, make_whatsapp):
         p = make()
         print(f"saved {p.relative_to(ROOT)} ({Image.open(p).size[0]}x{Image.open(p).size[1]})")
+=======
+    d.rectangle((64, 1032, 210, 1038), fill=BLUE)
+    d.text((64, 1050), "@mainstay", font=f("segoeui.ttf", 20), fill=MUTED)
+    img.save(OUT / f"whatsapp-top3-{WEEK}.png", optimize=True)
+
+
+make_instagram()
+make_tiktok()
+make_whatsapp()
+print("saved:")
+print(OUT / f"ig-top3-{WEEK}.png")
+print(OUT / f"tiktok-top3-{WEEK}.png")
+print(OUT / f"whatsapp-top3-{WEEK}.png")
+>>>>>>> Stashed changes

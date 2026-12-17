@@ -22,3 +22,8 @@ __pycache__/
 # OS
 Thumbs.db
 .DS_Store
+tools/make_top3_social_graphics.py
+tools/make_top3_social_graphics.py
+tools/make_top3_vertical.py
+tools/make_top3_social_graphics.py
+*.py
