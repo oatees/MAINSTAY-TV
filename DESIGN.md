@@ -1,117 +1,159 @@
 ---
 name: MainStay TV
-description: Street-authentic South African culture and music curation, one voice across social surfaces.
+description: Blue-on-ink street-poster identity for young South African culture and music curation, one system across social surfaces.
 colors:
-  ink: "#111827"
-  paper: "#ffffff"
-  signal-blue: "#2563eb"
-  muted-slate: "#cbd5e1"
+  ink: "#0B1220"
+  accent-blue: "#3B8CFF"
+  soft-blue: "#9CC4FF"
+  paper: "#F6F8FC"
+  body: "#C7D3E6"
+  muted: "#8395B0"
+  rule: "#22314A"
 typography:
   display:
     fontFamily: "Archivo, sans-serif"
-    fontSize: "140px"
+    fontSize: "220px"
     fontWeight: 900
-    lineHeight: 0.87
-    letterSpacing: "-0.045em"
+    lineHeight: 0.82
+    letterSpacing: "-0.04em"
   title:
     fontFamily: "Archivo, sans-serif"
-    fontSize: "58px"
-    fontWeight: 500
-    lineHeight: 1.15
-    letterSpacing: "-0.02em"
+    fontSize: "60px"
+    fontWeight: 900
+    lineHeight: 1
+    letterSpacing: "-0.03em"
   label:
     fontFamily: "Archivo, sans-serif"
-    fontSize: "23px"
+    fontSize: "22px"
     fontWeight: 700
     lineHeight: 1
-    letterSpacing: "0.14em"
+    letterSpacing: "0.16em"
+  body:
+    fontFamily: "Archivo, sans-serif"
+    fontSize: "38px"
+    fontWeight: 500
+    lineHeight: 1.3
+    letterSpacing: "0"
 rounded:
-  xs: "2px"
-  sm: "3px"
+  none: "0px"
 spacing:
-  md: "56px"
+  md: "72px"
 components:
-  cta:
-    backgroundColor: "{colors.paper}"
+  sticker-tag:
+    backgroundColor: "{colors.accent-blue}"
     textColor: "{colors.ink}"
-    rounded: "{rounded.sm}"
-    padding: "36px 52px"
-  series-tag:
-    textColor: "{colors.paper}"
-    rounded: "{rounded.xs}"
+    rounded: "{rounded.none}"
     padding: "0.72em 0.95em"
+  edge-bar:
+    backgroundColor: "{colors.accent-blue}"
+    width: "14px"
 ---
 
 # Design System: MainStay TV
 
 ## Overview
-**Creative North Star: "The Category Standard"**
+**Creative North Star: "Blue on Ink"**
 
-MainStay TV's visual identity is the arrangement the category already ships, executed without compromise: real artist photography under a dark ink field, the track set in heavy white display type, and one unambiguous play action. The direction was chosen deliberately as the standing exit — convention is the commitment here, not a starting point to subvert. There is no irony, no smuggled quirk, and no attempt to look novel for its own sake. The craft bar is set by Spotify Wrapped, Boiler Room and OkayAfrica: confident type, authentic imagery, and editorial restraint.
+MainStay TV looks like a street poster for South African culture, not a corporate news card. The system is built for young culture and music fans: one deep ink field, one electric blue accent, heavy Archivo type and flat poster shapes. It should feel direct, loud and current, while staying easy to read in a fast feed.
 
-The system is built for the formats the channel actually publishes to — TikTok, Instagram, WhatsApp and YouTube — and keeps one palette, one typeface and one component language across all four. What changes per surface is the canvas and the scale, never the identity. The photograph carries the emotion; the type carries the fact; the blue accent carries the signal.
+The Blue on Ink direction was confirmed on 2026-12-17 after the brand review. It replaces the earlier navy "category standard" look with ink `#0B1220` and accent blue `#3B8CFF`. The name, the voice, "here to stay" and Archivo stay; the corporate navy, hairline borders and rounded cards go.
+
+The system runs across YouTube, Instagram, TikTok and WhatsApp. One palette, one typeface and one component language travel across all four. The canvas and scale change per surface; the identity does not.
 
 **Key Characteristics:**
-- Real artist photography only; no generated stand-ins or decorative gradients standing in for a subject.
-- A dark ink field built from a scrim, so white type always has a legible ground.
-- One accent — signal blue — used for the mark, the rule and the play icon.
-- Heavy Archivo display with tight tracking, set against small widely-tracked labels.
-- Bottom-anchored hero on portrait formats; a left-to-right type field on landscape.
+- An ink field with a soft blue wash on one side.
+- One accent blue used as a shape: edge bar, sticker tag, rule, rank number, or one word of a headline.
+- White display type paired with blue for the key word or character (`TOP 3`, `MAINSTAY TV`, `NEW DROP`, `M S`).
+- Square corners, flat fills, no shadows.
+- Poster devices: a left edge bar, rotated sticker tags, a ticker strip and a ghost `TV`.
+- Text-only cards are allowed. Real artist photography appears only when rights are cleared.
 
 ## Colors
-A four-colour system: deep ink ground, pure paper type and surfaces, one signal blue, and a blue-tinted slate for secondary copy. Secondary text is tinted from the ground's hue, never neutral gray.
+One ink ground, one accent blue and blue-tinted tones for copy and rules. No second accent.
 
 ### Primary
-- **Ink** (#111827): The ground beneath every photograph and the field behind all type.
-- **Paper** (#ffffff): Display type, labels, the CTA surface and the play-card background.
-- **Signal Blue** (#2563eb): The brand square, the hero rule and the play triangle. The only accent; it does real signalling work.
+- **Ink** (#0B1220): The ground for every card, banner, avatar and template.
+- **Accent Blue** (#3B8CFF): The only accent. Edge bars, sticker tags, rules, rank numbers, the second display word, the `S` in the avatar and `TV` in the wordmark.
+- **Paper** (#F6F8FC): Display type and primary copy on ink.
 
-### Neutral
-- **Muted Slate** (#cbd5e1): Secondary meta and handle text on the dark field.
-- **Hairline** (rgba(255, 255, 255, 0.42)): The border on the Weekly Top 3 tag.
+### Supporting
+- **Soft Blue** (#9CC4FF): Brand lockup, small labels and highlight labels.
+- **Body** (#C7D3E6): Body copy and taglines.
+- **Muted** (#8395B0): Handles and secondary meta.
+- **Rule** (#22314A): Dividers, track separators and ghost background letters.
+- **Blue Wash** (accent blue at up to 13% opacity): A soft wash from one side for depth. It never replaces the ink ground.
 
-**The One Accent Rule.** Blue appears only on the mark, the hero rule and the play icon. When a new element needs emphasis, it earns it through scale or weight, not a second colour.
+**The One Accent Rule.** Blue is the only accent colour. Do not add lime, orange, red or the old navy. Blue earns attention through scale and shape, not by becoming decoration everywhere.
 
 ## Typography
-Archivo, self-hosted as a variable font (100–900), serves every role. It is a contemporary grotesk with enough weight range to move from a quiet label to a wall-scale display without changing families. The display face is set tight; the labels are set wide; the two never meet in the middle.
+Archivo, as a variable font, serves every role. The display face is heavy and tight; labels are small and wide; body copy stays plain and short.
 
 ### Hierarchy
-- **Display / Artist name** (weight 900, line-height 0.87, tracking -0.045em): Uppercase, bottom-anchored, the largest element on the card. Scales by format — 140px on TikTok, 116px on Instagram, 102px on WhatsApp, 88px on YouTube.
-- **Title / Track name** (weight 500, line-height 1.15, tracking -0.02em): Quoted, sentence case, directly beneath the artist name.
-- **Label / Brand and series** (weight 700–800, tracking 0.12–0.16em, uppercase): Small, wide, always at the top edge of the card.
+- **Display** (weight 900, line-height 0.82–0.9, tracking about -0.03 to -0.04em): Uppercase, stacked and paired white + blue. Scales by surface from 148px on the YouTube Top 3 card to 300–320px on portrait cards.
+- **Title / Track name** (weight 900): White, sentence case, fitted to the column. Never clipped.
+- **Label** (weight 700–800, tracking 0.12–0.18em, uppercase): Brand lockup, sticker text and small section labels in soft blue, ink or muted.
+- **Body** (weight 400–500, line-height about 1.3): One short line or block in body colour: artist credits, taglines and handles.
 
-**The Two Voices Rule.** Display is tight and heavy; labels are small and widely tracked. A label must never grow into a second headline.
+**The Two Voices Rule.** Display is heavy and tight; labels are small and wide. A label never grows into a second headline.
 
 ## Layout
-Portrait cards (TikTok 1080×1920, Instagram 1080×1350, WhatsApp 1080×1080) share one composition: brand lockup top-left, bordered series tag top-right, and a bottom-anchored hero containing rule, artist, track and action. Gutters scale with the canvas (76px down to 56px); the hero sits 150px to 82px above the bottom edge. The landscape YouTube card (1280×720) keeps the same content order but builds a left-to-right dark type field so the card reads at a 168×92px thumbnail. The hero is capped at 660px there; the photograph owns the right side.
+The kit is built on a few repeatable parts:
+- **Edge bar:** a solid accent-blue bar on the left edge, 14–18px wide, full height on templates, Top 3 cards and the WhatsApp header.
+- **Lockup:** blue square plus `MAINSTAY TV` in tracked soft blue, top-left. The Top 3 card uses `MAINSTAY · WEEKLY TOP 3`.
+- **Sticker tag:** a square-cornered blue rectangle, rotated −4°, with ink heavy caps. One per card: `WEEK 51`, `NEW DROP`, `HERE TO STAY`, `CULTURE DROP`, `WATCH NOW`.
+- **Hero:** giant stacked words, white first and blue second, a short blue rule and a body line.
+- **Ticker strip:** a blue band edge to edge with ink caps: `NEW TOP 3 EVERY WEEK · HERE TO STAY`. Used on vertical templates.
+- **Ghost TV:** oversized `TV` in Rule colour low on the right. It is texture only; keep it clear of body copy.
+- **Footer:** blue square plus handle bottom-left. Use `@mainstaytv` on YouTube, Instagram and WhatsApp; use `@mainstaytv267` on TikTok.
+
+**Formats:** YouTube banner 2560×1440 (1546×423 centre safe area), YouTube avatar 800×800 (shown at 98px), watermark 150×150, Top 3 thumbnail 1280×720; Instagram profile 1080×1080, feed 1080×1350 (Top 3) and 1080×1080 (template), Story 1080×1920, highlights 1080×1080; TikTok profile 1080×1080 and cover 1080×1920; WhatsApp profile 1080×1080, status 1080×1920 and channel header 1910×1000.
 
 ## Elevation & Depth
-No shadows. Depth comes entirely from tonal layering: a photograph under a bottom-weighted or left-weighted ink scrim. The scrim is the only depth device and it is structural — it guarantees legibility rather than decorating the card.
+No shadows. Depth comes from flat tonal layers: an ink ground, a soft blue wash on one side, and a ghost `TV` in Rule colour. Sticker tags are flat fills with a slight rotation; they cast no shadow.
 
-**Shadow Vocabulary:** none by design; use the scrim gradient instead.
+**Shadow Vocabulary:** none by design.
 
 ## Shapes
-Corners are nearly square — 3px on the CTA, 2px on the series tag and the brand mark. Nothing is a pill, nothing is heavily rounded. Borders are a single 1.5px hairline on the series tag only. The blue rule is a hard-edged rectangle; the play icon is a single filled triangle.
+Corners are square. There are no rounded cards, no hairline cards and no border frames. Sticker tags, rules and edge bars are hard-edged rectangles. The avatar is an open ink field with no enclosing card: white `M`, blue `S`, blue rule and a tracked `MAINSTAY TV` label.
 
 ## Components
-### Primary CTA
-A white, near-square-cornered action with the play triangle on the left and the action named in uppercase. It is the only filled surface on the card and the only place where ink sits on paper.
-
-### Series Tag
-A hairline-bordered rectangle holding "Weekly Top 3" in wide tracked caps. It marks the ritual without becoming a headline.
-
 ### Brand Lockup
-A small blue square followed by "MAINSTAY TV" in heavy tracked caps. One lockup, top-left, on every format.
+A small accent-blue square followed by `MAINSTAY TV` in tracked soft-blue caps. One lockup, top-left, on every template.
+
+### Sticker Tag
+A blue rectangle rotated −4° with ink bold caps. It carries a short marker (`WEEK 51`) or a short phrase (`NEW DROP`, `HERE TO STAY`). Use one per card and keep the text short.
+
+### Blue Rule
+A hard-edged accent-blue bar, 120–240px wide and 6–10px high, below the hero.
+
+### Ticker Strip
+A full-width accent-blue band with ink heavy caps. On vertical templates it carries `NEW TOP 3 EVERY WEEK · HERE TO STAY`.
+
+### Avatar and Monogram
+White `M` plus blue `S` in Archivo 900, a blue rule and `MAINSTAY TV` in tracked soft blue. Centered so it survives a circular crop: checked at 128, 98, 64 and 48px, where the M and S stay clear. Used for the 800×800 YouTube avatar and the 1080×1080 Instagram, TikTok and WhatsApp profile pictures and monogram.
+
+### Top 3 Card
+The weekly card is the anchor asset and uses the same system on all four surfaces. On landscape it splits into a left type field and a right track list; on portrait the list runs below the hero.
+- Left/top: lockup, `TOP` white + `3` blue, blue rule, category (`SA HIP-HOP`), week sticker, `NEW TOP 3 EVERY WEEK`.
+- Track list: ranks `01`–`03` in soft blue, titles in white weight 900, artists in body colour, Rule dividers. Keep the editor's order.
+- Top 3 is editor-selected, not a data ranking. Do not add views, charts or streaming claims.
+- Text-only is valid. Use real source imagery only after rights clearance, and never move files out of `Content-data/`.
+- W51 is the first week generated in Blue on Ink. W49 and W50 cards are historical archive in the old palette.
 
 ## Do's and Don'ts
 ### Do:
-- **Do** use real photography from `Content-data/`; copy the asset into the build folder, never move the original.
-- **Do** keep the scrim between the photograph and every piece of type.
-- **Do** name the action on the CTA and keep it as the only filled surface.
-- **Do** scale the type ramp per format while keeping the palette and component language fixed.
+- **Do** use ink `#0B1220` and accent blue `#3B8CFF` as the base pair.
+- **Do** pair a white display word with one blue word or number.
+- **Do** keep the blue edge bar, square sticker tags, soft-blue lockup and blue square by the handle.
+- **Do** use the live handle for each surface: `@mainstaytv` or `@mainstaytv267`.
+- **Do** use real photography only from `Content-data/` with cleared rights; copy the asset, never move the original.
+- **Do** keep safe zones clear: the banner's 1546×423 centre strip and the bottom UI zone on vertical video.
+- **Do** let type size and weight do the work.
 
 ### Don't:
-- **Don't** add a second accent colour or let blue become decoration.
-- **Don't** invent claims — availability, metrics, rankings or integrations — to fill space.
-- **Don't** use a generated or stock face as a stand-in for an artist.
-- **Don't** replace the category-standard composition with a novelty layout; convention is the commitment.
+- **Don't** add a second accent colour or reuse the old navy palette in new work.
+- **Don't** use rounded cards, hairline borders, shadows or glows.
+- **Don't** use a generated or stock face as an artist stand-in.
+- **Don't** invent metrics, rankings, availability or integrations.
+- **Don't** put explicit lyrics or content notes on a card face; keep notes in captions and video descriptions.
+- **Don't** crowd a sticker or ticker with long copy.

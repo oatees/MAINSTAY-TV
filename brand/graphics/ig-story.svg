@@ -1,19 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920">
   <defs>
-    <linearGradient id="wash" x1="0.55" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#0B1F3A" stop-opacity="0"/>
-      <stop offset="100%" stop-color="#2563EB" stop-opacity="0.18"/>
+    <linearGradient id="wash" x1="0.24" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#3B8CFF" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#3B8CFF" stop-opacity="0.133"/>
     </linearGradient>
   </defs>
-  <rect width="1080" height="1920" fill="#0B1F3A"/>
+  <rect width="1080" height="1920" fill="#0B1220"/>
   <rect width="1080" height="1920" fill="url(#wash)"/>
-
-  <text x="80" y="290" font-family="Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#6FA8FF" letter-spacing="3">MAINSTAY  ·  INSTAGRAM</text>
-  <text x="80" y="400" font-family="Arial Black, Arial, sans-serif" font-size="110" font-weight="900" fill="#FFFFFF">STAY</text>
-  <text x="80" y="520" font-family="Arial Black, Arial, sans-serif" font-size="110" font-weight="900" fill="#2563EB">TUNED</text>
-  <rect x="80" y="560" width="160" height="6" fill="#2563EB"/>
-  <text x="80" y="620" font-family="Segoe UI, Arial, sans-serif" font-size="40" fill="#C9D6E5">New culture drop — swipe up to watch.</text>
-  <text x="540.0" y="1820" font-family="Segoe UI, Arial, sans-serif" font-size="32" fill="#8FA8C4" text-anchor="middle">@mainstay</text>
-
+  <rect x="0" y="0" width="16" height="1920" fill="#3B8CFF"/>
+  <rect x="76" y="230" width="16" height="16" fill="#3B8CFF"/>
+  <text x="106" y="245.92000000000002" font-family="Archivo, Arial, sans-serif" font-size="26" font-weight="700" letter-spacing="4.2" fill="#9CC4FF">MAINSTAY TV</text>
+  <g transform="translate(837 206) rotate(-4)">
+    <rect width="167" height="54" fill="#3B8CFF"/>
+    <text x="83.5" y="35.4" text-anchor="middle" font-family="Archivo, Arial, sans-serif" font-size="24" font-weight="800" letter-spacing="2.2" fill="#0B1220">NEW DROP</text>
+  </g>
+  <text x="1022" y="1320" text-anchor="end" font-family="Archivo, Arial Black, Arial, sans-serif" font-size="430" font-weight="900" fill="#22314A">TV</text>
+  <text x="70" y="556" font-family="Archivo, Arial Black, Arial, sans-serif" font-size="300" font-weight="900" fill="#F6F8FC">STAY</text>
+  <text x="70" y="788" font-family="Archivo, Arial Black, Arial, sans-serif" font-size="300" font-weight="900" fill="#3B8CFF">TUNED</text>
+  <rect x="76" y="830" width="184" height="10" fill="#3B8CFF"/>
+  <text x="76" y="904" font-family="Archivo, Arial, sans-serif" font-size="42" font-weight="500" fill="#C7D3E6">New culture drop — tap to watch.</text>
+  <text x="76" y="1340" font-family="Archivo, Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="3.4" fill="#8395B0">CULTURE, CURATED.</text>
+  <rect x="0" y="1432" width="1080" height="92" fill="#3B8CFF"/>
+  <text x="540" y="1485" text-anchor="middle" font-family="Archivo, Arial Black, Arial, sans-serif" font-size="38" font-weight="900" letter-spacing="2.0" fill="#0B1220">NEW TOP 3 EVERY WEEK  ·  HERE TO STAY</text>
+  <rect x="76" y="1580" width="9" height="9" fill="#3B8CFF"/>
+  <text x="99" y="1605.76" font-family="Archivo, Arial, sans-serif" font-size="28" font-weight="500" fill="#8395B0">@mainstaytv</text>
 </svg>

@@ -41,17 +41,18 @@ Videos: [Ex Ya Moeketsi](https://youtu.be/I8GjC-phc5U) ·
 ### 2026-W51
 - All three are selected into package `2026-W51-top3` (draft) — see
   `research/top3/2026-W51.md`.
-- Recording rights confirmed 2026-12-17. Title, description, thumbnail and social
-  graphics are ready. Publish copy is in `research/top3/2026-W51-publish.md`.
-- Finished video is not rendered yet. Source clips are missing from the build
-  workspace and YouTube blocks downloads there. Place `video.mp4` in each
+- Track recordings confirmed 2026-12-17 by oatees (@mainstay). Title, description,
+  Blue on Ink thumbnail and social cards are ready for review. Publish copy is in
+  `research/top3/2026-W51-publish.md`.
+- Draft text-only fallback videos are rendered (30s, silent). The final 1:26
+  source-excerpt cut with audio is not rendered: source clips are missing from the
+  build workspace and YouTube blocks downloads there. Place `video.mp4` in each
   `research/<id>/` folder (gitignored), then run `tools/make_top3_video.py` and
   `tools/make_top3_vertical.py`.
-- Still pending before approval: source-excerpt, thumbnail and finished-video
-  clearance, then explicit editor approval.
+- Still pending before approval: source-video excerpt clearance, review of the
+  thumbnail/social cards and final video, then explicit editor approval.
 
 ## Next step
 
-- 2026-W51: render the two video cuts, confirm the remaining clearances, get
-  editor approval, then post manually: YouTube, TikTok, Instagram Reel, WhatsApp.
+- 2026-W51: render the two video cuts, confirm the remaining clearances, get editor approval then post manually: YouTube, TikTok, Instagram Reel, WhatsApp.
 - 2026-W49/W50 remain manual-publish items; use their publish kits.
