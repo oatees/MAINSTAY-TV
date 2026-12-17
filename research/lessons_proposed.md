@@ -42,3 +42,10 @@
 - Black lyric boxes with white caps read over any background; bare lyric lines need a clean frame. Source: Badimo Ba Mpitsa vs Ba Mpatla.
 - Hiding the performance until the halfway mark makes a lyric video feel like a short film. Source: Not Real.
 - One prop, revisited, can replace a narrative in a freestyle video. Source: Kalahari Freestyle.
+
+## 2026-12-17 — source: weekly Top 3 candidate batch
+
+- A dark, isolated opening image can create a stronger question than an explanatory intro; pay it off quickly with the wider performance setting. Source: Gino Luka, "Crash Out Like Ye".
+- A stable monochrome performance setup can hold attention when phrase-timed typography and brief, purposeful detours provide contrast. Source: MACK., "Time O’Clock".
+- One location can feel deliberate rather than repetitive when shot scale and one high-contrast visual break create progression. Source: ZIS & The Curator, "Deep In My Heart".
+- Keep explicit and violent lyric content out of broad-audience copy; focus on visual craft and flag content honestly. Source: ZIS & The Curator, "Deep In My Heart".
