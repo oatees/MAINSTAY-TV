@@ -8,6 +8,7 @@ blurred full-frame background, the 16:9 excerpt centred, title above it and
 the handle below. Output: Content-data/top3/<WEEK>/top3-<WEEK>-vertical.mp4
 """
 from __future__ import annotations
+import os
 import subprocess
 from pathlib import Path
 
@@ -16,7 +17,12 @@ from PIL import Image, ImageDraw, ImageFont
 
 ROOT = Path(__file__).resolve().parent.parent
 BUILD = ROOT / ".tools_cache" / "top3_vertical"
-FONT_DIR = Path(r"C:\Windows\Fonts")
+FONT_DIR = Path(os.environ.get("MAINSTAY_FONT_DIR", ROOT / "design/spotlights/ara-africa/assets/fonts"))
+FONT_ALIASES = {
+    "ariblk.ttf": "Archivo-900.ttf",
+    "segoeuib.ttf": "Archivo-700.ttf",
+    "segoeui.ttf": "Archivo-400.ttf",
+}
 FFMPEG = imageio_ffmpeg.get_ffmpeg_exe()
 
 NAVY = (11, 31, 58)
@@ -30,8 +36,8 @@ W, H = 1080, 1920
 FRAME_W, FRAME_H = 1080, 608       # 16:9 excerpt at full width
 FRAME_Y = 470                      # top of the excerpt
 
-WEEK = "2026-W50"
-DISPLAY_WEEK = "WEEK 50"
+WEEK = "2026-W51"
+DISPLAY_WEEK = "WEEK 51"
 CATEGORY = "SA HIP-HOP"
 SEGMENT_SECONDS = 25
 INTRO_SECONDS = 5
@@ -39,18 +45,20 @@ OUTRO_SECONDS = 6
 
 # Countdown order: worst/bottom first, number one last.
 TRACKS = [
-    dict(pos=3, title="GIMBA", artist="Hurricane Dan Fischer",
-         src="research/Lmv6iRh-LUc/video.mp4", start=14),
-    dict(pos=2, title="4Sho", artist="Flow Jones Jr. ft. Yung Tyran",
-         src="research/kOcDw_soA4w/video.mp4", start=8),
-    dict(pos=1, title="Jollof",
-         artist="G-TECH 2bit, Priddy Ugly, Giftinperson & Roiii",
-         src="research/tBSL3i7DSmI/video.mp4", start=18),
+    dict(pos=3, title="Deep In My Heart", artist="ZIS & The Curator",
+         src="research/cxVWKLM7QjA/video.mp4", start=8),
+    dict(pos=2, title="Time O’clock", artist="MACK.",
+         src="research/31NhhaS12DU/video.mp4", start=16),
+    dict(pos=1, title="Crash Out Like Ye", artist="Gino Luka",
+         src="research/bSFHXYu2Rnk/video.mp4", start=0),
 ]
 
 
 def font(name: str, size: int) -> ImageFont.FreeTypeFont:
-    return ImageFont.truetype(str(FONT_DIR / name), size)
+    path = FONT_DIR / name
+    if not path.exists():
+        path = FONT_DIR / FONT_ALIASES.get(name, name)
+    return ImageFont.truetype(str(path), size)
 
 
 def tracked(draw, xy, text, fnt, fill, tracking=3.0):
@@ -189,7 +197,17 @@ def encode_track(track: dict, out: Path):
     ])
 
 
+def preflight() -> None:
+    """Stop before creating folders or running FFmpeg if any source clip is missing."""
+    missing = [ROOT / track["src"] for track in TRACKS if not (ROOT / track["src"]).is_file()]
+    if missing:
+        lines = ["Missing source clips:"]
+        lines.extend(f"  - {path.relative_to(ROOT).as_posix()}" for path in missing)
+        raise SystemExit("\n".join(lines))
+
+
 def build():
+    preflight()
     BUILD.mkdir(parents=True, exist_ok=True)
     out_dir = ROOT / "Content-data" / "top3" / WEEK
     out_dir.mkdir(parents=True, exist_ok=True)

@@ -15,7 +15,7 @@ Selection is editorial only — no streaming or Spotify data is used, now or lat
 | 2 | 2026-12-01 | PVT | GIFTINPERSON | Giftinperson | 29,613 | 1:53 | 2026-08-15 | Repeated spoken anchors ("Oh, my bad", "I know what I want in my life") plus a recurring white redaction bar that makes the title a question. Social-paced edit: ~4.9 cuts/10s. | confirmed 2026-12-01 | research/t3r9UH5wy5o/notes.md |
 | 3 | 2026-12-01 | 2017 (Official Music Video) | PatricKxxLee | PatricKxxLee | 38,517 | 2:27 | 2026-10-11 | Shortlisted as the third. Title-as-question with a denial hook ("This not 217") and a single-location fisheye empty-pool visual identity; calm ~2.5 cuts/10s gives the package a slow, cinematic counterweight to the other two. Reused from batch 1. | confirmed 2026-12-01 | research/TYzS7dYQzxo/notes.md |
 
-## 2026-W51 — editor-supplied order, clearance pending
+## 2026-W51 — editor-supplied order, recording rights confirmed
 
 | position | Added | Track | Artist | Channel | Views at capture | Length | Published | Editorial source (why) | Rights | Notes |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -30,6 +30,7 @@ Videos: [Ex Ya Moeketsi](https://youtu.be/I8GjC-phc5U) ·
 
 ## Status
 
+### 2026-W49
 - All three are selected into package `2026-W49-top3` — see
   `research/top3/2026-W49.md`.
 - Recording and footage rights confirmed; package approved by oatees (@mainstay)
@@ -37,7 +38,20 @@ Videos: [Ex Ya Moeketsi](https://youtu.be/I8GjC-phc5U) ·
 - YouTube title, description, thumbnail and a 1:26 video are done. Publishing is
   manual — copy and steps in `research/top3/2026-W49-publish.md`.
 
+### 2026-W51
+- All three are selected into package `2026-W51-top3` (draft) — see
+  `research/top3/2026-W51.md`.
+- Recording rights confirmed 2026-12-17. Title, description, thumbnail and social
+  graphics are ready. Publish copy is in `research/top3/2026-W51-publish.md`.
+- Finished video is not rendered yet. Source clips are missing from the build
+  workspace and YouTube blocks downloads there. Place `video.mp4` in each
+  `research/<id>/` folder (gitignored), then run `tools/make_top3_video.py` and
+  `tools/make_top3_vertical.py`.
+- Still pending before approval: source-excerpt, thumbnail and finished-video
+  clearance, then explicit editor approval.
+
 ## Next step
 
-Post manually: YouTube (if in scope), TikTok, Instagram Reel, then WhatsApp with the
-YouTube link.
+- 2026-W51: render the two video cuts, confirm the remaining clearances, get
+  editor approval, then post manually: YouTube, TikTok, Instagram Reel, WhatsApp.
+- 2026-W49/W50 remain manual-publish items; use their publish kits.
