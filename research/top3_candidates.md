@@ -19,9 +19,9 @@ Selection is editorial only — no streaming or Spotify data is used, now or lat
 
 | position | Added | Track | Artist | Channel | Views at capture | Length | Published | Editorial source (why) | Rights | Notes |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 1 | 2026-12-17 | Crash Out Like Ye (Official Music Video) | Gino Luka | Luka | — (no API key) | 2:17 | 2026-12-11 | Editor-supplied pick for this week's Top 3; street performance / hallway visual contrast. | pending | research/bSFHXYu2Rnk/notes.md |
-| 2 | 2026-12-17 | Time O’clock (VISUALIZER) | MACK. | MACK. | — (no API key) | 1:45 | 2026-12-14 | Editor-supplied pick for this week's Top 3; monochrome performance and kinetic lyric type. | pending | research/31NhhaS12DU/notes.md |
-| 3 | 2026-12-17 | Deep In My Heart (Official Music Video) | ZIS & The Curator | ZIS | — (no API key) | 1:39 | 2026-12-15 | Editor-supplied pick for this week's Top 3; urban performance with explicit lyrics. | pending | research/cxVWKLM7QjA/notes.md |
+| 1 | 2026-12-17 | Crash Out Like Ye (Official Music Video) | Gino Luka | Luka | — (no API key) | 2:17 | 2026-12-11 | Editor-supplied pick for this week's Top 3; street performance / hallway visual contrast. | confirmed 2026-12-17 | research/bSFHXYu2Rnk/notes.md |
+| 2 | 2026-12-17 | Time O’clock (VISUALIZER) | MACK. | MACK. | — (no API key) | 1:45 | 2026-12-14 | Editor-supplied pick for this week's Top 3; monochrome performance and kinetic lyric type. | confirmed 2026-12-17 | research/31NhhaS12DU/notes.md |
+| 3 | 2026-12-17 | Deep In My Heart (Official Music Video) | ZIS & The Curator | ZIS | — (no API key) | 1:39 | 2026-12-15 | Editor-supplied pick for this week's Top 3; urban performance with explicit lyrics. | confirmed 2026-12-17 | research/cxVWKLM7QjA/notes.md |
 
 Videos: [Ex Ya Moeketsi](https://youtu.be/I8GjC-phc5U) ·
 [2017](https://youtu.be/TYzS7dYQzxo) ·
