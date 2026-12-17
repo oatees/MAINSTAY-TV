@@ -28,22 +28,21 @@ WHITE = (255, 255, 255)
 BODY = (201, 214, 229)
 MUTED = (143, 168, 196)
 
-WEEK = "2026-W50"
-DISPLAY_WEEK = "WEEK 50"
-CATEGORY = "SA HIP-HOP"
+WEEK = "2026-W51"
+DISPLAY_WEEK = "WEEK 51"
+CATEGORY = "MUSIC VIDEOS"
 SEGMENT_SECONDS = 25
 INTRO_SECONDS = 5
 OUTRO_SECONDS = 6
 
-# Countdown order: worst/bottom first, number one last.
+# Countdown order: #3 first, #1 last.
 TRACKS = [
-    dict(pos=3, title="GIMBA", artist="Hurricane Dan Fischer",
-         src="research/Lmv6iRh-LUc/video.mp4", start=14),
-    dict(pos=2, title="4Sho", artist="Flow Jones Jr. ft. Yung Tyran",
-         src="research/kOcDw_soA4w/video.mp4", start=8),
-    dict(pos=1, title="Jollof",
-         artist="G-TECH 2bit, Priddy Ugly, Giftinperson & Roiii",
-         src="research/tBSL3i7DSmI/video.mp4", start=18),
+    dict(pos=3, title="Deep In My Heart", artist="ZIS & The Curator",
+         src="research/cxVWKLM7QjA/video.mp4", start=25),
+    dict(pos=2, title="Time O’clock", artist="MACK.",
+         src="research/31NhhaS12DU/video.mp4", start=36.8),
+    dict(pos=1, title="Crash Out Like Ye", artist="Gino Luka",
+         src="research/bSFHXYu2Rnk/video.mp4", start=0),
 ]
 
 

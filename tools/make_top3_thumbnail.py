@@ -21,13 +21,13 @@ WHITE = (255, 255, 255)
 BODY = (201, 214, 229)
 MUTED = (143, 168, 196)
 
-WEEK = "2026-W50"
-DISPLAY_WEEK = "WEEK 50"
-CATEGORY = "SA HIP-HOP"
+WEEK = "2026-W51"
+DISPLAY_WEEK = "WEEK 51"
+CATEGORY = "MUSIC VIDEOS"
 TRACKS = [
-    ("Jollof", "G-TECH 2bit, Priddy Ugly, Giftinperson & Roiii"),
-    ("4Sho", "Flow Jones Jr. ft. Yung Tyran"),
-    ("GIMBA", "Hurricane Dan Fischer"),
+    ("Deep In My Heart", "ZIS & The Curator"),
+    ("Time O’clock", "MACK."),
+    ("Crash Out Like Ye", "Gino Luka"),
 ]
 
 W, H = 1280, 720
