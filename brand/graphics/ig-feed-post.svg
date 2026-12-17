@@ -1,19 +1,25 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1080" viewBox="0 0 1080 1080">
   <defs>
-    <linearGradient id="wash" x1="0.55" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#0B1F3A" stop-opacity="0"/>
-      <stop offset="100%" stop-color="#2563EB" stop-opacity="0.18"/>
+    <linearGradient id="wash" x1="0.24" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#3B8CFF" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#3B8CFF" stop-opacity="0.133"/>
     </linearGradient>
   </defs>
-  <rect width="1080" height="1080" fill="#0B1F3A"/>
+  <rect width="1080" height="1080" fill="#0B1220"/>
   <rect width="1080" height="1080" fill="url(#wash)"/>
-
-  <text x="96" y="140" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="700" fill="#6FA8FF" letter-spacing="3">MAINSTAY  ·  CULTURE DROP</text>
-  <text x="96" y="270" font-family="Arial Black, Arial, sans-serif" font-size="96" font-weight="900" fill="#FFFFFF">NEW</text>
-  <text x="96" y="370" font-family="Arial Black, Arial, sans-serif" font-size="96" font-weight="900" fill="#2563EB">DROP</text>
-  <rect x="96" y="400" width="140" height="6" fill="#2563EB"/>
-  <text x="96" y="460" font-family="Segoe UI, Arial, sans-serif" font-size="34" fill="#C9D6E5">Fresh from the culture desk. Tap in.</text>
-  <text x="96" y="1000" font-family="Segoe UI, Arial, sans-serif" font-size="28" fill="#8FA8C4">@mainstay</text>
-
+  <rect x="0" y="0" width="14" height="1080" fill="#3B8CFF"/>
+  <rect x="72" y="77" width="14" height="14" fill="#3B8CFF"/>
+  <text x="100" y="90.24000000000001" font-family="Archivo, Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="3.5" fill="#9CC4FF">MAINSTAY TV</text>
+  <g transform="translate(795 62) rotate(-4)">
+    <rect width="213" height="52" fill="#3B8CFF"/>
+    <text x="106.5" y="33.7" text-anchor="middle" font-family="Archivo, Arial, sans-serif" font-size="22" font-weight="800" letter-spacing="2.2" fill="#0B1220">CULTURE DROP</text>
+  </g>
+  <text x="1026" y="966" text-anchor="end" font-family="Archivo, Arial Black, Arial, sans-serif" font-size="330" font-weight="900" fill="#22314A">TV</text>
+  <text x="70" y="350" font-family="Archivo, Arial Black, Arial, sans-serif" font-size="252" font-weight="900" fill="#F6F8FC">NEW</text>
+  <text x="70" y="542" font-family="Archivo, Arial Black, Arial, sans-serif" font-size="252" font-weight="900" fill="#3B8CFF">DROP</text>
+  <rect x="72" y="577" width="172" height="9" fill="#3B8CFF"/>
+  <text x="72" y="650" font-family="Archivo, Arial, sans-serif" font-size="38" font-weight="500" fill="#C7D3E6">Fresh from the culture desk. Tap in.</text>
+  <rect x="72" y="992" width="9" height="9" fill="#3B8CFF"/>
+  <text x="95" y="1016.84" font-family="Archivo, Arial, sans-serif" font-size="27" font-weight="500" fill="#8395B0">@mainstaytv</text>
 </svg>

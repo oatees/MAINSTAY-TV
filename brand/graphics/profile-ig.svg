@@ -1,16 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1080" viewBox="0 0 1080 1080">
   <defs>
-    <linearGradient id="wash" x1="0.55" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#0B1F3A" stop-opacity="0"/>
-      <stop offset="100%" stop-color="#2563EB" stop-opacity="0.18"/>
+    <linearGradient id="wash" x1="0.22" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#3B8CFF" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#3B8CFF" stop-opacity="0.133"/>
     </linearGradient>
   </defs>
-  <rect width="1080" height="1080" fill="#0B1F3A"/>
+  <rect width="1080" height="1080" fill="#0B1220"/>
   <rect width="1080" height="1080" fill="url(#wash)"/>
-
-  <text x="540" y="560" font-family="Arial Black, Arial, sans-serif" font-size="300" font-weight="900" fill="#FFFFFF" text-anchor="middle">MS</text>
-  <rect x="450" y="700" width="180" height="5" fill="#2563EB"/>
-  <text x="540" y="760" font-family="Segoe UI, Arial, sans-serif" font-size="36" fill="#6FA8FF" text-anchor="middle">MAINSTAY</text>
-
+  <text x="540" y="652" text-anchor="middle" font-family="Archivo, Arial Black, Arial, sans-serif" font-size="500" font-weight="900" fill="#F6F8FC">M<tspan fill="#3B8CFF" dx="10">S</tspan></text>
+  <rect x="421" y="704" width="238" height="14" fill="#3B8CFF"/>
+  <text x="540" y="782" text-anchor="middle" font-family="Archivo, Arial, sans-serif" font-size="36" font-weight="700" letter-spacing="5.4" fill="#9CC4FF">MAINSTAY TV</text>
 </svg>

@@ -1,6 +1,6 @@
 # MainStay TV — Brand Graphics Kit
 
-Generated for Instagram, TikTok, WhatsApp and YouTube. Palette: navy `#0B1F3A` + blue `#2563EB`, wordmark "MAINSTAY", handle `@mainstay`.
+Generated for Instagram, TikTok, WhatsApp and YouTube. Blue-on-ink identity: ink `#0B1220`, accent blue `#3B8CFF`, soft blue `#9CC4FF`, Archivo type. Handles: `@mainstaytv` (Instagram, YouTube, WhatsApp) and `@mainstaytv267` (TikTok).
 
 ## Files
 
@@ -22,7 +22,7 @@ Generated for Instagram, TikTok, WhatsApp and YouTube. Palette: navy `#0B1F3A` +
 | highlight-*.png/.svg | 1080×1080 | Instagram Highlight covers (Top 3, Artists, Drops, Culture) |
 | yt-top3-2026-W49.png | 1280×720 | YouTube Top 3 thumbnail (week 49, one per episode) |
 
-PNGs are ready to upload. SVGs are editable in Graphite (File → Import).
+PNGs are ready to upload. SVGs are editable in Graphite (File → Import). The SVG files use Archivo where available and fall back to Arial Black / Arial.
 
 ## Editing in Graphite
 
@@ -32,8 +32,9 @@ PNGs are ready to upload. SVGs are editable in Graphite (File → Import).
 
 ## Regenerating
 
-- PNGs: `python tools/make_graphics.py`
-- YouTube channel art: `python tools/make_youtube_art.py`
-- SVGs: `python tools/make_svgs.py`
-- Weekly YouTube Top 3 thumbnail: `python tools/make_top3_thumbnail.py` (edit `WEEK` / `TRACKS` first)
+- PNGs: `python3 tools/make_graphics.py`
+- YouTube avatar, banner and watermark: `python3 tools/make_youtube_art.py`
+- SVGs: `python3 tools/make_svgs.py`
+- Weekly Top 3 cards for YouTube, Instagram, TikTok and WhatsApp: `python3 tools/make_top3_social_graphics.py` (edit `WEEK`, `DISPLAY_WEEK` / `TRACKS` first)
+- Font: Archivo variable at `/tmp/fonts/Archivo.ttf`, or set `MAINSTAY_FONT` to a local copy.
 - Edit the scripts' CONFIG/palette to rebrand.

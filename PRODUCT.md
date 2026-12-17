@@ -18,9 +18,10 @@ this repository's workflow, not the audience.
 
 ## Product Purpose
 
-MainStay (@mainstay; MainStay TV on YouTube) is an entertainment and culture
-curation channel: an editorial identity and publishing platform, not a music
-channel with a manager attached. Music and artist promotion are part of its
+MainStay TV (@mainstaytv on YouTube and Instagram, @mainstaytv267 on TikTok,
+MainStay channel on WhatsApp) is an entertainment and culture curation
+channel: an editorial identity and publishing platform, not a music channel
+with a manager attached. Music and artist promotion are part of its
 programming, but it can also curate other stories, media, and moments that fit
 its South African point of view. It exists to help its audience discover
 independent artists and relevant culture, with context for why something
@@ -50,11 +51,12 @@ YouTube Top-3 workflow is user-triggered
 
 ## Capabilities and Constraints
 
-- Surfaces and handles: TikTok `@mainstay`, Instagram `@mainstay`, WhatsApp
-  MainStay channel (broadcast-only), YouTube MainStay TV `@mainstaytv`
-  (`brand/youtube/channel-setup.md`, created 2026-12-10 as a Brand Account;
-  `@mainstay` was unavailable on YouTube). Some older repo files still say
-  `@mainstay` for YouTube — the channel-setup record is the confirmed one.
+- Surfaces and live handles: TikTok `@mainstaytv267`, Instagram `@mainstaytv`,
+  WhatsApp MainStay channel (broadcast-only), and YouTube MainStay TV
+  `@mainstaytv` (`brand/youtube/channel-setup.md`, created 2026-12-10 as a
+  Brand Account; `@mainstay` was unavailable on YouTube). Some older repo
+  files and platform tables still say `@mainstay`; the live handles above are
+  the confirmed ones and match the brand graphics kit.
 - Current roster is initial programming inventory, not the limit of the
   channel: Delah Dube ("Songbird Interlude") and GOLIDE ("They Talk" ft. Just
   Sam, Dukii, Lawkiid, Mbatha). The roster can grow or change; the DB schema
@@ -64,15 +66,17 @@ YouTube Top-3 workflow is user-triggered
   WhatsApp is broadcast-only (maximally 2 posts/week per `agent/README.md`);
   TikTok clips under 60 seconds unless a full music video; Instagram Stories
   are for time-sensitive drops.
-- Weekly Top 3 (YouTube-only): exactly three distinct, ordered,
-  editor-selected tracks; selection and ordering are editor-provided and must
-  never be calculated from streaming/listening data. Confirmed publication
-  rights for all included media and explicit editor approval are required
-  before submission; the editor completes the final YouTube publish action
-  (browser-assisted, no YouTube API, no unattended public publishing).
-  `published` is recorded only after YouTube visibly confirms; failed or
-  uncertain submissions stay `rejected`/`unresolved` and are reconciled
-  against the channel before any retry. YouTube upload default is Private.
+- Weekly Top 3: exactly three distinct, ordered, editor-selected tracks;
+  selection and ordering are editor-provided and must never be calculated from
+  streaming/listening data. The YouTube package is the primary destination;
+  the editor also prepares matching Top 3 social cards for Instagram, TikTok
+  and WhatsApp. Confirmed publication rights for all included media and
+  explicit editor approval are required before submission; the editor
+  completes the final YouTube publish action (browser-assisted, no YouTube
+  API, no unattended public publishing). `published` is recorded only after
+  YouTube visibly confirms; failed or uncertain submissions stay
+  `rejected`/`unresolved` and are reconciled against the channel before any
+  retry. YouTube upload default is Private.
 - The Top-3 feature must not access, use, display, or distribute Spotify
   Platform data or Spotify Content, and Spotify-derived rankings are not an
   input. Do not imply external account or listening-history integrations
@@ -83,21 +87,26 @@ YouTube Top-3 workflow is user-triggered
 
 ## Brand Commitments
 
-- Name and identity: MainStay / MainStay TV; handle `@mainstay` on TikTok and
-  Instagram, `@mainstaytv` on YouTube; one name, one voice across surfaces.
-  If handles ever change, update the platform tables in `agent/README.md`
-  and the header/seed comments in `agent/init-db.sql` together.
+- Name and identity: MainStay / MainStay TV; YouTube `@mainstaytv`, Instagram
+  `@mainstaytv`, TikTok `@mainstaytv267`, WhatsApp MainStay channel; one name,
+  one voice across surfaces. If handles ever change, update the platform
+  tables in `agent/README.md` and `agent/init-db.sql` together.
 - Voice: street-authentic, energetic, direct, non-corporate, no corporate
   fluff; curatorial — MainStay speaks as the channel, not as an artist-owned
   page. Favourite phrase: "here to stay."
 - Competitors tracked for reference: Pigeons and Planes (shorts), The Tswyza
   Show (videos) — reference only, per `brand/about_me/competitors.md`.
-- Visual direction for release-promo cards (confirmed 2026-12-11): the category
-  standard — real artist photography over a dark gradient, bold white display
-  type, a play action, and signal blue `#2563eb` as the single accent. Execute
-  convention at full fidelity, without irony or smuggled quirk. Craft bar set
-  by Spotify Wrapped, Boiler Room and OkayAfrica. First built in
-  `design/releases/songbird-interlude/`.
+- Visual direction (confirmed 2026-12-17): **Blue on Ink**, a street-poster
+  identity for young South African culture and music fans. Ink `#0B1220`,
+  accent blue `#3B8CFF`, soft blue `#9CC4FF`, paper `#F6F8FC`, one accent only,
+  Archivo 900 display paired white with blue, square corners, no shadows, a
+  left blue edge bar, rotated blue sticker tags, a ticker strip, a ghost `TV`,
+  and the live handle in the footer. It covers the full social kit in
+  `brand/graphics/` and the weekly Top 3 cards for YouTube, Instagram, TikTok
+  and WhatsApp. `DESIGN.md` holds the tokens and component rules; the Brand
+  Direction doc holds the full direction. The earlier navy "category standard"
+  look (confirmed 2026-12-11) is superseded; older W49/W50 and release-promo
+  assets remain as historical archive.
 
 ## Evidence on Hand
 
@@ -108,6 +117,13 @@ YouTube Top-3 workflow is user-triggered
   goals, status: just starting out, under 1k subscribers, inconsistent
   cadence, biggest struggle is consistency/time to create), `how_you_work.md`,
   `voice.md`, `competitors.md`.
+- Brand direction: Brand Direction doc (Docs, 2026-12-17); design tokens and
+  rules in `DESIGN.md`; kit map and generators in `brand/graphics/README.md`.
+  The current kit is Blue on Ink: logos, YouTube banner/avatar/watermark,
+  Instagram/TikTok/WhatsApp profile pictures, feed and story templates, TikTok
+  cover, WhatsApp status and channel header, highlight covers, and the W51 Top
+  3 cards for all socials. W51 cards are text-only while source-image
+  clearance is pending.
 - YouTube channel record and approved About copy:
   `brand/youtube/channel-setup.md`; generated channel art in
   `brand/graphics/` (`yt-banner.png`, `yt-avatar.png`, `yt-watermark.png`,
