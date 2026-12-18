@@ -32,6 +32,7 @@ ROOT = Path(__file__).resolve().parent.parent
 BUILD_TEXT = ROOT / ".tools_cache" / "top3_video"
 BUILD_SOURCE = ROOT / ".tools_cache" / "top3_source"
 FONT_PATH = Path(os.environ.get("MAINSTAY_FONT", "/tmp/fonts/Archivo.ttf"))
+FONT_DIR = ROOT / "design" / "spotlights" / "ara-africa" / "assets" / "fonts"
 FFMPEG = imageio_ffmpeg.get_ffmpeg_exe()
 
 WEEK = "2026-W51"
@@ -82,12 +83,15 @@ SOURCE_FRAME_Y = 490
 # ---------------------------------------------------------------------------
 
 def font(size: int, weight: int = 900, width: int = 100) -> ImageFont.FreeTypeFont:
-    f = ImageFont.truetype(str(FONT_PATH), size)
-    try:
-        f.set_variation_by_axes([weight, width])
-    except Exception:
-        pass
-    return f
+    if FONT_PATH.exists():
+        f = ImageFont.truetype(str(FONT_PATH), size)
+        try:
+            f.set_variation_by_axes([weight, width])
+        except Exception:
+            pass
+        return f
+    static = "Archivo-900.ttf" if weight >= 800 else "Archivo-700.ttf" if weight >= 600 else "Archivo-400.ttf"
+    return ImageFont.truetype(str(FONT_DIR / static), size)
 
 
 def clamp(v: float, lo: float = 0.0, hi: float = 1.0) -> float:

@@ -4,10 +4,14 @@
 
 ## Platform
 
-social/video only — TikTok, Instagram, WhatsApp, and YouTube. No website or
-native app exists in this repository; do not treat this as `web` for design
-purposes. (Confirmed by the user during init; the `web`/`ios`/`android`/
-`adaptive` enum does not cover this product.)
+adaptive
+
+Social/video surfaces only — TikTok, Instagram, WhatsApp, and YouTube. No
+website or native app exists in this repository. `adaptive` is the closest
+supported value: one brand language adapted per social surface, not per OS. Do
+not treat this as a website or native app for design purposes. (Confirmed by
+the user during init; the `web`/`ios`/`android`/`adaptive` enum does not fully
+cover this product.)
 
 ## Users
 
@@ -122,8 +126,8 @@ YouTube Top-3 workflow is user-triggered
   The current kit is Blue on Ink: logos, YouTube banner/avatar/watermark,
   Instagram/TikTok/WhatsApp profile pictures, feed and story templates, TikTok
   cover, WhatsApp status and channel header, highlight covers, and the W51 Top
-  3 cards for all socials. W51 cards are text-only while source-image
-  clearance is pending.
+  3 cards for all socials. W51 cards use real source frames under confirmed
+  source-video rights; editor review and package approval are still pending.
 - YouTube channel record and approved About copy:
   `brand/youtube/channel-setup.md`; generated channel art in
   `brand/graphics/` (`yt-banner.png`, `yt-avatar.png`, `yt-watermark.png`,

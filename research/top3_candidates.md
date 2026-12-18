@@ -42,17 +42,26 @@ Videos: [Ex Ya Moeketsi](https://youtu.be/I8GjC-phc5U) ·
 - All three are selected into package `2026-W51-top3` (draft) — see
   `research/top3/2026-W51.md`.
 - Track recordings confirmed 2026-12-17 by oatees (@mainstay). Title, description,
-  Blue on Ink thumbnail and social cards are ready for review. Publish copy is in
-  `research/top3/2026-W51-publish.md`.
-- Draft text-only fallback videos are rendered (30s, silent). The final 1:26
-  source-excerpt cut with audio is not rendered: source clips are missing from the
-  build workspace and YouTube blocks downloads there. Place `video.mp4` in each
-  `research/<id>/` folder (gitignored), then run `tools/make_top3_video.py` and
-  `tools/make_top3_vertical.py`.
+  Blue on Ink real-frame thumbnail and social cards (full-bleed triptych in editor
+  order) plus three 1080×1920 real-frame short covers are rendered for review.
+  Publish copy is in `research/top3/2026-W51-publish.md`.
+- Draft 1:26 source-excerpt video cuts with audio are rendered for review
+  (`top3-2026-W51.mp4` 16:9 and `top3-2026-W51-vertical.mp4` 9:16); the
+  three gitignored source clips `research/<id>/video.mp4` are present and
+  preflight passes 3/3. The 30s silent text-only fallback remains available
+  with `--text-only`.
+- Three companion shorts rendered for review in `Content-data/shorts/`
+  (`crash-out-like-ye-9x16.mp4`, `time-oclock-9x16.mp4`,
+  `deep-in-my-heart-9x16.mp4`), with scripts in
+  `scripts/crash_out_like_ye_short.md`, `scripts/time_oclock_short.md`, and
+  `scripts/deep_in_my_heart_short.md`.
 - Still pending before approval: source-video excerpt clearance, review of the
-  thumbnail/social cards and final video, then explicit editor approval.
+  thumbnail/social cards, short covers, finished videos and companion shorts,
+  then explicit editor approval.
 
 ## Next step
 
-- 2026-W51: render the two video cuts, confirm the remaining clearances, get editor approval then post manually: YouTube, TikTok, Instagram Reel, WhatsApp.
+- 2026-W51: confirm the remaining clearances and review the rendered 1:26 cuts,
+  companion shorts, short covers and real-frame cards, get editor approval then
+  post manually: YouTube, TikTok, Instagram Reel, WhatsApp.
 - 2026-W49/W50 remain manual-publish items; use their publish kits.

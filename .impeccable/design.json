@@ -1,120 +1,251 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-11T00:00:00Z",
+  "generatedAt": "2026-12-18T23:24:29Z",
   "title": "Design System: MainStay TV",
   "extensions": {
     "colorMeta": {
       "ink": {
         "role": "primary",
         "displayName": "Ink",
-        "canonical": "#111827",
-        "tonalRamp": ["#0b1018", "#131b28", "#1c2738", "#27344a", "#3d4b63", "#5b6b84", "#8997ac", "#d6dde7"]
+        "canonical": "#0B1220",
+        "tonalRamp": [
+          "#1c2331",
+          "#2c3c5e",
+          "#38558f",
+          "#456ebf",
+          "#7391cf",
+          "#a3b6db",
+          "#d2daea",
+          "#ecf0f8"
+        ]
+      },
+      "accent-blue": {
+        "role": "accent",
+        "displayName": "Accent Blue",
+        "canonical": "#3B8CFF",
+        "tonalRamp": [
+          "#11233b",
+          "#113c78",
+          "#0a54bd",
+          "#056cff",
+          "#4290ff",
+          "#86b5f9",
+          "#c5daf7",
+          "#e5f0ff"
+        ]
+      },
+      "soft-blue": {
+        "role": "supporting",
+        "displayName": "Soft Blue",
+        "canonical": "#9CC4FF",
+        "tonalRamp": [
+          "#11223b",
+          "#113b78",
+          "#0a52bd",
+          "#056aff",
+          "#428fff",
+          "#86b4f9",
+          "#c5d9f7",
+          "#e5f0ff"
+        ]
       },
       "paper": {
         "role": "primary",
         "displayName": "Paper",
-        "canonical": "#ffffff",
-        "tonalRamp": ["#1a1a1a", "#333333", "#4d4d4d", "#666666", "#808080", "#999999", "#b3b3b3", "#ffffff"]
+        "canonical": "#F6F8FC",
+        "tonalRamp": [
+          "#1c2331",
+          "#2b3c5f",
+          "#375590",
+          "#446dc1",
+          "#7191d0",
+          "#a3b6dc",
+          "#d1daea",
+          "#ecf0f9"
+        ]
       },
-      "signal-blue": {
-        "role": "primary",
-        "displayName": "Signal Blue",
-        "canonical": "#2563eb",
-        "tonalRamp": ["#101d3d", "#172a55", "#1d3a75", "#2050a0", "#2563eb", "#4a82f0", "#8fb4f7", "#d9e6fd"]
+      "body": {
+        "role": "supporting",
+        "displayName": "Body",
+        "canonical": "#C7D3E6",
+        "tonalRamp": [
+          "#1e242e",
+          "#314059",
+          "#415c86",
+          "#5277b2",
+          "#7d98c5",
+          "#a9bad5",
+          "#d4dce7",
+          "#edf1f7"
+        ]
       },
-      "muted-slate": {
-        "role": "neutral",
-        "displayName": "Muted Slate",
-        "canonical": "#cbd5e1",
-        "tonalRamp": ["#1b2430", "#2d3b4b", "#415367", "#5b7087", "#8295aa", "#aebdcd", "#cbd5e1", "#f2f5f8"]
+      "muted": {
+        "role": "supporting",
+        "displayName": "Muted",
+        "canonical": "#8395B0",
+        "tonalRamp": [
+          "#22252b",
+          "#394350",
+          "#505f77",
+          "#667d9e",
+          "#8c9cb6",
+          "#b3bdcc",
+          "#d8dde3",
+          "#eff2f5"
+        ]
+      },
+      "rule": {
+        "role": "supporting",
+        "displayName": "Rule",
+        "canonical": "#22314A",
+        "tonalRamp": [
+          "#1e242e",
+          "#324058",
+          "#425b85",
+          "#5476b0",
+          "#7e98c4",
+          "#aabad5",
+          "#d5dce7",
+          "#eef1f7"
+        ]
       }
     },
     "typographyMeta": {
-      "display": { "displayName": "Artist Display", "purpose": "The artist name, bottom-anchored and uppercase." },
-      "title": { "displayName": "Track Title", "purpose": "The quoted track name beneath the artist." },
-      "label": { "displayName": "Tracked Label", "purpose": "Brand lockup and series tag at the top edge." }
+      "display": {
+        "displayName": "Display",
+        "purpose": "Hero words such as TOP 3, artist names and poster hooks."
+      },
+      "title": {
+        "displayName": "Title / Track Name",
+        "purpose": "White sentence-case track titles fitted to the column."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Tracked lockup, sticker text and small section labels."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Artist credits, taglines and handles."
+      }
     },
     "shadows": [],
     "motion": [],
     "breakpoints": [
-      { "name": "tiktok", "value": "1080x1920" },
-      { "name": "instagram", "value": "1080x1350" },
-      { "name": "whatsapp", "value": "1080x1080" },
-      { "name": "youtube", "value": "1280x720" }
+      {
+        "name": "tiktok",
+        "value": "1080x1920"
+      },
+      {
+        "name": "instagram",
+        "value": "1080x1350"
+      },
+      {
+        "name": "whatsapp",
+        "value": "1080x1080"
+      },
+      {
+        "name": "youtube",
+        "value": "1280x720"
+      }
     ]
   },
   "components": [
     {
-      "name": "Primary CTA",
-      "kind": "button",
-      "refersTo": "cta",
-      "description": "The only filled surface on a card; names the play action.",
-      "html": "<span class=\"ds-cta\"><svg class=\"ds-cta-icon\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M8 5.2v13.6L19 12 8 5.2Z\"/></svg>PLAY ON YOUTUBE</span>",
-      "css": ".ds-cta { display: inline-flex; align-items: center; gap: 20px; background: #ffffff; color: #111827; border-radius: 3px; padding: 36px 52px; font-family: Archivo, sans-serif; font-size: 37px; font-weight: 800; line-height: 1; letter-spacing: 0.06em; text-transform: uppercase; } .ds-cta-icon { width: 34px; height: 34px; flex: none; fill: #2563eb; } .ds-cta:hover { background: #d9e6fd; } .ds-cta:focus-visible { outline: 3px solid #2563eb; outline-offset: 4px; } .ds-cta:active { background: #8fb4f7; }"
-    },
-    {
-      "name": "Series Tag",
-      "kind": "chip",
-      "refersTo": "series-tag",
-      "description": "Hairline-bordered marker for the Weekly Top 3 ritual.",
-      "html": "<span class=\"ds-series\">Weekly Top 3</span>",
-      "css": ".ds-series { display: inline-block; color: #ffffff; border: 1.5px solid rgba(255,255,255,0.42); border-radius: 2px; padding: 0.72em 0.95em; font-family: Archivo, sans-serif; font-size: 23px; font-weight: 700; line-height: 1; letter-spacing: 0.14em; text-transform: uppercase; white-space: nowrap; }"
-    },
-    {
       "name": "Brand Lockup",
       "kind": "custom",
-      "description": "The blue square and MainStay TV wordmark at the top-left of every card.",
-      "html": "<span class=\"ds-brand\"><span class=\"ds-brand-mark\" aria-hidden=\"true\"></span>MainStay TV</span>",
-      "css": ".ds-brand { display: inline-flex; align-items: center; gap: 14px; color: #ffffff; font-family: Archivo, sans-serif; font-size: 30px; font-weight: 800; line-height: 1; letter-spacing: 0.12em; text-transform: uppercase; white-space: nowrap; } .ds-brand-mark { width: 0.62em; height: 0.62em; flex: none; background: #2563eb; border-radius: 2px; }"
+      "description": "Blue square plus tracked soft-blue caps at the top-left of every card.",
+      "html": "<span class=\"ds-brand\"><span class=\"ds-brand-mark\" aria-hidden=\"true\"></span>MAINSTAY TV</span>",
+      "css": ".ds-brand { display: inline-flex; align-items: center; gap: 14px; color: #9CC4FF; font-family: Archivo, sans-serif; font-size: 22px; font-weight: 700; line-height: 1; letter-spacing: 0.16em; text-transform: uppercase; white-space: nowrap; } .ds-brand-mark { width: 15px; height: 15px; flex: none; background: #3B8CFF; border-radius: 0; }"
     },
     {
-      "name": "Play Icon",
-      "kind": "custom",
-      "description": "The single filled blue triangle inside the CTA.",
-      "html": "<svg class=\"ds-play\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M8 5.2v13.6L19 12 8 5.2Z\"/></svg>",
-      "css": ".ds-play { width: 34px; height: 34px; fill: #2563eb; }"
+      "name": "Sticker Tag",
+      "kind": "chip",
+      "description": "Square-cornered blue rectangle rotated -4 degrees with ink heavy caps.",
+      "html": "<span class=\"ds-sticker\">WEEK 51</span>",
+      "css": ".ds-sticker { display: inline-block; background: #3B8CFF; color: #0B1220; padding: 12px 22px; font-family: Archivo, sans-serif; font-size: 22px; font-weight: 800; line-height: 1.25; letter-spacing: 0.1em; text-transform: uppercase; border-radius: 0; transform: rotate(-4deg); }"
     },
     {
-      "name": "Hero Rule",
+      "name": "Blue Rule",
       "kind": "custom",
-      "description": "A hard-edged blue rectangle anchored above the artist name.",
+      "description": "Hard-edged accent-blue bar below the hero; 120-240px wide and 6-10px high.",
       "html": "<span class=\"ds-rule\" aria-hidden=\"true\"></span>",
-      "css": ".ds-rule { display: block; width: 132px; height: 9px; background: #2563eb; }"
+      "css": ".ds-rule { display: block; width: 136px; height: 8px; background: #3B8CFF; }"
+    },
+    {
+      "name": "Ticker Strip",
+      "kind": "custom",
+      "description": "Full-width blue band with ink heavy caps on vertical templates.",
+      "html": "<div class=\"ds-ticker\">NEW TOP 3 EVERY WEEK · HERE TO STAY</div>",
+      "css": ".ds-ticker { display: block; width: 100%; background: #3B8CFF; color: #0B1220; padding: 18px 24px; font-family: Archivo, sans-serif; font-size: 22px; font-weight: 800; line-height: 1; letter-spacing: 0.12em; text-transform: uppercase; white-space: nowrap; overflow: hidden; }"
+    },
+    {
+      "name": "Footer",
+      "kind": "custom",
+      "description": "Blue square plus the live handle bottom-left; muted body colour.",
+      "html": "<span class=\"ds-footer\"><span class=\"ds-footer-mark\" aria-hidden=\"true\"></span>@mainstaytv</span>",
+      "css": ".ds-footer { display: inline-flex; align-items: center; gap: 14px; color: #8395B0; font-family: Archivo, sans-serif; font-size: 26px; font-weight: 500; line-height: 1; } .ds-footer-mark { width: 9px; height: 9px; flex: none; background: #3B8CFF; border-radius: 0; }"
+    },
+    {
+      "name": "Edge Bar",
+      "kind": "custom",
+      "description": "Solid accent-blue bar on the left edge, full height.",
+      "html": "<span class=\"ds-edge\" aria-hidden=\"true\"></span>",
+      "css": ".ds-edge { display: block; width: 14px; height: 100%; background: #3B8CFF; }"
+    },
+    {
+      "name": "Avatar and Monogram",
+      "kind": "custom",
+      "description": "Open ink field: white M, blue S, blue rule and tracked label; survives a circular crop.",
+      "html": "<div class=\"ds-avatar\" role=\"img\" aria-label=\"MainStay TV\"><span class=\"ds-avatar-ms\">M<span>S</span></span><span class=\"ds-avatar-rule\" aria-hidden=\"true\"></span><span class=\"ds-avatar-label\">MAINSTAY TV</span></div>",
+      "css": ".ds-avatar { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 24px; width: 320px; height: 320px; background: #0B1220; color: #F6F8FC; font-family: Archivo, sans-serif; } .ds-avatar-ms { font-size: 148px; font-weight: 900; line-height: 0.82; letter-spacing: -0.04em; } .ds-avatar-ms span { color: #3B8CFF; } .ds-avatar-rule { width: 96px; height: 8px; background: #3B8CFF; } .ds-avatar-label { color: #9CC4FF; font-size: 20px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; }"
+    },
+    {
+      "name": "Top 3 Card",
+      "kind": "card",
+      "description": "Weekly anchor card: lockup, TOP 3 hero, category, ordered track list, footer.",
+      "html": "<div class=\"ds-top3\"><span class=\"ds-top3-edge\" aria-hidden=\"true\"></span><div class=\"ds-top3-lockup\">MAINSTAY · WEEKLY TOP 3</div><div class=\"ds-top3-hero\">TOP <span>3</span></div><div class=\"ds-top3-rule\" aria-hidden=\"true\"></div><div class=\"ds-top3-cat\">SA HIP-HOP</div><ol class=\"ds-top3-list\"><li><b>01</b><span>Crash Out Like Ye<small>Gino Luka</small></span></li><li><b>02</b><span>Time O’clock<small>MACK.</small></span></li><li><b>03</b><span>Deep In My Heart<small>ZIS &amp; The Curator</small></span></li></ol><div class=\"ds-top3-foot\">@mainstaytv</div></div>",
+      "css": ".ds-top3 { position: relative; width: 540px; padding: 36px 48px 36px 62px; background: #0B1220; color: #F6F8FC; font-family: Archivo, sans-serif; overflow: hidden; } .ds-top3-edge { position: absolute; inset: 0 auto 0 0; width: 14px; background: #3B8CFF; } .ds-top3-lockup { color: #9CC4FF; font-size: 18px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; } .ds-top3-hero { margin-top: 28px; font-size: 110px; font-weight: 900; line-height: 0.82; letter-spacing: -0.04em; } .ds-top3-hero span { color: #3B8CFF; } .ds-top3-rule { width: 120px; height: 8px; margin-top: 18px; background: #3B8CFF; } .ds-top3-cat { margin-top: 18px; font-size: 34px; font-weight: 900; } .ds-top3-list { list-style: none; margin: 24px 0 0; padding: 0; display: grid; gap: 14px; } .ds-top3-list li { display: flex; gap: 16px; border-bottom: 2px solid #22314A; padding-bottom: 14px; } .ds-top3-list b { color: #9CC4FF; font-size: 18px; font-weight: 800; } .ds-top3-list span { font-size: 28px; font-weight: 900; line-height: 1; } .ds-top3-list small { display: block; margin-top: 6px; color: #C7D3E6; font-size: 15px; font-weight: 400; } .ds-top3-foot { margin-top: 24px; color: #8395B0; font-size: 18px; font-weight: 500; }"
     }
   ],
   "narrative": {
-    "northStar": "The Category Standard",
-    "overview": "MainStay TV's visual identity is the arrangement the category already ships, executed without compromise: real artist photography under a dark ink field, the track set in heavy white display type, and one unambiguous play action. The direction was chosen deliberately as the standing exit — convention is the commitment here, not a starting point to subvert. There is no irony, no smuggled quirk, and no attempt to look novel for its own sake. The craft bar is set by Spotify Wrapped, Boiler Room and OkayAfrica: confident type, authentic imagery, and editorial restraint.\n\nThe system is built for the formats the channel actually publishes to — TikTok, Instagram, WhatsApp and YouTube — and keeps one palette, one typeface and one component language across all four. What changes per surface is the canvas and the scale, never the identity. The photograph carries the emotion; the type carries the fact; the blue accent carries the signal.",
+    "northStar": "Blue on Ink",
+    "overview": "MainStay TV looks like a street poster for South African culture, not a corporate news card. The system is built for young culture and music fans: one deep ink field, one electric blue accent, heavy Archivo type and flat poster shapes. It should feel direct, loud and current, while staying easy to read in a fast feed.\n\nThe Blue on Ink direction was confirmed on 2026-12-17 after the brand review. It replaces the earlier navy \"category standard\" look with ink `#0B1220` and accent blue `#3B8CFF`. The name, the voice, \"here to stay\" and Archivo stay; the corporate navy, hairline borders and rounded cards go.\n\nThe system runs across YouTube, Instagram, TikTok and WhatsApp. One palette, one typeface and one component language travel across all four. The canvas and scale change per surface; the identity does not.",
     "keyCharacteristics": [
-      "Real artist photography only; no generated stand-ins or decorative gradients standing in for a subject.",
-      "A dark ink field built from a scrim, so white type always has a legible ground.",
-      "One accent — signal blue — used for the mark, the rule and the play icon.",
-      "Heavy Archivo display with tight tracking, set against small widely-tracked labels.",
-      "Bottom-anchored hero on portrait formats; a left-to-right type field on landscape."
+      "An ink field with a soft blue wash on one side.",
+      "One accent blue used as a shape: edge bar, sticker tag, rule, rank number, or one word of a headline.",
+      "White display type paired with blue for the key word or character (`TOP 3`, `MAINSTAY TV`, `NEW DROP`, `M S`).",
+      "Square corners, flat fills, no shadows.",
+      "Poster devices: a left edge bar, rotated sticker tags, a ticker strip and a ghost `TV`.",
+      "Text-only cards are allowed. Real artist photography appears only when rights are cleared."
     ],
     "rules": [
       {
         "name": "The One Accent Rule",
-        "body": "Blue appears only on the mark, the hero rule and the play icon. When a new element needs emphasis, it earns it through scale or weight, not a second colour.",
+        "body": "Blue is the only accent colour. Do not add lime, orange, red or the old navy. Blue earns attention through scale and shape, not by becoming decoration everywhere.",
         "section": "colors"
       },
       {
         "name": "The Two Voices Rule",
-        "body": "Display is tight and heavy; labels are small and widely tracked. A label must never grow into a second headline.",
+        "body": "Display is heavy and tight; labels are small and wide. A label never grows into a second headline.",
         "section": "typography"
       }
     ],
     "dos": [
-      "Do use real photography from Content-data/; copy the asset into the build folder, never move the original.",
-      "Do keep the scrim between the photograph and every piece of type.",
-      "Do name the action on the CTA and keep it as the only filled surface.",
-      "Do scale the type ramp per format while keeping the palette and component language fixed."
+      "Do use ink `#0B1220` and accent blue `#3B8CFF` as the base pair.",
+      "Do pair a white display word with one blue word or number.",
+      "Do keep the blue edge bar, square sticker tags, soft-blue lockup and blue square by the handle.",
+      "Do use the live handle for each surface: `@mainstaytv` or `@mainstaytv267`.",
+      "Do use real photography only from `Content-data/` with cleared rights; copy the asset, never move the original.",
+      "Do keep safe zones clear: the banner's 1546×423 centre strip and the bottom UI zone on vertical video.",
+      "Do let type size and weight do the work."
     ],
     "donts": [
-      "Don't add a second accent colour or let blue become decoration.",
-      "Don't invent claims — availability, metrics, rankings or integrations — to fill space.",
-      "Don't use a generated or stock face as a stand-in for an artist.",
-      "Don't replace the category-standard composition with a novelty layout; convention is the commitment."
+      "Don't add a second accent colour or reuse the old navy palette in new work.",
+      "Don't use rounded cards, hairline borders, shadows or glows.",
+      "Don't use a generated or stock face as an artist stand-in.",
+      "Don't invent metrics, rankings, availability or integrations.",
+      "Don't put explicit lyrics or content notes on a card face; keep notes in captions and video descriptions.",
+      "Don't crowd a sticker or ticker with long copy."
     ]
   }
 }
