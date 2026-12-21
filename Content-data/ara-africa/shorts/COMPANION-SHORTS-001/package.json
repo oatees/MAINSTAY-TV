@@ -1,0 +1,94 @@
+{
+  "package_id": "ARA-COMPANION-SHORTS-001",
+  "package_kind": "companion_shorts",
+  "artist_name": "ARA AFRICA",
+  "artist_content_folder": "Content-data/ara-africa",
+  "created_by": "editor (chat)",
+  "created_at": "2026-12-21",
+  "status": "finalized",
+  "notes": "Three 45 s artist-spotlight companion shorts. Rights carried from ARA-SPOTLIGHT-001 (confirmed by ARA AFRICA). Captions carry the text layer; no voiceover audio exists for this package. Local files only - nothing published.",
+  "songs": [
+    {
+      "position": 1,
+      "song_title": "Kalahari Freestyle (Audio Visual)",
+      "artist_name": "ARA AFRICA",
+      "source_audio_ref": "https://www.youtube.com/watch?v=hAtj86ln-YY",
+      "existing_video_ref": "Content-data/ara-africa/research/hAtj86ln-YY/video.mkv",
+      "visual_treatment": "existing_video",
+      "editorial_source": "Editor-provided YouTube link (chat, 2026-12-13)",
+      "asset_set": {
+        "video_asset_ref": "Content-data/ara-africa/shorts/kalahari-freestyle-45s/kalahari-freestyle-45s-v45.mp4",
+        "voiceover_ref": null,
+        "captions_ref": "Content-data/ara-africa/shorts/kalahari-freestyle-45s/script.md",
+        "graphics_ref": "Content-data/ara-africa/shorts/render_shorts.py (Archivo 900 caption system, MainStay TV chrome)",
+        "preparation_status": "ready"
+      },
+      "rights_confirmed": true,
+      "rights_confirmed_by": "ARA AFRICA"
+    },
+    {
+      "position": 2,
+      "song_title": "Mosetsana (Official Performance Video)",
+      "artist_name": "ARA AFRICA",
+      "source_audio_ref": "https://www.youtube.com/watch?v=MpjVgZt7EvU",
+      "existing_video_ref": "Content-data/ara-africa/research/MpjVgZt7EvU/video.mkv",
+      "visual_treatment": "existing_video",
+      "editorial_source": "Editor-provided YouTube link (chat, 2026-12-13)",
+      "asset_set": {
+        "video_asset_ref": "Content-data/ara-africa/shorts/mosetsana-45s/mosetsana-45s-v45.mp4",
+        "voiceover_ref": null,
+        "captions_ref": "Content-data/ara-africa/shorts/mosetsana-45s/script.md",
+        "graphics_ref": "Content-data/ara-africa/shorts/render_shorts.py (Archivo 900 caption system, MainStay TV chrome)",
+        "preparation_status": "ready"
+      },
+      "rights_confirmed": true,
+      "rights_confirmed_by": "ARA AFRICA"
+    },
+    {
+      "position": 3,
+      "song_title": "Badimo Ba Mpitsa (Intro) Lyric Visualizer",
+      "artist_name": "ARA AFRICA",
+      "source_audio_ref": "https://www.youtube.com/watch?v=8PCruxdKVbw",
+      "existing_video_ref": "Content-data/ara-africa/research/8PCruxdKVbw/video.mkv",
+      "visual_treatment": "existing_video",
+      "editorial_source": "Editor-provided YouTube link (chat, 2026-12-13)",
+      "asset_set": {
+        "video_asset_ref": "Content-data/ara-africa/shorts/badimo-ba-mpitsa-45s/badimo-ba-mpitsa-45s-v45.mp4",
+        "voiceover_ref": null,
+        "captions_ref": "Content-data/ara-africa/shorts/badimo-ba-mpitsa-45s/script.md",
+        "graphics_ref": "Content-data/ara-africa/shorts/render_shorts.py (Archivo 900 caption system, MainStay TV chrome)",
+        "preparation_status": "ready"
+      },
+      "rights_confirmed": true,
+      "rights_confirmed_by": "ARA AFRICA"
+    }
+  ],
+  "approved_by": "editor (chat)",
+  "approved_at": "2026-12-21 00:00:00",
+  "finalized_at": "2026-12-21 00:00:00",
+  "output_location": "Content-data/ara-africa/shorts",
+  "render_script": "Content-data/ara-africa/shorts/render_companion_45s.py",
+  "outputs": [
+    {
+      "file": "Content-data/ara-africa/shorts/kalahari-freestyle-45s/kalahari-freestyle-45s-v45.mp4",
+      "duration_seconds": 45.02,
+      "size": "1080x1920",
+      "codecs": "h264 + aac",
+      "bytes": 5629634
+    },
+    {
+      "file": "Content-data/ara-africa/shorts/mosetsana-45s/mosetsana-45s-v45.mp4",
+      "duration_seconds": 45.02,
+      "size": "1080x1920",
+      "codecs": "h264 + aac",
+      "bytes": 7902253
+    },
+    {
+      "file": "Content-data/ara-africa/shorts/badimo-ba-mpitsa-45s/badimo-ba-mpitsa-45s-v45.mp4",
+      "duration_seconds": 45.02,
+      "size": "1080x1920",
+      "codecs": "h264 + aac",
+      "bytes": 13004166
+    }
+  ]
+}

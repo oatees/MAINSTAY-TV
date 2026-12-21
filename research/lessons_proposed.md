@@ -43,6 +43,13 @@
 - Hiding the performance until the halfway mark makes a lyric video feel like a short film. Source: Not Real.
 - One prop, revisited, can replace a narrative in a freestyle video. Source: Kalahari Freestyle.
 
+## 2026-12-21 — source: Kay Claude & SeaC Adkins batch (jUurToVJJo0, PBShIGHUrRU, yNw_CTBB8Xs)
+
+- A two-grade video (monochrome cold open, then one saturated colour grade) gives a low-budget music video an instantly readable "film" feel; the flip itself is the hook. Source: all three.
+- Give every video one nameable motif (red ring, stack of magazines, horses in a junkyard); that is what a viewer repeats afterwards. Source: MAGAZINE, KA INTSHA NTJENG, HULA HOOP.
+- Treat the location as a set, not a backdrop: the scrapyard with horses outperformed (2.9K views, 46 comments) the same block twice. Source: KA INTSHA NTJENG.
+- Credit both artists on screen early when the act is a duo; the packaging is part of the product. Source: HULA HOOP, MAGAZINE, KA INTSHA NTJENG.
+
 ## 2026-12-17 — source: weekly Top 3 candidate batch
 
 - A dark, isolated opening image can create a stronger question than an explanatory intro; pay it off quickly with the wider performance setting. Source: Gino Luka, "Crash Out Like Ye".
