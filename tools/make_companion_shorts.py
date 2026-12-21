@@ -107,6 +107,15 @@ SHORTS = [
     Short("4sho", ROOT / "scripts/4sho_short.md",
           ROOT / "research/kOcDw_soA4w/video.mp4", 8.0,
           [(0.0, "scratch")], {}),
+    Short("gino", ROOT / "scripts/gino_short.md",
+          ROOT / "research/bSFHXYu2Rnk/video.mp4", 0.0,
+          [(12.0, "drop")], {}),
+    Short("mack", ROOT / "scripts/mack_short.md",
+          ROOT / "research/31NhhaS12DU/video.mp4", 4.0,
+          [(22.0, "drop")], {}),
+    Short("zis", ROOT / "scripts/zis_short.md",
+          ROOT / "research/cxVWKLM7QjA/video.mp4", 0.0,
+          [(34.0, "scratch")], {}),
 ]
 
 
@@ -359,8 +368,6 @@ def render_overlay(caption: Caption, index: int, out: Path) -> Path:
     tracked(d, (72, 120), "MAINSTAY  ·  @MAINSTAY", font("segoeuib.ttf", 26),
             BLUE_SOFT, 3.4)
     d.rectangle([72, 176, 232, 184], fill=BLUE)
-    d.text((240, 168), f"CARD {index + 1:02d}", font=font("segoeui.ttf", 24),
-           fill=MUTED)
 
     # Caption panel in the upper-middle safe area, sized to the wrapped copy.
     text_x, text_w = 80, 920
@@ -509,11 +516,15 @@ def build_short(
     return final
 
 
-def main() -> list[Path]:
-    """Parse, snap, mix and build all three companion shorts in order."""
+def main(slugs: list[str] | None = None) -> list[Path]:
+    """Parse, snap, mix and build the companion shorts (all, or ``slugs`` only)."""
     BUILD.mkdir(parents=True, exist_ok=True)
+    wanted = [s for s in SHORTS if not slugs or s.slug in slugs]
+    unknown = sorted(set(slugs or []) - {s.slug for s in SHORTS})
+    if unknown:
+        raise SystemExit(f"unknown short(s): {', '.join(unknown)}")
     outputs: list[Path] = []
-    for short in SHORTS:
+    for short in wanted:
         # detect_beats returns source-absolute timestamps; captions are clip-relative.
         beats = [b - short.start for b in detect_beats(short.source)]
         cards = snap_captions(parse_captions(short.script), beats)
@@ -527,4 +538,6 @@ def main() -> list[Path]:
 
 
 if __name__ == "__main__":
-    main()
+    import sys
+
+    main(sys.argv[1:] or None)

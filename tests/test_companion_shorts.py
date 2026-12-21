@@ -301,8 +301,12 @@ class OverlayRenderingTests(unittest.TestCase):
 
 class ShortBuildTests(unittest.TestCase):
     def test_short_config_matches_spec(self):
-        assert [s.slug for s in SHORTS] == ["jollof", "gimba", "4sho"]
-        assert [s.start for s in SHORTS] == [18.0, 14.0, 8.0]
+        w50 = [s for s in SHORTS if s.slug in {"jollof", "gimba", "4sho"}]
+        assert [s.slug for s in w50] == ["jollof", "gimba", "4sho"]
+        assert [s.start for s in w50] == [18.0, 14.0, 8.0]
+        w51 = [s for s in SHORTS if s.slug in {"gino", "mack", "zis"}]
+        assert [s.slug for s in w51] == ["gino", "mack", "zis"]
+        assert all(s.script.exists() and s.source.exists() for s in SHORTS)
 
     def test_build_short_produces_vertical_mp4(self):
         with tempfile.TemporaryDirectory() as tmp:

@@ -78,6 +78,12 @@
     "voiceover": "none (no TTS); timed on-screen captions follow the script",
     "render_status": "rendered 2026-12-21 from the locked edit plan with real source footage and loudness-matched song beds",
     "render_script": "Content-data/ara-africa/spotlight/ARA-SPOTLIGHT-002/render_spotlight.py",
+    "captions": {
+      "srt": "Content-data/ara-africa/spotlight/ARA-SPOTLIGHT-002/captions/spotlight-002.srt",
+      "vtt": "Content-data/ara-africa/spotlight/ARA-SPOTLIGHT-002/captions/spotlight-002.vtt",
+      "post_caption": "Content-data/ara-africa/spotlight/ARA-SPOTLIGHT-002/captions/post-caption.md",
+      "note": "110 cues timed to the final cut; generated from build/schedule.json. Burned-in captions remain part of the video."
+    },
     "caption_style": "Archivo 900 uppercase, paper #F6F8FC on ink #0B1220 with blue #3B8CFF highlight spans, blue rule; Blue on Ink chrome (14px edge bar, soft-blue lockup, SPOTLIGHT 002 sticker, ticker strip, ghost TV, @mainstaytv267 footer)",
     "segment_map": [
       { "start": 0.0, "end": 82.0, "song": "Kalahari Freestyle", "clip": "Content-data/ara-africa/research/hAtj86ln-YY/video.mkv", "chapter_card": "0:17-0:20" },
