@@ -9,24 +9,15 @@ Output: brand/graphics/yt-top3-<WEEK>.png
 """
 from __future__ import annotations
 
-import os
 from pathlib import Path
 
 from PIL import Image, ImageDraw, ImageFont
 
+from _fonts import font_path
+from top3_config import CATEGORY, DISPLAY_WEEK, TRACK_ROWS as TRACKS, WEEK
+
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "brand" / "graphics"
-FONT_PATH = Path(os.environ.get("MAINSTAY_FONT", "/tmp/fonts/Archivo.ttf"))
-FONT_DIR = ROOT / "design/spotlights/ara-africa/assets/fonts"
-
-WEEK = "2026-W51"
-DISPLAY_WEEK = "WEEK 51"
-CATEGORY = "SA HIP-HOP"
-TRACKS = [
-    ("Crash Out Like Ye", "Gino Luka"),
-    ("Time O’clock", "MACK."),
-    ("Deep In My Heart", "ZIS & The Curator"),
-]
 
 HANDLE = "@mainstaytv"
 
@@ -42,15 +33,12 @@ W, H = 1280, 720
 
 
 def font(size: int, weight: int = 900, width: int = 100) -> ImageFont.FreeTypeFont:
-    if FONT_PATH.exists():
-        f = ImageFont.truetype(str(FONT_PATH), size)
-        try:
-            f.set_variation_by_axes([weight, width])
-        except Exception:
-            pass
-        return f
-    static = "Archivo-900.ttf" if weight >= 800 else "Archivo-700.ttf" if weight >= 600 else "Archivo-400.ttf"
-    return ImageFont.truetype(str(FONT_DIR / static), size)
+    f = ImageFont.truetype(str(font_path(weight)), size)
+    try:
+        f.set_variation_by_axes([weight, width])
+    except Exception:
+        pass
+    return f
 
 
 def tracked_width(text: str, fnt: ImageFont.FreeTypeFont, tracking: float) -> float:

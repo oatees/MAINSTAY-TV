@@ -5,7 +5,7 @@ Commands:
   watch <url> [--interval 2] [--cols 5]   download, frames every N s, contact sheets, transcript
   video <url>                             title/channel/views/length/publish date (scraped; API key optional)
   transcript <url>                        transcript -> research/<id>/transcript.txt
-  channel <handle-or-url> [--days 120]    subs + recent upload stats (scraped)
+  channel <handle-or-url>                 subscribers + title (scraped)
 
 No API key is required. If tools/.env has YOUTUBE_API_KEY it is used when present,
 otherwise metadata is scraped from the public watch page.
@@ -312,7 +312,6 @@ def main() -> None:
 
     c = sub.add_parser("channel", help="channel metadata")
     c.add_argument("channel")
-    c.add_argument("--days", type=int, default=120)
     c.set_defaults(func=cmd_channel)
 
     args = p.parse_args()

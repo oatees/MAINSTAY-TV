@@ -7,14 +7,14 @@ Output: design/mockups/accent-{lime-ink,orange-cream,blue-ink}.png
 """
 from __future__ import annotations
 
-import os
 from pathlib import Path
 
 from PIL import Image, ImageDraw, ImageFont
 
+from _fonts import font_path
+
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "design" / "mockups"
-FONT_PATH = Path(os.environ.get("MAINSTAY_FONT", "/tmp/fonts/Archivo.ttf"))
 
 WEEK = "WEEK 50"
 CATEGORY = "SA HIP-HOP"
@@ -45,7 +45,7 @@ OPTIONS = {
 
 
 def font(size: int, weight: int):
-    f = ImageFont.truetype(str(FONT_PATH), size)
+    f = ImageFont.truetype(str(font_path(weight)), size)
     try:
         f.set_variation_by_axes([weight, 100])
     except Exception:

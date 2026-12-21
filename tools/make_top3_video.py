@@ -20,7 +20,6 @@ Vertical counterpart: tools/make_top3_vertical.py
 from __future__ import annotations
 
 import argparse
-import os
 import re
 import subprocess
 from pathlib import Path
@@ -28,15 +27,13 @@ from pathlib import Path
 import imageio_ffmpeg
 from PIL import Image, ImageDraw, ImageFont
 
+from _fonts import font_path
+from top3_config import CATEGORY, COUNTDOWN as TRACKS, DISPLAY_WEEK, WEEK
+
 ROOT = Path(__file__).resolve().parent.parent
 BUILD_TEXT = ROOT / ".tools_cache" / "top3_video"
 BUILD_SOURCE = ROOT / ".tools_cache" / "top3_source"
-FONT_PATH = Path(os.environ.get("MAINSTAY_FONT", "/tmp/fonts/Archivo.ttf"))
 FFMPEG = imageio_ffmpeg.get_ffmpeg_exe()
-
-WEEK = "2026-W51"
-DISPLAY_WEEK = "WEEK 51"
-CATEGORY = "SA HIP-HOP"
 
 FPS = 25
 SEGMENT_SECONDS = 25
@@ -47,19 +44,6 @@ SOURCE_OUTRO_SECONDS = 6
 TEXT_INTRO_SECONDS = 4
 TEXT_TRACK_SECONDS = 7
 TEXT_OUTRO_SECONDS = 5
-
-# Countdown order: #3 first, #1 last. Stored order remains editor-supplied:
-# 01 Gino Luka, 02 MACK., 03 ZIS & The Curator.
-# Excerpt starts are chosen from the research notes; check them by ear before
-# publishing once the source clips are available.
-TRACKS = [
-    dict(pos=3, title="Deep In My Heart", artist="ZIS & The Curator",
-         src="research/cxVWKLM7QjA/video.mp4", start=12),
-    dict(pos=2, title="Time O’clock", artist="MACK.",
-         src="research/31NhhaS12DU/video.mp4", start=0),
-    dict(pos=1, title="Crash Out Like Ye", artist="Gino Luka",
-         src="research/bSFHXYu2Rnk/video.mp4", start=0),
-]
 
 HANDLE_LANDSCAPE = "@mainstaytv"
 HANDLE_VERTICAL = "@mainstaytv · @mainstaytv267"
@@ -82,7 +66,7 @@ SOURCE_FRAME_Y = 490
 # ---------------------------------------------------------------------------
 
 def font(size: int, weight: int = 900, width: int = 100) -> ImageFont.FreeTypeFont:
-    f = ImageFont.truetype(str(FONT_PATH), size)
+    f = ImageFont.truetype(str(font_path(weight)), size)
     try:
         f.set_variation_by_axes([weight, width])
     except Exception:

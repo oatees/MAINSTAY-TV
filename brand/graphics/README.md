@@ -35,6 +35,6 @@ PNGs are ready to upload. SVGs are editable in Graphite (File → Import). The S
 - PNGs: `python3 tools/make_graphics.py`
 - YouTube avatar, banner and watermark: `python3 tools/make_youtube_art.py`
 - SVGs: `python3 tools/make_svgs.py`
-- Weekly Top 3 cards for YouTube, Instagram, TikTok and WhatsApp: `python3 tools/make_top3_social_graphics.py` (edit `WEEK`, `DISPLAY_WEEK` / `TRACKS` first)
-- Font: Archivo variable at `/tmp/fonts/Archivo.ttf`, or set `MAINSTAY_FONT` to a local copy.
+- Weekly Top 3 cards for YouTube, Instagram, TikTok and WhatsApp: `python3 tools/make_top3_social_graphics.py` (edit `tools/top3_config.py` first)
+- Font: the bundled Archivo in `design/spotlights/ara-africa/assets/fonts`, or set `MAINSTAY_FONT` to a variable Archivo TTF.
 - Edit the scripts' CONFIG/palette to rebrand.

@@ -10,14 +10,14 @@ accent blue #3B8CFF. Running this script cannot restore the old watermark blue.
 """
 from __future__ import annotations
 
-import os
 from pathlib import Path
 
 from PIL import Image, ImageDraw, ImageFont
 
+from _fonts import font_path
+
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "brand" / "graphics"
-FONT_PATH = Path(os.environ.get("MAINSTAY_FONT", "/tmp/fonts/Archivo.ttf"))
 
 INK = (11, 18, 32)
 BLUE = (59, 140, 255)
@@ -28,7 +28,7 @@ MUTED = (131, 149, 176)
 
 
 def font(size: int, weight: int = 900, width: int = 100) -> ImageFont.FreeTypeFont:
-    f = ImageFont.truetype(str(FONT_PATH), size)
+    f = ImageFont.truetype(str(font_path(weight)), size)
     try:
         f.set_variation_by_axes([weight, width])
     except Exception:

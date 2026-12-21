@@ -20,6 +20,7 @@ from __future__ import annotations
 
 import argparse
 import os
+import shutil
 import subprocess
 
 from PIL import Image, ImageDraw, ImageFont
@@ -28,11 +29,21 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "design", "thumbnails")
 FONT_DIR = os.path.join(ROOT, "design", "spotlights", "ara-africa", "assets", "fonts")
 
-FFMPEG = os.environ.get("FFMPEG") or (
-    r"C:\Users\otsil\AppData\Local\Microsoft\WinGet\Packages"
-    r"\Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe"
-    r"\ffmpeg-9.1-full_build\bin\ffmpeg.exe"
-)
+
+def find_ffmpeg() -> str:
+    """$FFMPEG, then PATH, then the WinGet package tree."""
+    env = os.environ.get("FFMPEG")
+    if env:
+        return env
+    exe = shutil.which("ffmpeg")
+    if exe:
+        return exe
+    base = os.path.join(os.environ.get("LOCALAPPDATA", ""), "Microsoft", "WinGet", "Packages")
+    if os.path.isdir(base):
+        for root, _, files in os.walk(base):
+            if "ffmpeg.exe" in files:
+                return os.path.join(root, "ffmpeg.exe")
+    raise SystemExit("ffmpeg not found: set FFMPEG or install it on PATH")
 
 INK = (17, 24, 39)
 WHITE = (255, 255, 255)
@@ -160,7 +171,7 @@ def plate(card) -> str:
     path = os.path.join(folder, "plate.jpg")
     if not os.path.exists(path):
         proc = subprocess.run([
-            FFMPEG, "-y", "-hide_banner", "-loglevel", "error",
+            find_ffmpeg(), "-y", "-hide_banner", "-loglevel", "error",
             "-ss", f"{card['at']:.2f}", "-i", card["source"],
             "-frames:v", "1", "-q:v", "2", path,
         ], capture_output=True, text=True)

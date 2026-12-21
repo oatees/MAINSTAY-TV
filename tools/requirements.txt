@@ -1,0 +1,6 @@
+# Dependencies for the tools/ scripts (install with: pip install -r tools/requirements.txt)
+Pillow
+requests
+youtube-transcript-api
+yt-dlp
+imageio-ffmpeg

@@ -177,10 +177,8 @@ def build(vertical: bool):
     stamp_seconds = 1.5
     for i, track in enumerate(TRACKS, 1):
         stamp_png = stamp_card(track, w, h)
-        stamp = BUILD / f"stamp-{w}-{track['pos']}.mp4"
-        encode_card(stamp_png, stamp_seconds, stamp)
         footage = BUILD / f"footage-{w}-{i}.mp4"
-        _, _ = encode_track(track, stamp_png, footage, stamp_seconds, vertical)
+        stamp, _ = encode_track(track, stamp_png, footage, stamp_seconds, vertical)
         parts.extend([stamp, footage])
 
     outro_png = outro_card(w, h, vertical)

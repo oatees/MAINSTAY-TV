@@ -35,6 +35,7 @@ try:
         font,
         tracked,
         tracked_width,
+        watermark,
     )
 except ImportError:
     from .make_youtube_art import (
@@ -51,6 +52,7 @@ except ImportError:
         font,
         tracked,
         tracked_width,
+        watermark,
     )
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -368,36 +370,6 @@ def highlight_cover(label, W=1080, H=1080):
 
     slug = label.lower().replace(" ", "-")
     save(img, f"highlight-{slug}.png")
-
-
-def watermark(S=150):
-    """Transparent; YouTube renders it over video, so no background plate."""
-    img = Image.new("RGBA", (S, S), (0, 0, 0, 0))
-    draw = ImageDraw.Draw(img)
-
-    size = 74
-    gap = 4
-    while size > 36:
-        fnt = font(size, 900)
-        mb = draw.textbbox((0, 0), "M", font=fnt)
-        sb = draw.textbbox((0, 0), "S", font=fnt)
-        total = (mb[2] - mb[0]) + gap + (sb[2] - sb[0])
-        if total <= 116:
-            break
-        size -= 2
-    fnt = font(size, 900)
-    mb = draw.textbbox((0, 0), "M", font=fnt)
-    sb = draw.textbbox((0, 0), "S", font=fnt)
-    mw, sw = mb[2] - mb[0], sb[2] - sb[0]
-    total = mw + gap + sw
-    cap_h = max(mb[3] - mb[1], sb[3] - sb[1])
-    x = (S - total) / 2
-    top = (S - (cap_h + 16 + 5)) / 2 - 4
-    draw.text((x - mb[0], top - mb[1]), "M", font=fnt, fill=(255, 255, 255, 242))
-    draw.text((x + mw + gap - sb[0], top - sb[1]), "S", font=fnt, fill=(*BLUE, 255))
-    ry = top + cap_h + 16
-    draw.rectangle([S / 2 - 32, ry, S / 2 + 32, ry + 5], fill=(*BLUE, 255))
-    save(img, "yt-watermark.png")
 
 
 def main():

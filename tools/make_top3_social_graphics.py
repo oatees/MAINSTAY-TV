@@ -13,23 +13,16 @@ Outputs in brand/graphics/:
 """
 from __future__ import annotations
 
-import os
 from pathlib import Path
 
 from PIL import Image, ImageDraw, ImageFont
 
+from _fonts import font_path
+from make_top3_thumbnail import draw_thumbnail
+from top3_config import CATEGORY, DISPLAY_WEEK, TRACK_ROWS as TRACKS, WEEK
+
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "brand" / "graphics"
-FONT_PATH = Path(os.environ.get("MAINSTAY_FONT", "/tmp/fonts/Archivo.ttf"))
-
-WEEK = "2026-W51"
-DISPLAY_WEEK = "WEEK 51"
-CATEGORY = "SA HIP-HOP"
-TRACKS = [
-    ("Crash Out Like Ye", "Gino Luka"),
-    ("Time O’clock", "MACK."),
-    ("Deep In My Heart", "ZIS & The Curator"),
-]
 
 HANDLE_YT = "@mainstaytv"
 HANDLE_IG = "@mainstaytv"
@@ -46,7 +39,7 @@ RULE = (34, 49, 74)
 
 
 def font(size: int, weight: int = 900, width: int = 100) -> ImageFont.FreeTypeFont:
-    f = ImageFont.truetype(str(FONT_PATH), size)
+    f = ImageFont.truetype(str(font_path(weight)), size)
     try:
         f.set_variation_by_axes([weight, width])
     except Exception:
@@ -166,60 +159,6 @@ def track_rows(draw, left: int, right: int, top: int, row_h: int, title_size: in
         if i < len(TRACKS):
             ry = y + rule_gap
             draw.line([(left, ry), (right, ry)], fill=RULE, width=2)
-
-
-def make_youtube():
-    w, h = 1280, 720
-    img = background(w, h)
-    draw = ImageDraw.Draw(img)
-    draw.rectangle([0, 0, 11, h], fill=BLUE)
-    left, right = 64, w - 64
-
-    lockup(draw, left, 50, 20, 12)
-
-    tf = font(148, 900)
-    top = "TOP"
-    top_x = left - 6
-    draw.text((top_x, 86), top, font=tf, fill=TEXT)
-    top_w = draw.textlength(top, font=tf)
-    top_bbox = draw.textbbox((top_x, 86), top, font=tf)
-    draw.text((top_x + top_w + 26, 86), "3", font=tf, fill=BLUE)
-
-    rule_y = top_bbox[3] + 62
-    draw.rectangle([left, rule_y, left + 120, rule_y + 6], fill=BLUE)
-
-    cat_font = font(44, 900)
-    cat_y = rule_y + 32
-    draw.text((left, cat_y), CATEGORY, font=cat_font, fill=TEXT)
-    cat_bbox = draw.textbbox((left, cat_y), CATEGORY, font=cat_font)
-
-    sticker(img, left, cat_bbox[3] + 52, DISPLAY_WEEK, size=20)
-    draw = ImageDraw.Draw(img)
-    tracked(draw, (left, cat_bbox[3] + 52 + 58), "NEW TOP 3 EVERY WEEK",
-            font(17, 700), MUTED, 2.4)
-
-    # track list
-    x = 660
-    width = right - x
-    y = 96
-    for i, (title, artist) in enumerate(TRACKS, start=1):
-        draw.text((x, y + 8), f"0{i}", font=font(22, 700), fill=BLUE_SOFT)
-        title_font = fit(draw, title, width - 56, 46, 28)
-        draw.text((x + 56, y), title, font=title_font, fill=TEXT)
-        artist_font = font(21, 400)
-        body_y = y + title_font.size + 10
-        for line in wrap(draw, artist, artist_font, width - 56):
-            draw.text((x + 56, body_y), line, font=artist_font, fill=BODY)
-            body_y += 27
-        if i < len(TRACKS):
-            draw.line([(x, y + 174), (x + width, y + 174)], fill=RULE, width=2)
-        y += 200
-
-    footer(draw, left, h - 76, HANDLE_YT, size=26)
-
-    path = OUT / f"yt-top3-{WEEK}.png"
-    img.save(path, "PNG", optimize=True)
-    return path
 
 
 def make_instagram():
@@ -347,6 +286,7 @@ def make_whatsapp():
 
 if __name__ == "__main__":
     OUT.mkdir(parents=True, exist_ok=True)
-    for make in (make_youtube, make_instagram, make_tiktok, make_whatsapp):
+    for make in (draw_thumbnail, make_instagram, make_tiktok, make_whatsapp):
         p = make()
-        print(f"saved {p.relative_to(ROOT)} ({Image.open(p).size[0]}x{Image.open(p).size[1]})")
+        im = Image.open(p)
+        print(f"saved {p.relative_to(ROOT)} ({im.size[0]}x{im.size[1]})")
