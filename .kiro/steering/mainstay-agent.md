@@ -75,7 +75,7 @@ The agent uses `agent/mainstay.db` (SQLite) to track:
 ## Artist Spotlight Package (local, no publishing)
 
 - The artist spotlight is on-demand (any time), editor-controlled, and local-only; it is not part of the weekly Top 3 schedule and is never ranked by streaming or listening data.
-- Each package is for one artist and exactly five distinct, ordered, editor-selected songs with non-Spotify editorial sources.
+- Each package is for one artist and exactly three distinct, ordered, editor-selected songs with non-Spotify editorial sources.
 - For each song, use an existing approved artist video when available; if no approved video is available, use a visualiser made from the song audio. Show the substitution to the editor before approval.
 - Each song package must include the source audio, video/visualiser, voiceover, captions, and graphics before approval/finalization.
 - Confirmed rights and explicit editor approval are required before finalization.

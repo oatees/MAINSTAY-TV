@@ -55,8 +55,8 @@ editor before approval.
 ## Decision: Treat "5 sources/components" as five package parts per song
 
 **Rationale**: The creator listed five parts in conversation (song video or
-visualiser, voiceover, captions, graphics) and also confirmed five songs. The spec
-records this as five song entries, each with a five-part asset set: source audio,
+visualiser, voiceover, captions, graphics) and also confirmed three songs. The spec
+records this as three song entries, each with a five-part asset set: source audio,
 video/visualiser, voiceover, captions, and graphics. This keeps the package
 reviewable and testable.
 

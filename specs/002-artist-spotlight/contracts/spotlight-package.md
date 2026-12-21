@@ -8,7 +8,7 @@ a publishing API specification.
 
 - One selected artist with an existing `Content-data/<artist-name>/` folder (or
   editor-provided materials needed to create the package).
-- Exactly five editor-selected, ordered songs for that artist.
+- Exactly three editor-selected, ordered songs for that artist.
 - For each song: source audio reference, and either an existing approved video or
   enough material to produce a visualiser from the song audio.
 - For each song: voiceover, captions, and graphics (or editor-approved source
@@ -21,7 +21,7 @@ a publishing API specification.
 - Package status is `draft` or `review` before approval; `approved` before
   finalization.
 - All required package fields are present.
-- The package contains exactly five distinct song entries with unique positions 1-5.
+- The package contains exactly three distinct song entries with unique positions 1-3.
 - Every song entry has a visible visual treatment: `existing_video` or
   `generated_visualiser`.
 - Rights for all included materials are explicitly confirmed.
@@ -31,7 +31,7 @@ a publishing API specification.
 
 ## Interaction
 
-1. Present the selected artist, the five ordered songs, and the available source
+1. Present the selected artist, the three ordered songs, and the available source
    materials found in the artist content folder.
 2. For each song, show whether an existing video will be used or a visualiser will
    be made from the song audio; do not hide substitutions.

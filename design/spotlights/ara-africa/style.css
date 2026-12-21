@@ -102,7 +102,7 @@ img { display: block; }
   position: absolute;
   left: var(--gutter);
   right: var(--gutter);
-  top: var(--gutter);
+  top: var(--topbar-top, var(--gutter));
   display: flex;
   align-items: flex-start;
   justify-content: space-between;
@@ -249,6 +249,53 @@ img { display: block; }
   --cta-size: 37px;
   --icon-size: 34px;
   --handle-size: 27px;
+}
+
+.card--square {
+  --gutter: 76px;
+  --bottom: 110px;
+  --brand-size: 30px;
+  --series-size: 23px;
+  --rule-width: 120px;
+  --rule-height: 8px;
+  --rule-gap: 34px;
+  --meta-size: 26px;
+  --meta-gap: 24px;
+  --artist-size: 128px;
+  --track-size: 40px;
+  --track-gap: 18px;
+  --action-gap: 28px;
+  --action-top: 44px;
+  --cta-gap: 16px;
+  --cta-pad-y: 30px;
+  --cta-pad-x: 44px;
+  --cta-size: 30px;
+  --icon-size: 28px;
+  --handle-size: 24px;
+}
+
+.card--youtube {
+  --topbar-top: 16px;
+  --gutter: 64px;
+  --bottom: 64px;
+  --brand-size: 26px;
+  --series-size: 20px;
+  --rule-width: 96px;
+  --rule-height: 7px;
+  --rule-gap: 28px;
+  --meta-size: 22px;
+  --meta-gap: 18px;
+  --artist-size: 104px;
+  --track-size: 30px;
+  --track-gap: 16px;
+  --action-gap: 24px;
+  --action-top: 30px;
+  --cta-gap: 14px;
+  --cta-pad-y: 22px;
+  --cta-pad-x: 34px;
+  --cta-size: 25px;
+  --icon-size: 24px;
+  --handle-size: 20px;
 }
 
 /* ── Motion: one authored reveal (focal) + quiet continuity. ── */

@@ -7,7 +7,7 @@
 ## Summary
 
 Add a minimal, editor-controlled artist spotlight workflow to the existing MainStay TV
-agent. The editor selects one artist and exactly five ordered songs at any time,
+agent. The editor selects one artist and exactly three ordered songs at any time,
 reviews the available source materials, confirms rights, and prepares a spotlight
 package. For each song, the package uses an existing artist video when one is
 available; otherwise it uses a visualiser made from the song audio. Each song entry
@@ -43,12 +43,12 @@ or standalone service.
 preparation should take no more than fifteen minutes for at least four of five
 representative editors when required source materials are available (SC-002).
 
-**Constraints**: One artist per package; exactly five editor-selected distinct
+**Constraints**: One artist per package; exactly three editor-selected distinct
 songs; rights confirmation and explicit review before finalization; no platform
 publishing; Spotify-free; do not claim ready/finalized without confirmed package
 completion; preserve incomplete/uncertain packages for review.
 
-**Scale/Scope**: One package at a time, one editor, one artist, five song entries,
+**Scale/Scope**: One package at a time, one editor, one artist, three song entries,
 and the existing local agent/database/content-folder workflow.
 
 ## Constitution Check
@@ -108,7 +108,7 @@ publishing API contract is needed because this feature does not publish.
 
 - The design introduces no new services, external data sources, or publishing
   destinations.
-- The package model enforces the one-artist/five-song limit and captures rights and
+- The package model enforces the one-artist/three-song limit and captures rights and
   approval before finalization.
 - The preparation contract leaves final approval with the editor and distinguishes
   finalized packages from incomplete or uncertain outcomes.

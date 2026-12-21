@@ -12,7 +12,7 @@
 
 ### User Story 1 - Prepare an artist spotlight package (Priority: P1)
 
-A MainStay TV editor chooses an artist to spotlight at any time, selects five
+A MainStay TV editor chooses an artist to spotlight at any time, selects three
 songs for that artist, confirms that the materials are cleared for use, and
 prepares a spotlight package. For each selected song, the package uses the
 artist's existing video when one is available; when no video is available, it
@@ -25,15 +25,15 @@ platform.
 artist on demand, using the same editor-controlled, rights-checked workflow as
 the weekly Top 3 while fitting the channel's artist-promotion work.
 
-**Independent Test**: An editor can create a package for one artist with five
+**Independent Test**: An editor can create a package for one artist with three
 editor-selected songs, review the prepared materials, and finalize one complete
 spotlight package saved under that artist's content folder.
 
 **Acceptance Scenarios**:
 
-1. **Given** an editor has selected one artist and exactly five ordered songs,
+1. **Given** an editor has selected one artist and exactly three ordered songs,
    **When** the editor prepares the spotlight package, **Then** the package
-   contains those five songs in that order and, for each song, a video or
+   contains those three songs in that order and, for each song, a video or
    visualiser, a voiceover, captions, and graphics ready for review.
 2. **Given** a selected song has an existing artist video in the artist's
    content materials, **When** the package is prepared, **Then** the package
@@ -55,7 +55,7 @@ spotlight package saved under that artist's content folder.
 
 ### Edge Cases
 
-- Fewer or more than five songs, duplicate songs, or songs that do not belong to
+- Fewer or more than three songs, duplicate songs, or songs that do not belong to
   the selected artist prevent package approval.
 - A missing source audio file, voiceover, captions, graphics, or rights
   confirmation keeps the package in draft and identifies what must be supplied.
@@ -74,7 +74,7 @@ spotlight package saved under that artist's content folder.
 
 - **FR-001**: An editor MUST be able to create one spotlight package for one
   selected artist at any time, independent of the weekly Top 3 schedule.
-- **FR-002**: Each spotlight package MUST contain exactly five distinct, ordered
+- **FR-002**: Each spotlight package MUST contain exactly three distinct, ordered
   song entries for the selected artist.
 - **FR-003**: Song selection and ordering MUST be editor-provided; the feature
   MUST NOT calculate rankings from streaming or listening data.
@@ -106,7 +106,7 @@ spotlight package saved under that artist's content folder.
 ### Key Entities *(include if feature involves data)*
 
 - **Artist spotlight package**: One artist-focused package containing the artist
-  identity, five ordered song entries, package assets, rights confirmations,
+  identity, three ordered song entries, package assets, rights confirmations,
   editor approval, final location, and status.
 - **Song entry**: An editor-selected song represented by its title, position,
   source audio reference, available source video (if any), and the chosen visual
@@ -132,7 +132,7 @@ spotlight package saved under that artist's content folder.
   required.
 - The editor is responsible for confirming rights to every song, recording,
   image, voiceover, and generated item included in the package.
-- One spotlight package covers one artist and five songs in the minimum release.
+- One spotlight package covers one artist and three songs in the minimum release.
 - Saving the finalized package under `Content-data/<artist-name>/` is sufficient;
   no social publishing, scheduling, or analytics step is part of this feature.
 
@@ -140,7 +140,7 @@ spotlight package saved under that artist's content folder.
 
 ### Measurable Outcomes
 
-- **SC-001**: Every approved spotlight package contains exactly five distinct
+- **SC-001**: Every approved spotlight package contains exactly three distinct
   song entries for one artist in the editor's chosen order.
 - **SC-002**: At least four of five representative editors can prepare a
   review-ready spotlight package in fifteen minutes or less without assistance,
@@ -162,7 +162,7 @@ spotlight package saved under that artist's content folder.
   audio, previews, metadata, or artwork.
 - Automatic artist discovery, trend discovery, or automatic song ranking.
 - Automatic rights clearance or rights acquisition.
-- Multi-artist compilations, more or fewer than five songs per package, or
+- Multi-artist compilations, more or fewer than three songs per package, or
   automatic cross-posting.
 - Any assertion that a song or artist is popular or ranked based on platform
   data.

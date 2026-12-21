@@ -1,0 +1,103 @@
+{
+  "package_id": "ARA-SPOTLIGHT-002",
+  "artist_name": "ARA AFRICA",
+  "artist_content_folder": "Content-data/ara-africa",
+  "created_by": "editor (chat prep)",
+  "created_at": "2026-12-21",
+  "status": "review",
+  "notes": "Spotlight 002: exactly three songs in the editor-locked order (1 Kalahari Freestyle, 2 Mosetsana, 3 Badimo Ba Mpitsa), rendered as one vertical 1080x1920 video, 3:43.5. Rights confirmed by ARA AFRICA (recorded in ARA-SPOTLIGHT-001). No TTS - three song-audio beds carry the video while timed captions carry the script. No Spotify data, no streaming or chart claims. No publishing. Awaiting explicit editor approval before finalizing.",
+  "songs": [
+    {
+      "position": 1,
+      "song_title": "Kalahari Freestyle (Audio Visual)",
+      "artist_name": "ARA AFRICA",
+      "source_audio_ref": "https://www.youtube.com/watch?v=hAtj86ln-YY",
+      "existing_video_ref": "https://www.youtube.com/watch?v=hAtj86ln-YY",
+      "visual_treatment": "existing_video",
+      "editorial_source": "Editor-locked song order (chat, 2026-12-21); source video from ARA-SPOTLIGHT-001 package",
+      "asset_set": {
+        "video_asset_ref": "https://www.youtube.com/watch?v=hAtj86ln-YY",
+        "voiceover_ref": "Content-data/ara-africa/spotlight/ARA-SPOTLIGHT-002/01-hAtj86ln-YY/voiceover.md",
+        "captions_ref": "Content-data/ara-africa/spotlight/ARA-SPOTLIGHT-002/01-hAtj86ln-YY/captions.txt",
+        "graphics_ref": "Content-data/ara-africa/spotlight/ARA-SPOTLIGHT-002/01-hAtj86ln-YY/graphics_brief.md",
+        "preparation_status": "ready"
+      },
+      "rights_confirmed": true,
+      "rights_confirmed_by": "ARA AFRICA"
+    },
+    {
+      "position": 2,
+      "song_title": "Mosetsana (Official Performance Video)",
+      "artist_name": "ARA AFRICA",
+      "source_audio_ref": "https://www.youtube.com/watch?v=MpjVgZt7EvU",
+      "existing_video_ref": "https://www.youtube.com/watch?v=MpjVgZt7EvU",
+      "visual_treatment": "existing_video",
+      "editorial_source": "Editor-locked song order (chat, 2026-12-21); source video from ARA-SPOTLIGHT-001 package",
+      "asset_set": {
+        "video_asset_ref": "https://www.youtube.com/watch?v=MpjVgZt7EvU",
+        "voiceover_ref": "Content-data/ara-africa/spotlight/ARA-SPOTLIGHT-002/02-MpjVgZt7EvU/voiceover.md",
+        "captions_ref": "Content-data/ara-africa/spotlight/ARA-SPOTLIGHT-002/02-MpjVgZt7EvU/captions.txt",
+        "graphics_ref": "Content-data/ara-africa/spotlight/ARA-SPOTLIGHT-002/02-MpjVgZt7EvU/graphics_brief.md",
+        "preparation_status": "ready"
+      },
+      "rights_confirmed": true,
+      "rights_confirmed_by": "ARA AFRICA"
+    },
+    {
+      "position": 3,
+      "song_title": "Badimo Ba Mpitsa (Intro) Lyric Visualizer",
+      "artist_name": "ARA AFRICA",
+      "source_audio_ref": "https://www.youtube.com/watch?v=8PCruxdKVbw",
+      "existing_video_ref": "https://www.youtube.com/watch?v=8PCruxdKVbw",
+      "visual_treatment": "existing_video",
+      "editorial_source": "Editor-locked song order (chat, 2026-12-21); source video from ARA-SPOTLIGHT-001 package",
+      "asset_set": {
+        "video_asset_ref": "https://www.youtube.com/watch?v=8PCruxdKVbw",
+        "voiceover_ref": "Content-data/ara-africa/spotlight/ARA-SPOTLIGHT-002/03-8PCruxdKVbw/voiceover.md",
+        "captions_ref": "Content-data/ara-africa/spotlight/ARA-SPOTLIGHT-002/03-8PCruxdKVbw/captions.txt",
+        "graphics_ref": "Content-data/ara-africa/spotlight/ARA-SPOTLIGHT-002/03-8PCruxdKVbw/graphics_brief.md",
+        "preparation_status": "ready"
+      },
+      "rights_confirmed": true,
+      "rights_confirmed_by": "ARA AFRICA"
+    }
+  ],
+  "output_location": "Content-data/ara-africa/spotlight/ARA-SPOTLIGHT-002",
+  "spotlight": {
+    "title": "3 Songs, 3 Worlds: ARA AFRICA",
+    "script": "Content-data/ara-africa/spotlight/ARA-SPOTLIGHT-002/script.md",
+    "script_end": "3:43.5",
+    "video": {
+      "file": "Content-data/ara-africa/spotlight/ARA-SPOTLIGHT-002/ara-africa-spotlight-3-songs-3-worlds-1080x1920.mp4",
+      "duration": "3:43.5 (223.5s, 6705 frames at 30fps)",
+      "size": "1080x1920",
+      "codecs": "h264 (High, yuv420p, bt709) + aac (LC, 48 kHz stereo, 192 kb/s)",
+      "bytes": 56615179
+    },
+    "audio_source": "the artist's own uploads (audio.m4a per song); rights confirmed by ARA AFRICA",
+    "voiceover": "none (no TTS); timed on-screen captions follow the script",
+    "render_status": "rendered 2026-12-21 from the locked edit plan with real source footage and loudness-matched song beds",
+    "render_script": "Content-data/ara-africa/spotlight/ARA-SPOTLIGHT-002/render_spotlight.py",
+    "caption_style": "Archivo 900 uppercase, paper #F6F8FC on ink #0B1220 with blue #3B8CFF highlight spans, blue rule; Blue on Ink chrome (14px edge bar, soft-blue lockup, SPOTLIGHT 002 sticker, ticker strip, ghost TV, @mainstaytv267 footer)",
+    "segment_map": [
+      { "start": 0.0, "end": 82.0, "song": "Kalahari Freestyle", "clip": "Content-data/ara-africa/research/hAtj86ln-YY/video.mkv", "chapter_card": "0:17-0:20" },
+      { "start": 82.0, "end": 139.0, "song": "Mosetsana", "clip": "Content-data/ara-africa/research/MpjVgZt7EvU/video.mkv", "chapter_card": "1:22-1:25" },
+      { "start": 139.0, "end": 218.0, "song": "Badimo Ba Mpitsa", "clip": "Content-data/ara-africa/research/8PCruxdKVbw/video.mkv", "chapter_card": "2:19-2:22" },
+      { "start": 218.0, "end": 223.5, "song": "end card", "clip": "designed end card", "chapter_card": "3:38-3:43.5" }
+    ],
+    "study_notes": [
+      "Content-data/ara-africa/research/hAtj86ln-YY/notes.md",
+      "Content-data/ara-africa/research/MpjVgZt7EvU/notes.md",
+      "Content-data/ara-africa/research/8PCruxdKVbw/notes.md"
+    ]
+  },
+  "rights_confirmations": [
+    {
+      "item_reference": "all three songs, recordings and source videos",
+      "rights_status": "confirmed",
+      "confirmed_by": "ARA AFRICA",
+      "confirmed_at": "2026-12-13",
+      "notes": "Same three source videos as ARA-SPOTLIGHT-001; recorded in Content-data/ara-africa/spotlight/ARA-SPOTLIGHT-001/package.json"
+    }
+  ]
+}

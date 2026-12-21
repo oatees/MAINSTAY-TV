@@ -248,7 +248,7 @@ CREATE TABLE IF NOT EXISTS artist_spotlight_packages (
 CREATE TABLE IF NOT EXISTS artist_spotlight_song_entries (
   id                  INTEGER PRIMARY KEY AUTOINCREMENT,
   package_id          TEXT NOT NULL REFERENCES artist_spotlight_packages(id) ON DELETE CASCADE,
-  position            INTEGER NOT NULL CHECK(position BETWEEN 1 AND 5),
+  position            INTEGER NOT NULL CHECK(position BETWEEN 1 AND 3),
   song_title          TEXT NOT NULL CHECK(length(trim(song_title)) > 0),
   artist_name         TEXT NOT NULL CHECK(length(trim(artist_name)) > 0),
   source_audio_ref    TEXT NOT NULL CHECK(length(trim(source_audio_ref)) > 0),
@@ -268,7 +268,7 @@ CREATE TABLE IF NOT EXISTS artist_spotlight_song_entries (
 CREATE TABLE IF NOT EXISTS artist_spotlight_asset_sets (
   id                INTEGER PRIMARY KEY AUTOINCREMENT,
   package_id        TEXT NOT NULL REFERENCES artist_spotlight_packages(id) ON DELETE CASCADE,
-  song_position     INTEGER NOT NULL CHECK(song_position BETWEEN 1 AND 5),
+  song_position     INTEGER NOT NULL CHECK(song_position BETWEEN 1 AND 3),
   video_asset_ref   TEXT,
   voiceover_ref     TEXT,
   captions_ref      TEXT,
@@ -329,20 +329,21 @@ BEGIN
   END;
 END;
 
-CREATE TRIGGER IF NOT EXISTS trg_artist_spotlight_finalize_requires_five_songs
+DROP TRIGGER IF EXISTS trg_artist_spotlight_finalize_requires_five_songs;
+CREATE TRIGGER IF NOT EXISTS trg_artist_spotlight_finalize_requires_three_songs
 BEFORE UPDATE ON artist_spotlight_packages
 FOR EACH ROW
 WHEN NEW.status IN ('approved','finalizing','finalized')
 BEGIN
   SELECT CASE
-    WHEN (SELECT COUNT(*) FROM artist_spotlight_song_entries WHERE package_id = NEW.id) <> 5
-      THEN RAISE(ABORT, 'spotlight package requires exactly 5 song entries before approval/finalization')
+    WHEN (SELECT COUNT(*) FROM artist_spotlight_song_entries WHERE package_id = NEW.id) <> 3
+      THEN RAISE(ABORT, 'spotlight package requires exactly 3 song entries before approval/finalization')
     WHEN (SELECT COUNT(*) FROM artist_spotlight_song_entries
-          WHERE package_id = NEW.id AND rights_confirmed_by IS NOT NULL AND rights_confirmed_at IS NOT NULL) <> 5
-      THEN RAISE(ABORT, 'all 5 song entries must have rights confirmation before approval/finalization')
+          WHERE package_id = NEW.id AND rights_confirmed_by IS NOT NULL AND rights_confirmed_at IS NOT NULL) <> 3
+      THEN RAISE(ABORT, 'all 3 song entries must have rights confirmation before approval/finalization')
     WHEN (SELECT COUNT(*) FROM artist_spotlight_asset_sets
-          WHERE package_id = NEW.id AND preparation_status = 'ready') <> 5
-      THEN RAISE(ABORT, 'all 5 song asset sets must be ready before approval/finalization')
+          WHERE package_id = NEW.id AND preparation_status = 'ready') <> 3
+      THEN RAISE(ABORT, 'all 3 song asset sets must be ready before approval/finalization')
     WHEN EXISTS (
       SELECT 1 FROM artist_spotlight_rights_confirmations
       WHERE package_id = NEW.id AND rights_status <> 'confirmed'

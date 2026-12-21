@@ -32,7 +32,7 @@
 ## Notes
 
 - Validation pass 1: all items passed.
-- Assumption recorded: "5 package components per song" interpreted as source song audio, video/visualiser, voiceover, captions, and graphics based on the creator's description; song count fixed at 5 per spotlight.
+- Assumption recorded: "5 package components per song" interpreted as source song audio, video/visualiser, voiceover, captions, and graphics based on the creator's description; song count fixed at 3 per spotlight.
 - Assumption recorded: destination is the artist's existing content folder (`Content-data/<artist-name>/`) and no platform publishing is in scope.
 - No [NEEDS CLARIFICATION] markers were needed; defaults were documented in Assumptions.
 - Spec is ready for `/speckit.clarify` or `/speckit.plan`.

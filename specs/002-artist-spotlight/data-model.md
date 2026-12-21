@@ -37,7 +37,7 @@ Represents one editor-selected song in the spotlight package.
 | Field | Meaning | Validation |
 |---|---|---|
 | Package ID | Parent spotlight package | Must reference one package |
-| Position | Editorial order | Integer 1-5; unique within package |
+| Position | Editorial order | Integer 1-3; unique within package |
 | Song title | Song represented | Required |
 | Artist name | Performing/credited artist | Required; must belong to the selected package artist |
 | Source audio reference | Selected song audio used for the spotlight | Required before review |
@@ -46,7 +46,7 @@ Represents one editor-selected song in the spotlight package.
 | Editorial source | Human-provided note/source for selection | Required; must not use Spotify-derived data |
 | Rights confirmed by / at | Editor confirmation that song/recording may be used | Required before package approval |
 
-Each package must have exactly five entries, each with a unique position. Duplicate
+Each package must have exactly three entries, each with a unique position. Duplicate
 song entries are not allowed.
 
 ## Spotlight Asset Set
@@ -56,7 +56,7 @@ Represents the prepared materials for one song entry.
 | Field | Meaning | Validation |
 |---|---|---|
 | Package ID | Parent spotlight package | Must reference one package |
-| Song position | Parent song entry | Must reference one of positions 1-5 in the package |
+| Song position | Parent song entry | Must reference one of positions 1-3 in the package |
 | Video asset reference | Existing video or generated visualiser output | Required before approval |
 | Voiceover reference | Voiceover asset for the song spotlight | Required before approval |
 | Captions reference | Captions asset/text for the song spotlight | Required before approval |
@@ -84,7 +84,7 @@ any existing video/graphic source clearance must be represented before approval.
 
 ## Relationships
 
-- One **Artist Spotlight Package** belongs to one artist and contains exactly five
+- One **Artist Spotlight Package** belongs to one artist and contains exactly three
   **Song Entries**.
 - One **Song Entry** has one **Spotlight Asset Set**.
 - One **Artist Spotlight Package** has one or more **Rights Confirmation** records

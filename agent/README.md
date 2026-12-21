@@ -88,7 +88,7 @@ existing SQLite schema (`artist_spotlight_packages`,
 `artist_spotlight_rights_confirmations`).
 
 Requirements:
-- One artist and exactly five distinct, ordered, editor-selected songs with
+- One artist and exactly three distinct, ordered, editor-selected songs with
   non-Spotify editorial sources.
 - For each song: source audio, video or visualiser, voiceover, captions, and
   graphics.

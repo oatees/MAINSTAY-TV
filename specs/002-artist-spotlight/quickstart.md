@@ -23,11 +23,11 @@ integration. Do not use uncleared media.
 ### 1. Prepare a valid artist spotlight package
 
 1. Ask the agent to prepare an artist spotlight package for the selected artist.
-2. Supply exactly five ordered songs, required assets/inputs, and rights
+2. Supply exactly three ordered songs, required assets/inputs, and rights
    confirmations.
 3. Review the package before approval.
 
-**Expected**: The package contains the same five songs in the supplied order and
+**Expected**: The package contains the same three songs in the supplied order and
 all required parts per song (source audio, video/visualiser, voiceover, captions,
 graphics). Status remains reviewable until explicit approval.
 
@@ -72,7 +72,7 @@ are refused; the feature remains local and Spotify-free.
 ## Local record and file validation
 
 After implementation adds package persistence, verify that the local record
-contains one artist, exactly five unique song positions, all required rights and
+contains one artist, exactly three unique song positions, all required rights and
 approval details, and one consistent final status. Verify finalized assets are saved
 under `Content-data/<artist-name>/` and that incomplete attempts cannot be silently
 marked finalized.
