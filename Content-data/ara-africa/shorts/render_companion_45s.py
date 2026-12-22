@@ -17,6 +17,8 @@ Run:  python render_companion_45s.py
 
 from __future__ import annotations
 
+import argparse
+
 import render_shorts as rs
 
 TARGET = 45
@@ -42,6 +44,11 @@ PATCHES = {
 
 
 def main() -> None:
+    ap = argparse.ArgumentParser(description="Render the three ARA AFRICA companion shorts at exactly 45 s.")
+    ap.add_argument("--palette", choices=["blue", "lime"], default="blue",
+                    help="blue (default) or lime (Artist Spotlight exception, DESIGN.md)")
+    ap.add_argument("--suffix", default="", help="appended after -v45 so existing outputs are not overwritten")
+    args = ap.parse_args()
     for name, patch in PATCHES.items():
         cfg = rs.REELS[name]
         segments = list(cfg["segments"])
@@ -54,7 +61,7 @@ def main() -> None:
         cfg["segments"] = segments
         cfg["end"] = patch["end"]
         print(name, flush=True)
-        rs.render_reel(name, "-v45")
+        rs.render_reel(name, "-v45" + args.suffix, args.palette)
         print(f"{name}: 45 s plan locked", flush=True)
 
 

@@ -45,6 +45,26 @@ CAP_BAND_TOP = 950
 CAP_BAND_H = 820
 CAP_BOTTOM = 1700
 
+# Palette per surface. "lime" is the Artist Spotlight exception recorded in
+# DESIGN.md (approved 2026-12-22); "blue" is the legacy default these shorts
+# were first rendered in. Values are ffmpeg colour strings.
+PALETTES = {
+    "blue": {
+        "accent": "0x2563eb",
+        "paper": "white",
+        "soft": "0xcbd5e1",
+        "muted": "0x94a3b8",
+        "ink": "0x0b1220",
+    },
+    "lime": {
+        "accent": "0xC6FF3A",
+        "paper": "0xF6F8F0",
+        "soft": "0xD6FF82",
+        "muted": "0x828E78",
+        "ink": "0x0D0F0C",
+    },
+}
+
 _fonts: dict[tuple[str, int], ImageFont.FreeTypeFont] = {}
 
 
@@ -212,7 +232,8 @@ def layout(text: str) -> tuple[int, int, list[str]]:
     return body
 
 
-def render_reel(name: str, suffix: str = "") -> None:
+def render_reel(name: str, suffix: str = "", palette: str = "blue") -> None:
+    P = PALETTES[palette]
     cfg = REELS[name]
     reel_dir = os.path.join(SHORTS, name)
     script_path = os.path.join(reel_dir, "script.md")
@@ -252,11 +273,11 @@ def render_reel(name: str, suffix: str = "") -> None:
         is_last = si == len(segments) - 1
 
         draw = [
-            f"drawtext=fontfile='{esc(F700)}':text='MAINSTAY TV':fontcolor=white:fontsize=26:x=110:y=108:alpha='if(lt(t,0.1),0,min((t-0.1)/0.3,1))'",
-            "drawbox=x=76:y=110:w=16:h=16:color=0x2563eb@1:t=fill",
-            f"drawtext=fontfile='{esc(F700)}':text='{label}':fontcolor=0xcbd5e1:fontsize=22:x=w-tw-76:y=110",
-            f"drawtext=fontfile='{esc(F700)}':text='ARA AFRICA':fontcolor=0x94a3b8:fontsize=18:x=76:y=1806",
-            f"drawtext=fontfile='{esc(F700)}':text='NEW MUSIC, WITH CONTEXT':fontcolor=0x94a3b8:fontsize=18:x=w-tw-76:y=1806",
+            f"drawtext=fontfile='{esc(F700)}':text='MAINSTAY TV':fontcolor={P['paper']}:fontsize=26:x=110:y=108:alpha='if(lt(t,0.1),0,min((t-0.1)/0.3,1))'",
+            f"drawbox=x=76:y=110:w=16:h=16:color={P['accent']}@1:t=fill",
+            f"drawtext=fontfile='{esc(F700)}':text='{label}':fontcolor={P['soft']}:fontsize=22:x=w-tw-76:y=110",
+            f"drawtext=fontfile='{esc(F700)}':text='ARA AFRICA':fontcolor={P['muted']}:fontsize=18:x=76:y=1806",
+            f"drawtext=fontfile='{esc(F700)}':text='NEW MUSIC, WITH CONTEXT':fontcolor={P['muted']}:fontsize=18:x=w-tw-76:y=1806",
         ]
         # caption blocks may span segments: render this segment's slice only
         for bi, block in enumerate(blocks):
@@ -276,13 +297,13 @@ def render_reel(name: str, suffix: str = "") -> None:
             top = max(CAP_BAND_TOP, CAP_BOTTOM - n * lead)
             draw.append(
                 f"drawbox=x=72:y={top - 6}:w=6:h={n * lead - 10}:"
-                f"color=0x2563eb@1:t=fill:enable='{enable}'"
+                f"color={P['accent']}@1:t=fill:enable='{enable}'"
             )
             for j in range(n):
                 cap_file = esc(os.path.join(cap_dir, f"b{bi:02d}_{j:02d}.txt"))
                 draw.append(
                     f"drawtext=fontfile='{esc(F900)}':textfile='{cap_file}':"
-                    f"fontcolor=white:fontsize={size}:x=96:y={top + j * lead}:"
+                    f"fontcolor={P['paper']}:fontsize={size}:x=96:y={top + j * lead}:"
                     f"enable='{enable}':alpha='{alpha}'"
                 )
 
@@ -305,10 +326,10 @@ def render_reel(name: str, suffix: str = "") -> None:
             "gblur=sigma=10,scale=1080:1920:flags=bicubic,"
             "eq=brightness=-0.30:saturation=0.75[bg];"
             f"[bg][fg]overlay=0:{oy},format=rgba,"
-            "drawbox=x=0:y=0:w=iw:h=200:color=0x0b1220@0.94:t=fill,"
-            f"drawbox=x=0:y={media_bottom - 2}:w=iw:h=2:color=white@0.16:t=fill,"
-            f"drawbox=x=0:y={media_bottom}:w=iw:h=ih-{media_bottom}:color=0x0b1220@0.92:t=fill,"
-            "drawbox=x=76:y=h-70:w=928:h=4:color=white@0.25:t=fill,"
+            f"drawbox=x=0:y=0:w=iw:h=200:color={P['ink']}@0.94:t=fill,"
+            f"drawbox=x=0:y={media_bottom - 2}:w=iw:h=2:color={P['paper']}@0.16:t=fill,"
+            f"drawbox=x=0:y={media_bottom}:w=iw:h=ih-{media_bottom}:color={P['ink']}@0.92:t=fill,"
+            f"drawbox=x=76:y=h-70:w=928:h=4:color={P['paper']}@0.25:t=fill,"
             + ",".join(draw)
             + ",format=yuv420p[v]"
         )
@@ -366,6 +387,8 @@ def main() -> None:
                     help="reel name or 'all' (3-songs-3-moods-45s | kalahari-freestyle-45s | mosetsana-45s | badimo-ba-mpitsa-45s)")
     ap.add_argument("--suffix", default="",
                     help="suffix appended to the output filename so existing {name}.mp4 outputs are not overwritten")
+    ap.add_argument("--palette", choices=["blue", "lime"], default="blue",
+                    help="blue (default) or lime (Artist Spotlight exception, DESIGN.md)")
     args = ap.parse_args()
 
     target = args.reel
@@ -374,7 +397,7 @@ def main() -> None:
         if name not in REELS:
             raise SystemExit(f"unknown reel: {name} (choose from {', '.join(REELS)} or 'all')")
         print(name, flush=True)
-        render_reel(name, args.suffix)
+        render_reel(name, args.suffix, args.palette)
 
 
 if __name__ == "__main__":
