@@ -29,17 +29,6 @@ sys.path.insert(0, str(SPOT))
 import render_spotlight as V  # noqa: E402
 import render_spotlight_youtube as Y  # noqa: E402
 
-# Lime on ink, sampled from accent-lime-ink.png
-LIME = {
-    "INK": (13, 15, 12),
-    "BLUE": (198, 255, 58),
-    "SOFT": (214, 255, 130),
-    "PAPER": (246, 248, 240),
-    "BODY": (196, 204, 186),
-    "MUTED": (130, 142, 120),
-    "RULE": (38, 46, 32),
-}
-
 
 def tmpdir() -> str:
     prefer = r"C:\Users\otsil\AppData\Local\Temp\opencode"
@@ -49,10 +38,7 @@ def tmpdir() -> str:
 
 def main() -> None:
     OUT.mkdir(parents=True, exist_ok=True)
-    for name, value in LIME.items():
-        setattr(V, name, value)
-    # draw_words binds paper/blue as default args at import time - repoint them
-    V.draw_words.__defaults__ = (V.PAPER, V.BLUE)
+    V.apply_palette("lime")
 
     build = tmpdir()
     try:

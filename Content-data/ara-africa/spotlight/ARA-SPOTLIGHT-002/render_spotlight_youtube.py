@@ -443,10 +443,20 @@ def stage_assets_yt():
 
 
 def main():
+    global BUILD, SEGS, OUT_PATH
     ap = argparse.ArgumentParser(description="Render the ARA AFRICA spotlight 002 for YouTube (1920x1080).")
     ap.add_argument("stage", nargs="?", default="all", choices=["assets", "video", "mux", "all"])
     ap.add_argument("--limit", type=int, default=None, help="debug: render only first N video segments")
+    ap.add_argument("--palette", choices=["blue", "lime"], default="blue",
+                    help="blue (default) or lime (Artist Spotlight exception, separate build dir)")
     args = ap.parse_args()
+
+    if args.palette == "lime":
+        R.apply_palette("lime")
+        BUILD = os.path.join(R.HERE, "build_youtube_lime")
+        SEGS = os.path.join(BUILD, "segs")
+        OUT_PATH = os.path.join(R.HERE, OUT_NAME.replace(".mp4", "-lime.mp4"))
+        os.makedirs(BUILD, exist_ok=True)
 
     bases, cards, captions = stage_assets_yt()
     if args.stage == "assets":

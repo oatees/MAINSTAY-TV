@@ -1,0 +1,1340 @@
+[
+  {
+    "t0": 0,
+    "t1": 1.8181818181818181,
+    "text": "THERE'S A {TV} STANDING",
+    "index": 0,
+    "size": 88,
+    "lines": [
+      "THERE'S A TV",
+      "STANDING"
+    ],
+    "png": "C:\\Users\\otsil\\Documents\\GitHub\\MAINSTAY-TV\\Content-data\\ara-africa\\spotlight\\ARA-SPOTLIGHT-002\\build_lime\\cap_000.png"
+  },
+  {
+    "t0": 1.8181818181818181,
+    "t1": 5,
+    "text": "IN THE MIDDLE OF A KALAHARI FIELD.",
+    "index": 1,
+    "size": 88,
+    "lines": [
+      "IN THE MIDDLE",
+      "OF A KALAHARI",
+      "FIELD."
+    ],
+    "png": "C:\\Users\\otsil\\Documents\\GitHub\\MAINSTAY-TV\\Content-data\\ara-africa\\spotlight\\ARA-SPOTLIGHT-002\\build_lime\\cap_001.png"
+  },
+  {
+    "t0": 5,
+    "t1": 6.714285714285714,
+    "text": "NO PLUG. NO SIGNAL.",
+    "index": 2,
+    "size": 88,
+    "lines": [
+      "NO PLUG.",
+      "NO SIGNAL."
+    ],
+    "png": "C:\\Users\\otsil\\Documents\\GitHub\\MAINSTAY-TV\\Content-data\\ara-africa\\spotlight\\ARA-SPOTLIGHT-002\\build_lime\\cap_002.png"
+  },
+  {
+    "t0": 6.714285714285714,
+    "t1": 8,
+    "text": "{NOBODY WATCHING}.",
+    "index": 3,
+    "size": 88,
+    "lines": [
+      "NOBODY",
+      "WATCHING."
+    ],
+    "png": "C:\\Users\\otsil\\Documents\\GitHub\\MAINSTAY-TV\\Content-data\\ara-africa\\spotlight\\ARA-SPOTLIGHT-002\\build_lime\\cap_003.png"
+  },
+  {
+    "t0": 8,
+    "t1": 11,
+    "text": "SO WHY CAN'T YOU {LOOK AWAY}?",
+    "index": 4,
+    "size": 88,
+    "lines": [
+      "SO WHY",
+      "CAN'T YOU",
+      "LOOK AWAY?"
+    ],
+    "png": "C:\\Users\\otsil\\Documents\\GitHub\\MAINSTAY-TV\\Content-data\\ara-africa\\spotlight\\ARA-SPOTLIGHT-002\\build_lime\\cap_004.png"
+  },
+  {
+    "t0": 11,
+    "t1": 12.2,
+    "text": "ARA {AFRICA}.",
+    "index": 5,
+    "size": 88,
+    "lines": [
+      "ARA AFRICA."
+    ],
+    "png": "C:\\Users\\otsil\\Documents\\GitHub\\MAINSTAY-TV\\Content-data\\ara-africa\\spotlight\\ARA-SPOTLIGHT-002\\build_lime\\cap_005.png"
+  },
+  {
+    "t0": 12.2,
+    "t1": 13.399999999999999,
+    "text": "THREE SONGS. THREE WORLDS.",
+    "index": 6,
+    "size": 88,
+    "lines": [
+      "THREE SONGS.",
+      "THREE WORLDS."
+    ],
+    "png": "C:\\Users\\otsil\\Documents\\GitHub\\MAINSTAY-TV\\Content-data\\ara-africa\\spotlight\\ARA-SPOTLIGHT-002\\build_lime\\cap_006.png"
+  },
+  {
+    "t0": 13.399999999999999,
+    "t1": 14.599999999999998,
+    "text": "BY THE END, YOU'LL KNOW",
+    "index": 7,
+    "size": 88,
+    "lines": [
+      "BY THE END,",
+      "YOU'LL KNOW"
+    ],
+    "png": "C:\\Users\\otsil\\Documents\\GitHub\\MAINSTAY-TV\\Content-data\\ara-africa\\spotlight\\ARA-SPOTLIGHT-002\\build_lime\\cap_007.png"
+  },
+  {
+    "t0": 14.599999999999998,
+    "t1": 17,
+    "text": "WHICH ONE TO {PRESS FIRST}.",
+    "index": 8,
+    "size": 88,
+    "lines": [
+      "WHICH ONE TO",
+      "PRESS FIRST."
+    ],
+    "png": "C:\\Users\\otsil\\Documents\\GitHub\\MAINSTAY-TV\\Content-data\\ara-africa\\spotlight\\ARA-SPOTLIGHT-002\\build_lime\\cap_008.png"
+  },
+  {
+    "t0": 20,
+    "t1": 22.545454545454547,
+    "text": "A FREESTYLE USUALLY LIVES IN A ROOM",
+    "index": 9,
+    "size": 88,
+    "lines": [
+      "A FREESTYLE",
+      "USUALLY LIVES",
+      "IN A ROOM"
+    ],
+    "png": "C:\\Users\\otsil\\Documents\\GitHub\\MAINSTAY-TV\\Content-data\\ara-africa\\spotlight\\ARA-SPOTLIGHT-002\\build_lime\\cap_009.png"
+  },
+  {
+    "t0": 22.545454545454547,
+    "t1": 24.727272727272727,
+    "text": "OR ON A {STREET CORNER}.",
+    "index": 10,
+    "size": 88,
+    "lines": [
+      "OR ON A STREET",
+      "CORNER."
+    ],
+    "png": "C:\\Users\\otsil\\Documents\\GitHub\\MAINSTAY-TV\\Content-data\\ara-africa\\spotlight\\ARA-SPOTLIGHT-002\\build_lime\\cap_010.png"
+  },
+  {
+    "t0": 24.727272727272727,
+    "t1": 28,
+    "text": "THIS ONE LIVES IN THE {MIDDLE OF NOWHERE}.",
+    "index": 11,
+    "size": 88,
+    "lines": [
+      "THIS ONE LIVES",
+      "IN THE MIDDLE",
+      "OF NOWHERE."
+    ],
+    "png": "C:\\Users\\otsil\\Documents\\GitHub\\MAINSTAY-TV\\Content-data\\ara-africa\\spotlight\\ARA-SPOTLIGHT-002\\build_lime\\cap_011.png"
+  },
+  {
+    "t0": 28,
+    "t1": 29.5,
+    "text": "NO PLUG. NO SOCKET.",
+    "index": 12,
+    "size": 88,
+    "lines": [
+      "NO PLUG.",
+      "NO SOCKET."
+    ],
+    "png": "C:\\Users\\otsil\\Documents\\GitHub\\MAINSTAY-TV\\Content-data\\ara-africa\\spotlight\\ARA-SPOTLIGHT-002\\build_lime\\cap_012.png"
+  },
+  {
+    "t0": 29.5,
+    "t1": 31.75,
+    "text": "NOT EVEN A NEIGHBOUR CLOSE ENOUGH",
+    "index": 13,
+    "size": 88,
+    "lines": [
+      "NOT EVEN A",
+      "NEIGHBOUR",
+      "CLOSE ENOUGH"
+    ],
+    "png": "C:\\Users\\otsil\\Documents\\GitHub\\MAINSTAY-TV\\Content-data\\ara-africa\\spotlight\\ARA-SPOTLIGHT-002\\build_lime\\cap_013.png"
+  },
+  {
+    "t0": 31.75,
+    "t1": 34,
+    "text": "TO COMPLAIN ABOUT THE {NOISE}.",
+    "index": 14,
+    "size": 88,
+    "lines": [
+      "TO COMPLAIN",
+      "ABOUT",
+      "THE NOISE."
+    ],
+    "png": "C:\\Users\\otsil\\Documents\\GitHub\\MAINSTAY-TV\\Content-data\\ara-africa\\spotlight\\ARA-SPOTLIGHT-002\\build_lime\\cap_014.png"
+  },
+  {
+    "t0": 34,
+    "t1": 35.875,
+    "text": "THE {TV} DOES THE WORK",
+    "index": 15,
+    "size": 88,
+    "lines": [
+      "THE TV DOES",
+      "THE WORK"
+    ],
+    "png": "C:\\Users\\otsil\\Documents\\GitHub\\MAINSTAY-TV\\Content-data\\ara-africa\\spotlight\\ARA-SPOTLIGHT-002\\build_lime\\cap_015.png"
+  },
+  {
+    "t0": 35.875,
+    "t1": 37.375,
+    "text": "OF A WHOLE SET.",
+    "index": 16,
+    "size": 88,
+    "lines": [
+      "OF A WHOLE SET."
+    ],
+    "png": "C:\\Users\\otsil\\Documents\\GitHub\\MAINSTAY-TV\\Content-data\\ara-africa\\spotlight\\ARA-SPOTLIGHT-002\\build_lime\\cap_016.png"
+  },
+  {
+    "t0": 37.375,
+    "t1": 39.625,
+    "text": "A MAN IN A {RED BEANIE}",
+    "index": 17,
+    "size": 88,
+    "lines": [
+      "A MAN IN A",
+      "RED BEANIE"
+    ],
+    "png": "C:\\Users\\otsil\\Documents\\GitHub\\MAINSTAY-TV\\Content-data\\ara-africa\\spotlight\\ARA-SPOTLIGHT-002\\build_lime\\cap_017.png"
+  },
+  {
+    "t0": 39.625,
+    "t1": 41.875,
+    "text": "WALKS PAST IT WITH A STICK.",
+    "index": 18,
+    "size": 88,
+    "lines": [
+      "WALKS PAST IT",
+      "WITH A STICK."
+    ],
+    "png": "C:\\Users\\otsil\\Documents\\GitHub\\MAINSTAY-TV\\Content-data\\ara-africa\\spotlight\\ARA-SPOTLIGHT-002\\build_lime\\cap_018.png"
+  },
+  {
+    "t0": 41.875,
+    "t1": 44.125,
+    "text": "LATER, THE SCREEN CATCHES HIS REFLECTION,",
+    "index": 19,
+    "size": 82,
+    "lines": [
+      "LATER, THE",
+      "SCREEN CATCHES",
+      "HIS REFLECTION,"
+    ],
+    "png": "C:\\Users\\otsil\\Documents\\GitHub\\MAINSTAY-TV\\Content-data\\ara-africa\\spotlight\\ARA-SPOTLIGHT-002\\build_lime\\cap_019.png"
+  },
+  {
+    "t0": 44.125,
+    "t1": 46.0,
+    "text": "AND THE DRONE PULLS BACK",
+    "index": 20,
+    "size": 88,
+    "lines": [
+      "AND THE DRONE",
+      "PULLS BACK"
+    ],
+    "png": "C:\\Users\\otsil\\Documents\\GitHub\\MAINSTAY-TV\\Content-data\\ara-africa\\spotlight\\ARA-SPOTLIGHT-002\\build_lime\\cap_020.png"
+  },
+  {
+    "t0": 46.0,
+    "t1": 47.5,
+    "text": "UNTIL HE'S A DOT",
+    "index": 21,
+    "size": 88,
+    "lines": [
+      "UNTIL",
+      "HE'S A DOT"
+    ],
+    "png": "C:\\Users\\otsil\\Documents\\GitHub\\MAINSTAY-TV\\Content-data\\ara-africa\\spotlight\\ARA-SPOTLIGHT-002\\build_lime\\cap_021.png"
+  },
+  {
+    "t0": 47.5,
+    "t1": 49,
+    "text": "IN THE DRY GRASS.",
+    "index": 22,
+    "size": 88,
+    "lines": [
+      "IN THE DRY",
+      "GRASS."
+    ],
+    "png": "C:\\Users\\otsil\\Documents\\GitHub\\MAINSTAY-TV\\Content-data\\ara-africa\\spotlight\\ARA-SPOTLIGHT-002\\build_lime\\cap_022.png"
+  },
+  {
+    "t0": 49,
+    "t1": 50.8125,
+    "text": "IT LOOKS LIKE A MISTAKE.",
+    "index": 23,
+    "size": 88,
+    "lines": [
+      "IT LOOKS LIKE",
+      "A MISTAKE."
+    ],
+    "png": "C:\\Users\\otsil\\Documents\\GitHub\\MAINSTAY-TV\\Content-data\\ara-africa\\spotlight\\ARA-SPOTLIGHT-002\\build_lime\\cap_023.png"
+  },
+  {
+    "t0": 50.8125,
+    "t1": 52.0125,
+    "text": "IT ISN'T.",
+    "index": 24,
+    "size": 88,
+    "lines": [
+      "IT ISN'T."
+    ],
+    "png": "C:\\Users\\otsil\\Documents\\GitHub\\MAINSTAY-TV\\Content-data\\ara-africa\\spotlight\\ARA-SPOTLIGHT-002\\build_lime\\cap_024.png"
+  },
+  {
+    "t0": 52.0125,
+    "t1": 56,
+    "text": "ONE PROP, ONE LANDSCAPE, ONE LINE: {THIS IS DO OR DIE.}",
+    "index": 25,
+    "size": 64,
+    "lines": [
+      "ONE PROP, ONE",
+      "LANDSCAPE, ONE LINE:",
+      "THIS IS DO OR DIE."
+    ],
+    "png": "C:\\Users\\otsil\\Documents\\GitHub\\MAINSTAY-TV\\Content-data\\ara-africa\\spotlight\\ARA-SPOTLIGHT-002\\build_lime\\cap_025.png"
+  },
+  {
+    "t0": 56,
+    "t1": 57.5,
+    "text": "NO STUDIO WALLS.",
+    "index": 26,
+    "size": 88,
+    "lines": [
+      "NO STUDIO",
+      "WALLS."
+    ],
+    "png": "C:\\Users\\otsil\\Documents\\GitHub\\MAINSTAY-TV\\Content-data\\ara-africa\\spotlight\\ARA-SPOTLIGHT-002\\build_lime\\cap_026.png"
+  },
+  {
+    "t0": 57.5,
+    "t1": 59.0,
+    "text": "NO WHITE BACKDROP.",
+    "index": 27,
+    "size": 88,
+    "lines": [
+      "NO WHITE",
+      "BACKDROP."
+    ],
+    "png": "C:\\Users\\otsil\\Documents\\GitHub\\MAINSTAY-TV\\Content-data\\ara-africa\\spotlight\\ARA-SPOTLIGHT-002\\build_lime\\cap_027.png"
+  },
+  {
+    "t0": 59.0,
+    "t1": 62.0,
+    "text": "JUST DIRT, SKY, AND A SCREEN",
+    "index": 28,
+    "size": 88,
+    "lines": [
+      "JUST DIRT, SKY,",
+      "AND A SCREEN"
+    ],
+    "png": "C:\\Users\\otsil\\Documents\\GitHub\\MAINSTAY-TV\\Content-data\\ara-africa\\spotlight\\ARA-SPOTLIGHT-002\\build_lime\\cap_028.png"
+  },
+  {
+    "t0": 62.0,
+    "t1": 64,
+    "text": "REFLECTING THE {ARTIST} BACK.",
+    "index": 29,
+    "size": 88,
+    "lines": [
+      "REFLECTING THE",
+      "ARTIST BACK."
+    ],
+    "png": "C:\\Users\\otsil\\Documents\\GitHub\\MAINSTAY-TV\\Content-data\\ara-africa\\spotlight\\ARA-SPOTLIGHT-002\\build_lime\\cap_029.png"
+  },
+  {
+    "t0": 64,
+    "t1": 66.57894736842105,
+    "text": "SO WOULD YOU WALK PAST A {TV}",
+    "index": 30,
+    "size": 88,
+    "lines": [
+      "SO WOULD YOU",
+      "WALK PAST A TV"
+    ],
+    "png": "C:\\Users\\otsil\\Documents\\GitHub\\MAINSTAY-TV\\Content-data\\ara-africa\\spotlight\\ARA-SPOTLIGHT-002\\build_lime\\cap_030.png"
+  },
+  {
+    "t0": 66.57894736842105,
+    "t1": 68.42105263157895,
+    "text": "IN THE MIDDLE OF NOWHERE,",
+    "index": 31,
+    "size": 88,
+    "lines": [
+      "IN THE MIDDLE",
+      "OF NOWHERE,"
+    ],
+    "png": "C:\\Users\\otsil\\Documents\\GitHub\\MAINSTAY-TV\\Content-data\\ara-africa\\spotlight\\ARA-SPOTLIGHT-002\\build_lime\\cap_031.png"
+  },
+  {
+    "t0": 68.42105263157895,
+    "t1": 71,
+    "text": "OR STOP AND CHECK {WHAT'S ON}?",
+    "index": 32,
+    "size": 88,
+    "lines": [
+      "OR STOP",
+      "AND CHECK",
+      "WHAT'S ON?"
+    ],
+    "png": "C:\\Users\\otsil\\Documents\\GitHub\\MAINSTAY-TV\\Content-data\\ara-africa\\spotlight\\ARA-SPOTLIGHT-002\\build_lime\\cap_032.png"
+  },
+  {
+    "t0": 71,
+    "t1": 73.0,
+    "text": "THAT'S {KALAHARI FREESTYLE} —",
+    "index": 33,
+    "size": 88,
+    "lines": [
+      "THAT'S",
+      "KALAHARI",
+      "FREESTYLE —"
+    ],
+    "png": "C:\\Users\\otsil\\Documents\\GitHub\\MAINSTAY-TV\\Content-data\\ara-africa\\spotlight\\ARA-SPOTLIGHT-002\\build_lime\\cap_033.png"
+  },
+  {
+    "t0": 73.0,
+    "t1": 76,
+    "text": "NO ROOM NEEDED. JUST A SCENE.",
+    "index": 34,
+    "size": 88,
+    "lines": [
+      "NO ROOM",
+      "NEEDED. JUST",
+      "A SCENE."
+    ],
+    "png": "C:\\Users\\otsil\\Documents\\GitHub\\MAINSTAY-TV\\Content-data\\ara-africa\\spotlight\\ARA-SPOTLIGHT-002\\build_lime\\cap_034.png"
+  },
+  {
+    "t0": 76,
+    "t1": 78.4,
+    "text": "BUT A TV IN A FIELD",
+    "index": 35,
+    "size": 88,
+    "lines": [
+      "BUT A TV",
+      "IN A FIELD"
+    ],
+    "png": "C:\\Users\\otsil\\Documents\\GitHub\\MAINSTAY-TV\\Content-data\\ara-africa\\spotlight\\ARA-SPOTLIGHT-002\\build_lime\\cap_035.png"
+  },
+  {
+    "t0": 78.4,
+    "t1": 80.0,
+    "text": "IS ONLY ONE WORLD.",
+    "index": 36,
+    "size": 88,
+    "lines": [
+      "IS ONLY",
+      "ONE WORLD."
+    ],
+    "png": "C:\\Users\\otsil\\Documents\\GitHub\\MAINSTAY-TV\\Content-data\\ara-africa\\spotlight\\ARA-SPOTLIGHT-002\\build_lime\\cap_036.png"
+  },
+  {
+    "t0": 80.0,
+    "t1": 82,
+    "text": "NEXT, THE {LIGHT CHANGES}.",
+    "index": 37,
+    "size": 88,
+    "lines": [
+      "NEXT, THE",
+      "LIGHT CHANGES."
+    ],
+    "png": "C:\\Users\\otsil\\Documents\\GitHub\\MAINSTAY-TV\\Content-data\\ara-africa\\spotlight\\ARA-SPOTLIGHT-002\\build_lime\\cap_037.png"
+  },
+  {
+    "t0": 85,
+    "t1": 87.32,
+    "text": "THIS ONE STARTS IN {GOLD}.",
+    "index": 38,
+    "size": 88,
+    "lines": [
+      "THIS ONE",
+      "STARTS IN GOLD."
+    ],
+    "png": "C:\\Users\\otsil\\Documents\\GitHub\\MAINSTAY-TV\\Content-data\\ara-africa\\spotlight\\ARA-SPOTLIGHT-002\\build_lime\\cap_038.png"
+  },
+  {
+    "t0": 87.32,
+    "t1": 89.25333333333333,
+    "text": "GOLDEN-HOUR TREES, A YELLOW TITLE,",
+    "index": 39,
+    "size": 88,
+    "lines": [
+      "GOLDEN-HOUR",
+      "TREES, A",
+      "YELLOW TITLE,"
+    ],
+    "png": "C:\\Users\\otsil\\Documents\\GitHub\\MAINSTAY-TV\\Content-data\\ara-africa\\spotlight\\ARA-SPOTLIGHT-002\\build_lime\\cap_039.png"
+  },
+  {
+    "t0": 89.25333333333333,
+    "t1": 90.8,
+    "text": "A MAN WALKING DOWN",
+    "index": 40,
+    "size": 88,
+    "lines": [
+      "A MAN",
+      "WALKING DOWN"
+    ],
+    "png": "C:\\Users\\otsil\\Documents\\GitHub\\MAINSTAY-TV\\Content-data\\ara-africa\\spotlight\\ARA-SPOTLIGHT-002\\build_lime\\cap_040.png"
+  },
+  {
+    "t0": 90.8,
+    "t1": 92,
+    "text": "A DIRT ROAD.",
+    "index": 41,
+    "size": 88,
+    "lines": [
+      "A DIRT ROAD."
+    ],
+    "png": "C:\\Users\\otsil\\Documents\\GitHub\\MAINSTAY-TV\\Content-data\\ara-africa\\spotlight\\ARA-SPOTLIGHT-002\\build_lime\\cap_041.png"
+  },
+  {
+    "t0": 92,
+    "t1": 93.33333333333333,
+    "text": "THEN HE STEPS OUT,",
+    "index": 42,
+    "size": 88,
+    "lines": [
+      "THEN HE",
+      "STEPS OUT,"
+    ],
+    "png": "C:\\Users\\otsil\\Documents\\GitHub\\MAINSTAY-TV\\Content-data\\ara-africa\\spotlight\\ARA-SPOTLIGHT-002\\build_lime\\cap_042.png"
+  },
+  {
+    "t0": 93.33333333333333,
+    "t1": 96,
+    "text": "AND THE WHOLE PICTURE TURNS {COLD BLUE}.",
+    "index": 43,
+    "size": 88,
+    "lines": [
+      "AND THE WHOLE",
+      "PICTURE TURNS",
+      "COLD BLUE."
+    ],
+    "png": "C:\\Users\\otsil\\Documents\\GitHub\\MAINSTAY-TV\\Content-data\\ara-africa\\spotlight\\ARA-SPOTLIGHT-002\\build_lime\\cap_043.png"
+  },
+  {
+    "t0": 96,
+    "t1": 98.18181818181819,
+    "text": "SAME PLACE. SAME ROAD. SAME ARTIST.",
+    "index": 44,
+    "size": 88,
+    "lines": [
+      "SAME PLACE.",
+      "SAME ROAD.",
+      "SAME ARTIST."
+    ],
+    "png": "C:\\Users\\otsil\\Documents\\GitHub\\MAINSTAY-TV\\Content-data\\ara-africa\\spotlight\\ARA-SPOTLIGHT-002\\build_lime\\cap_044.png"
+  },
+  {
+    "t0": 98.18181818181819,
+    "t1": 100,
+    "text": "THE TEMPERATURE JUST {DROPS}.",
+    "index": 45,
+    "size": 88,
+    "lines": [
+      "THE",
+      "TEMPERATURE",
+      "JUST DROPS."
+    ],
+    "png": "C:\\Users\\otsil\\Documents\\GitHub\\MAINSTAY-TV\\Content-data\\ara-africa\\spotlight\\ARA-SPOTLIGHT-002\\build_lime\\cap_045.png"
+  },
+  {
+    "t0": 100,
+    "t1": 101.2,
+    "text": "NO NEW LOCATION.",
+    "index": 46,
+    "size": 88,
+    "lines": [
+      "NO NEW",
+      "LOCATION."
+    ],
+    "png": "C:\\Users\\otsil\\Documents\\GitHub\\MAINSTAY-TV\\Content-data\\ara-africa\\spotlight\\ARA-SPOTLIGHT-002\\build_lime\\cap_046.png"
+  },
+  {
+    "t0": 101.2,
+    "t1": 102.4,
+    "text": "NO NEW OUTFIT.",
+    "index": 47,
+    "size": 88,
+    "lines": [
+      "NO NEW OUTFIT."
+    ],
+    "png": "C:\\Users\\otsil\\Documents\\GitHub\\MAINSTAY-TV\\Content-data\\ara-africa\\spotlight\\ARA-SPOTLIGHT-002\\build_lime\\cap_047.png"
+  },
+  {
+    "t0": 102.4,
+    "t1": 104.80000000000001,
+    "text": "THE GRADE DOES THE {ACTING},",
+    "index": 48,
+    "size": 88,
+    "lines": [
+      "THE GRADE",
+      "DOES THE",
+      "ACTING,"
+    ],
+    "png": "C:\\Users\\otsil\\Documents\\GitHub\\MAINSTAY-TV\\Content-data\\ara-africa\\spotlight\\ARA-SPOTLIGHT-002\\build_lime\\cap_048.png"
+  },
+  {
+    "t0": 104.80000000000001,
+    "t1": 108,
+    "text": "AND IT DOESN'T EVEN ASK FOR A RAISE.",
+    "index": 49,
+    "size": 88,
+    "lines": [
+      "AND IT DOESN'T",
+      "EVEN ASK",
+      "FOR A RAISE."
+    ],
+    "png": "C:\\Users\\otsil\\Documents\\GitHub\\MAINSTAY-TV\\Content-data\\ara-africa\\spotlight\\ARA-SPOTLIGHT-002\\build_lime\\cap_049.png"
+  },
+  {
+    "t0": 108,
+    "t1": 109.95652173913044,
+    "text": "YOU EVER WATCH A VIDEO",
+    "index": 50,
+    "size": 88,
+    "lines": [
+      "YOU EVER",
+      "WATCH A VIDEO"
+    ],
+    "png": "C:\\Users\\otsil\\Documents\\GitHub\\MAINSTAY-TV\\Content-data\\ara-africa\\spotlight\\ARA-SPOTLIGHT-002\\build_lime\\cap_050.png"
+  },
+  {
+    "t0": 109.95652173913044,
+    "t1": 112.30434782608695,
+    "text": "CHANGE MOOD WITHOUT CHANGING THE SCENERY?",
+    "index": 51,
+    "size": 70,
+    "lines": [
+      "CHANGE MOOD",
+      "WITHOUT CHANGING",
+      "THE SCENERY?"
+    ],
+    "png": "C:\\Users\\otsil\\Documents\\GitHub\\MAINSTAY-TV\\Content-data\\ara-africa\\spotlight\\ARA-SPOTLIGHT-002\\build_lime\\cap_051.png"
+  },
+  {
+    "t0": 112.30434782608695,
+    "t1": 114.65217391304347,
+    "text": "THE {GOLD} FEELS LIKE A MEMORY.",
+    "index": 52,
+    "size": 88,
+    "lines": [
+      "THE GOLD FEELS",
+      "LIKE A MEMORY."
+    ],
+    "png": "C:\\Users\\otsil\\Documents\\GitHub\\MAINSTAY-TV\\Content-data\\ara-africa\\spotlight\\ARA-SPOTLIGHT-002\\build_lime\\cap_052.png"
+  },
+  {
+    "t0": 114.65217391304347,
+    "t1": 117,
+    "text": "THE {BLUE} FEELS LIKE THE NIGHT.",
+    "index": 53,
+    "size": 88,
+    "lines": [
+      "THE BLUE FEELS",
+      "LIKE THE NIGHT."
+    ],
+    "png": "C:\\Users\\otsil\\Documents\\GitHub\\MAINSTAY-TV\\Content-data\\ara-africa\\spotlight\\ARA-SPOTLIGHT-002\\build_lime\\cap_053.png"
+  },
+  {
+    "t0": 117,
+    "t1": 118.54666666666667,
+    "text": "WIDE ROAD. DARK TREES.",
+    "index": 54,
+    "size": 88,
+    "lines": [
+      "WIDE ROAD.",
+      "DARK TREES."
+    ],
+    "png": "C:\\Users\\otsil\\Documents\\GitHub\\MAINSTAY-TV\\Content-data\\ara-africa\\spotlight\\ARA-SPOTLIGHT-002\\build_lime\\cap_054.png"
+  },
+  {
+    "t0": 118.54666666666667,
+    "t1": 119.74666666666667,
+    "text": "A SLOW WALK.",
+    "index": 55,
+    "size": 88,
+    "lines": [
+      "A SLOW WALK."
+    ],
+    "png": "C:\\Users\\otsil\\Documents\\GitHub\\MAINSTAY-TV\\Content-data\\ara-africa\\spotlight\\ARA-SPOTLIGHT-002\\build_lime\\cap_055.png"
+  },
+  {
+    "t0": 119.74666666666667,
+    "t1": 121.29333333333334,
+    "text": "THEN A {WARM CLOSE-UP}",
+    "index": 56,
+    "size": 88,
+    "lines": [
+      "THEN A WARM",
+      "CLOSE-UP"
+    ],
+    "png": "C:\\Users\\otsil\\Documents\\GitHub\\MAINSTAY-TV\\Content-data\\ara-africa\\spotlight\\ARA-SPOTLIGHT-002\\build_lime\\cap_056.png"
+  },
+  {
+    "t0": 121.29333333333334,
+    "t1": 124,
+    "text": "AS THE SUN DROPS BEHIND THE TREES.",
+    "index": 57,
+    "size": 88,
+    "lines": [
+      "AS THE SUN",
+      "DROPS BEHIND",
+      "THE TREES."
+    ],
+    "png": "C:\\Users\\otsil\\Documents\\GitHub\\MAINSTAY-TV\\Content-data\\ara-africa\\spotlight\\ARA-SPOTLIGHT-002\\build_lime\\cap_057.png"
+  },
+  {
+    "t0": 124,
+    "t1": 125.4,
+    "text": "WHICH MOOD WOULD YOU",
+    "index": 58,
+    "size": 88,
+    "lines": [
+      "WHICH MOOD",
+      "WOULD YOU"
+    ],
+    "png": "C:\\Users\\otsil\\Documents\\GitHub\\MAINSTAY-TV\\Content-data\\ara-africa\\spotlight\\ARA-SPOTLIGHT-002\\build_lime\\cap_058.png"
+  },
+  {
+    "t0": 125.4,
+    "t1": 126.60000000000001,
+    "text": "PRESS PLAY ON:",
+    "index": 59,
+    "size": 88,
+    "lines": [
+      "PRESS PLAY ON:"
+    ],
+    "png": "C:\\Users\\otsil\\Documents\\GitHub\\MAINSTAY-TV\\Content-data\\ara-africa\\spotlight\\ARA-SPOTLIGHT-002\\build_lime\\cap_059.png"
+  },
+  {
+    "t0": 126.60000000000001,
+    "t1": 127.80000000000001,
+    "text": "THE {GOLD},",
+    "index": 60,
+    "size": 88,
+    "lines": [
+      "THE GOLD,"
+    ],
+    "png": "C:\\Users\\otsil\\Documents\\GitHub\\MAINSTAY-TV\\Content-data\\ara-africa\\spotlight\\ARA-SPOTLIGHT-002\\build_lime\\cap_060.png"
+  },
+  {
+    "t0": 127.80000000000001,
+    "t1": 129,
+    "text": "OR THE {BLUE}?",
+    "index": 61,
+    "size": 88,
+    "lines": [
+      "OR THE BLUE?"
+    ],
+    "png": "C:\\Users\\otsil\\Documents\\GitHub\\MAINSTAY-TV\\Content-data\\ara-africa\\spotlight\\ARA-SPOTLIGHT-002\\build_lime\\cap_061.png"
+  },
+  {
+    "t0": 129,
+    "t1": 130.2,
+    "text": "THAT'S {MOSETSANA} —",
+    "index": 62,
+    "size": 88,
+    "lines": [
+      "THAT'S",
+      "MOSETSANA —"
+    ],
+    "png": "C:\\Users\\otsil\\Documents\\GitHub\\MAINSTAY-TV\\Content-data\\ara-africa\\spotlight\\ARA-SPOTLIGHT-002\\build_lime\\cap_062.png"
+  },
+  {
+    "t0": 130.2,
+    "t1": 132.1,
+    "text": "WARM, COLD, AND WARM AGAIN",
+    "index": 63,
+    "size": 88,
+    "lines": [
+      "WARM,",
+      "COLD, AND",
+      "WARM AGAIN"
+    ],
+    "png": "C:\\Users\\otsil\\Documents\\GitHub\\MAINSTAY-TV\\Content-data\\ara-africa\\spotlight\\ARA-SPOTLIGHT-002\\build_lime\\cap_063.png"
+  },
+  {
+    "t0": 132.1,
+    "t1": 134,
+    "text": "BEFORE THE SONG LETS GO.",
+    "index": 64,
+    "size": 88,
+    "lines": [
+      "BEFORE THE",
+      "SONG LETS GO."
+    ],
+    "png": "C:\\Users\\otsil\\Documents\\GitHub\\MAINSTAY-TV\\Content-data\\ara-africa\\spotlight\\ARA-SPOTLIGHT-002\\build_lime\\cap_064.png"
+  },
+  {
+    "t0": 134,
+    "t1": 135.5,
+    "text": "TWO WORLDS DOWN.",
+    "index": 65,
+    "size": 88,
+    "lines": [
+      "TWO WORLDS",
+      "DOWN."
+    ],
+    "png": "C:\\Users\\otsil\\Documents\\GitHub\\MAINSTAY-TV\\Content-data\\ara-africa\\spotlight\\ARA-SPOTLIGHT-002\\build_lime\\cap_065.png"
+  },
+  {
+    "t0": 135.5,
+    "t1": 139,
+    "text": "THE THIRD ONE DROPS THE {COLOUR} COMPLETELY.",
+    "index": 66,
+    "size": 70,
+    "lines": [
+      "THE THIRD ONE",
+      "DROPS THE COLOUR",
+      "COMPLETELY."
+    ],
+    "png": "C:\\Users\\otsil\\Documents\\GitHub\\MAINSTAY-TV\\Content-data\\ara-africa\\spotlight\\ARA-SPOTLIGHT-002\\build_lime\\cap_066.png"
+  },
+  {
+    "t0": 142,
+    "t1": 143.6,
+    "text": "BLACK AND {WHITE}.",
+    "index": 67,
+    "size": 88,
+    "lines": [
+      "BLACK AND",
+      "WHITE."
+    ],
+    "png": "C:\\Users\\otsil\\Documents\\GitHub\\MAINSTAY-TV\\Content-data\\ara-africa\\spotlight\\ARA-SPOTLIGHT-002\\build_lime\\cap_067.png"
+  },
+  {
+    "t0": 143.6,
+    "t1": 144.79999999999998,
+    "text": "NO TITLE CARD.",
+    "index": 68,
+    "size": 88,
+    "lines": [
+      "NO TITLE CARD."
+    ],
+    "png": "C:\\Users\\otsil\\Documents\\GitHub\\MAINSTAY-TV\\Content-data\\ara-africa\\spotlight\\ARA-SPOTLIGHT-002\\build_lime\\cap_068.png"
+  },
+  {
+    "t0": 144.79999999999998,
+    "t1": 146,
+    "text": "NO SLOW INTRO.",
+    "index": 69,
+    "size": 88,
+    "lines": [
+      "NO SLOW INTRO."
+    ],
+    "png": "C:\\Users\\otsil\\Documents\\GitHub\\MAINSTAY-TV\\Content-data\\ara-africa\\spotlight\\ARA-SPOTLIGHT-002\\build_lime\\cap_069.png"
+  },
+  {
+    "t0": 146,
+    "t1": 148.04705882352943,
+    "text": "A MAN IN A {BUCKET HAT}",
+    "index": 70,
+    "size": 88,
+    "lines": [
+      "A MAN IN A",
+      "BUCKET HAT"
+    ],
+    "png": "C:\\Users\\otsil\\Documents\\GitHub\\MAINSTAY-TV\\Content-data\\ara-africa\\spotlight\\ARA-SPOTLIGHT-002\\build_lime\\cap_070.png"
+  },
+  {
+    "t0": 148.04705882352943,
+    "t1": 149.24705882352941,
+    "text": "AND SHADES",
+    "index": 71,
+    "size": 88,
+    "lines": [
+      "AND SHADES"
+    ],
+    "png": "C:\\Users\\otsil\\Documents\\GitHub\\MAINSTAY-TV\\Content-data\\ara-africa\\spotlight\\ARA-SPOTLIGHT-002\\build_lime\\cap_071.png"
+  },
+  {
+    "t0": 149.24705882352941,
+    "t1": 150.9529411764706,
+    "text": "WALKS DOWN A DIRT PATH",
+    "index": 72,
+    "size": 88,
+    "lines": [
+      "WALKS DOWN",
+      "A DIRT PATH"
+    ],
+    "png": "C:\\Users\\otsil\\Documents\\GitHub\\MAINSTAY-TV\\Content-data\\ara-africa\\spotlight\\ARA-SPOTLIGHT-002\\build_lime\\cap_072.png"
+  },
+  {
+    "t0": 150.9529411764706,
+    "t1": 153,
+    "text": "LIKE HE'S ALREADY LATE FOR SOMETHING.",
+    "index": 73,
+    "size": 82,
+    "lines": [
+      "LIKE HE'S",
+      "ALREADY LATE",
+      "FOR SOMETHING."
+    ],
+    "png": "C:\\Users\\otsil\\Documents\\GitHub\\MAINSTAY-TV\\Content-data\\ara-africa\\spotlight\\ARA-SPOTLIGHT-002\\build_lime\\cap_073.png"
+  },
+  {
+    "t0": 153,
+    "t1": 154.78571428571428,
+    "text": "THEN THE FRAME GOES DARK,",
+    "index": 74,
+    "size": 88,
+    "lines": [
+      "THEN THE",
+      "FRAME",
+      "GOES DARK,"
+    ],
+    "png": "C:\\Users\\otsil\\Documents\\GitHub\\MAINSTAY-TV\\Content-data\\ara-africa\\spotlight\\ARA-SPOTLIGHT-002\\build_lime\\cap_074.png"
+  },
+  {
+    "t0": 154.78571428571428,
+    "t1": 156.2142857142857,
+    "text": "AND A {VINTAGE MIC}",
+    "index": 75,
+    "size": 88,
+    "lines": [
+      "AND A",
+      "VINTAGE MIC"
+    ],
+    "png": "C:\\Users\\otsil\\Documents\\GitHub\\MAINSTAY-TV\\Content-data\\ara-africa\\spotlight\\ARA-SPOTLIGHT-002\\build_lime\\cap_075.png"
+  },
+  {
+    "t0": 156.2142857142857,
+    "t1": 158,
+    "text": "APPEARS OUT OF THE BLACK.",
+    "index": 76,
+    "size": 88,
+    "lines": [
+      "APPEARS OUT",
+      "OF THE BLACK."
+    ],
+    "png": "C:\\Users\\otsil\\Documents\\GitHub\\MAINSTAY-TV\\Content-data\\ara-africa\\spotlight\\ARA-SPOTLIGHT-002\\build_lime\\cap_076.png"
+  },
+  {
+    "t0": 158,
+    "t1": 159.8421052631579,
+    "text": "AND HE JUST... {PERFORMS}.",
+    "index": 77,
+    "size": 88,
+    "lines": [
+      "AND HE JUST...",
+      "PERFORMS."
+    ],
+    "png": "C:\\Users\\otsil\\Documents\\GitHub\\MAINSTAY-TV\\Content-data\\ara-africa\\spotlight\\ARA-SPOTLIGHT-002\\build_lime\\cap_077.png"
+  },
+  {
+    "t0": 159.8421052631579,
+    "t1": 161.68421052631578,
+    "text": "ONE SETUP, ONE SUSTAINED TAKE,",
+    "index": 78,
+    "size": 88,
+    "lines": [
+      "ONE SETUP,",
+      "ONE SUSTAINED",
+      "TAKE,"
+    ],
+    "png": "C:\\Users\\otsil\\Documents\\GitHub\\MAINSTAY-TV\\Content-data\\ara-africa\\spotlight\\ARA-SPOTLIGHT-002\\build_lime\\cap_078.png"
+  },
+  {
+    "t0": 161.68421052631578,
+    "t1": 163.1578947368421,
+    "text": "STRAIGHT INTO THE MIC.",
+    "index": 79,
+    "size": 88,
+    "lines": [
+      "STRAIGHT",
+      "INTO THE MIC."
+    ],
+    "png": "C:\\Users\\otsil\\Documents\\GitHub\\MAINSTAY-TV\\Content-data\\ara-africa\\spotlight\\ARA-SPOTLIGHT-002\\build_lime\\cap_079.png"
+  },
+  {
+    "t0": 163.1578947368421,
+    "t1": 165,
+    "text": "NO DANCERS. JUST {PRESSURE}.",
+    "index": 80,
+    "size": 88,
+    "lines": [
+      "NO DANCERS.",
+      "JUST PRESSURE."
+    ],
+    "png": "C:\\Users\\otsil\\Documents\\GitHub\\MAINSTAY-TV\\Content-data\\ara-africa\\spotlight\\ARA-SPOTLIGHT-002\\build_lime\\cap_080.png"
+  },
+  {
+    "t0": 165,
+    "t1": 166.2,
+    "text": "THE LYRIC BOXES",
+    "index": 81,
+    "size": 88,
+    "lines": [
+      "THE LYRIC",
+      "BOXES"
+    ],
+    "png": "C:\\Users\\otsil\\Documents\\GitHub\\MAINSTAY-TV\\Content-data\\ara-africa\\spotlight\\ARA-SPOTLIGHT-002\\build_lime\\cap_081.png"
+  },
+  {
+    "t0": 166.2,
+    "t1": 167.39999999999998,
+    "text": "LAND LIKE {STAMPS}.",
+    "index": 82,
+    "size": 88,
+    "lines": [
+      "LAND LIKE",
+      "STAMPS."
+    ],
+    "png": "C:\\Users\\otsil\\Documents\\GitHub\\MAINSTAY-TV\\Content-data\\ara-africa\\spotlight\\ARA-SPOTLIGHT-002\\build_lime\\cap_082.png"
+  },
+  {
+    "t0": 167.39999999999998,
+    "t1": 168.59999999999997,
+    "text": "BLACK RECTANGLES,",
+    "index": 83,
+    "size": 88,
+    "lines": [
+      "BLACK",
+      "RECTANGLES,"
+    ],
+    "png": "C:\\Users\\otsil\\Documents\\GitHub\\MAINSTAY-TV\\Content-data\\ara-africa\\spotlight\\ARA-SPOTLIGHT-002\\build_lime\\cap_083.png"
+  },
+  {
+    "t0": 168.59999999999997,
+    "t1": 171,
+    "text": "WHITE CAPS, PARTLY SETSWANA, PARTLY ENGLISH.",
+    "index": 84,
+    "size": 70,
+    "lines": [
+      "WHITE CAPS,",
+      "PARTLY SETSWANA,",
+      "PARTLY ENGLISH."
+    ],
+    "png": "C:\\Users\\otsil\\Documents\\GitHub\\MAINSTAY-TV\\Content-data\\ara-africa\\spotlight\\ARA-SPOTLIGHT-002\\build_lime\\cap_084.png"
+  },
+  {
+    "t0": 171,
+    "t1": 172.88888888888889,
+    "text": "THERE'S A LINE ON SCREEN:",
+    "index": 85,
+    "size": 88,
+    "lines": [
+      "THERE'S A LINE",
+      "ON SCREEN:"
+    ],
+    "png": "C:\\Users\\otsil\\Documents\\GitHub\\MAINSTAY-TV\\Content-data\\ara-africa\\spotlight\\ARA-SPOTLIGHT-002\\build_lime\\cap_085.png"
+  },
+  {
+    "t0": 172.88888888888889,
+    "t1": 176.2888888888889,
+    "text": "{I PRAY MODIMO GUIDE ME AND HELP ME GROW.}",
+    "index": 86,
+    "size": 88,
+    "lines": [
+      "I PRAY MODIMO",
+      "GUIDE ME AND",
+      "HELP ME GROW."
+    ],
+    "png": "C:\\Users\\otsil\\Documents\\GitHub\\MAINSTAY-TV\\Content-data\\ara-africa\\spotlight\\ARA-SPOTLIGHT-002\\build_lime\\cap_086.png"
+  },
+  {
+    "t0": 176.2888888888889,
+    "t1": 177.8,
+    "text": "THAT'S THE WHOLE MOOD",
+    "index": 87,
+    "size": 88,
+    "lines": [
+      "THAT'S THE",
+      "WHOLE MOOD"
+    ],
+    "png": "C:\\Users\\otsil\\Documents\\GitHub\\MAINSTAY-TV\\Content-data\\ara-africa\\spotlight\\ARA-SPOTLIGHT-002\\build_lime\\cap_087.png"
+  },
+  {
+    "t0": 177.8,
+    "t1": 179,
+    "text": "OF THIS ONE.",
+    "index": 88,
+    "size": 88,
+    "lines": [
+      "OF THIS ONE."
+    ],
+    "png": "C:\\Users\\otsil\\Documents\\GitHub\\MAINSTAY-TV\\Content-data\\ara-africa\\spotlight\\ARA-SPOTLIGHT-002\\build_lime\\cap_088.png"
+  },
+  {
+    "t0": 179,
+    "t1": 181.14285714285714,
+    "text": "COULD YOU HOLD A ROOM",
+    "index": 89,
+    "size": 88,
+    "lines": [
+      "COULD YOU",
+      "HOLD A ROOM"
+    ],
+    "png": "C:\\Users\\otsil\\Documents\\GitHub\\MAINSTAY-TV\\Content-data\\ara-africa\\spotlight\\ARA-SPOTLIGHT-002\\build_lime\\cap_089.png"
+  },
+  {
+    "t0": 181.14285714285714,
+    "t1": 183.28571428571428,
+    "text": "WITH NOTHING BUT A MIC",
+    "index": 90,
+    "size": 88,
+    "lines": [
+      "WITH NOTHING",
+      "BUT A MIC"
+    ],
+    "png": "C:\\Users\\otsil\\Documents\\GitHub\\MAINSTAY-TV\\Content-data\\ara-africa\\spotlight\\ARA-SPOTLIGHT-002\\build_lime\\cap_090.png"
+  },
+  {
+    "t0": 183.28571428571428,
+    "t1": 185,
+    "text": "AND A {BLACK-AND-WHITE} FRAME?",
+    "index": 91,
+    "size": 76,
+    "lines": [
+      "AND A",
+      "BLACK-AND-WHITE",
+      "FRAME?"
+    ],
+    "png": "C:\\Users\\otsil\\Documents\\GitHub\\MAINSTAY-TV\\Content-data\\ara-africa\\spotlight\\ARA-SPOTLIGHT-002\\build_lime\\cap_091.png"
+  },
+  {
+    "t0": 185,
+    "t1": 186.66666666666666,
+    "text": "THAT'S {BADIMO BA MPITSA} —",
+    "index": 92,
+    "size": 88,
+    "lines": [
+      "THAT'S BADIMO",
+      "BA MPITSA —"
+    ],
+    "png": "C:\\Users\\otsil\\Documents\\GitHub\\MAINSTAY-TV\\Content-data\\ara-africa\\spotlight\\ARA-SPOTLIGHT-002\\build_lime\\cap_092.png"
+  },
+  {
+    "t0": 186.66666666666666,
+    "t1": 188.33333333333331,
+    "text": "AN INTRO THAT WALKS IN",
+    "index": 93,
+    "size": 88,
+    "lines": [
+      "AN INTRO THAT",
+      "WALKS IN"
+    ],
+    "png": "C:\\Users\\otsil\\Documents\\GitHub\\MAINSTAY-TV\\Content-data\\ara-africa\\spotlight\\ARA-SPOTLIGHT-002\\build_lime\\cap_093.png"
+  },
+  {
+    "t0": 188.33333333333331,
+    "t1": 190,
+    "text": "LIKE IT OWNS THE PLACE.",
+    "index": 94,
+    "size": 88,
+    "lines": [
+      "LIKE IT OWNS",
+      "THE PLACE."
+    ],
+    "png": "C:\\Users\\otsil\\Documents\\GitHub\\MAINSTAY-TV\\Content-data\\ara-africa\\spotlight\\ARA-SPOTLIGHT-002\\build_lime\\cap_094.png"
+  },
+  {
+    "t0": 190,
+    "t1": 191.33333333333334,
+    "text": "THREE SONGS. THREE WORLDS.",
+    "index": 95,
+    "size": 88,
+    "lines": [
+      "THREE SONGS.",
+      "THREE WORLDS."
+    ],
+    "png": "C:\\Users\\otsil\\Documents\\GitHub\\MAINSTAY-TV\\Content-data\\ara-africa\\spotlight\\ARA-SPOTLIGHT-002\\build_lime\\cap_095.png"
+  },
+  {
+    "t0": 191.33333333333334,
+    "t1": 194,
+    "text": "SO WHICH ONE DO YOU {PRESS FIRST}?",
+    "index": 96,
+    "size": 88,
+    "lines": [
+      "SO WHICH",
+      "ONE DO YOU",
+      "PRESS FIRST?"
+    ],
+    "png": "C:\\Users\\otsil\\Documents\\GitHub\\MAINSTAY-TV\\Content-data\\ara-africa\\spotlight\\ARA-SPOTLIGHT-002\\build_lime\\cap_096.png"
+  },
+  {
+    "t0": 194,
+    "t1": 195.22727272727272,
+    "text": "HERE'S MY ORDER.",
+    "index": 97,
+    "size": 88,
+    "lines": [
+      "HERE'S MY",
+      "ORDER."
+    ],
+    "png": "C:\\Users\\otsil\\Documents\\GitHub\\MAINSTAY-TV\\Content-data\\ara-africa\\spotlight\\ARA-SPOTLIGHT-002\\build_lime\\cap_097.png"
+  },
+  {
+    "t0": 195.22727272727272,
+    "t1": 196.86363636363635,
+    "text": "PRESS {KALAHARI FREESTYLE} FIRST.",
+    "index": 98,
+    "size": 82,
+    "lines": [
+      "PRESS KALAHARI",
+      "FREESTYLE FIRST."
+    ],
+    "png": "C:\\Users\\otsil\\Documents\\GitHub\\MAINSTAY-TV\\Content-data\\ara-africa\\spotlight\\ARA-SPOTLIGHT-002\\build_lime\\cap_098.png"
+  },
+  {
+    "t0": 196.86363636363635,
+    "t1": 200.13636363636363,
+    "text": "THAT TV TELLS YOU EVERYTHING ABOUT ARA AFRICA:",
+    "index": 99,
+    "size": 76,
+    "lines": [
+      "THAT TV TELLS",
+      "YOU EVERYTHING",
+      "ABOUT ARA AFRICA:"
+    ],
+    "png": "C:\\Users\\otsil\\Documents\\GitHub\\MAINSTAY-TV\\Content-data\\ara-africa\\spotlight\\ARA-SPOTLIGHT-002\\build_lime\\cap_099.png"
+  },
+  {
+    "t0": 200.13636363636363,
+    "t1": 203,
+    "text": "ONE STRONG IMAGE, NO STUDIO, NO SHORTCUTS.",
+    "index": 100,
+    "size": 76,
+    "lines": [
+      "ONE STRONG",
+      "IMAGE, NO STUDIO,",
+      "NO SHORTCUTS."
+    ],
+    "png": "C:\\Users\\otsil\\Documents\\GitHub\\MAINSTAY-TV\\Content-data\\ara-africa\\spotlight\\ARA-SPOTLIGHT-002\\build_lime\\cap_100.png"
+  },
+  {
+    "t0": 203,
+    "t1": 205.32,
+    "text": "THEN {MOSETSANA} WHEN THE SUN DROPS.",
+    "index": 101,
+    "size": 76,
+    "lines": [
+      "THEN MOSETSANA",
+      "WHEN THE",
+      "SUN DROPS."
+    ],
+    "png": "C:\\Users\\otsil\\Documents\\GitHub\\MAINSTAY-TV\\Content-data\\ara-africa\\spotlight\\ARA-SPOTLIGHT-002\\build_lime\\cap_101.png"
+  },
+  {
+    "t0": 205.32,
+    "t1": 206.86666666666665,
+    "text": "THEN {BADIMO BA MPITSA}",
+    "index": 102,
+    "size": 88,
+    "lines": [
+      "THEN BADIMO",
+      "BA MPITSA"
+    ],
+    "png": "C:\\Users\\otsil\\Documents\\GitHub\\MAINSTAY-TV\\Content-data\\ara-africa\\spotlight\\ARA-SPOTLIGHT-002\\build_lime\\cap_102.png"
+  },
+  {
+    "t0": 206.86666666666665,
+    "t1": 208.79999999999998,
+    "text": "WHEN YOU WANT THE ROOM",
+    "index": 103,
+    "size": 88,
+    "lines": [
+      "WHEN YOU",
+      "WANT THE ROOM"
+    ],
+    "png": "C:\\Users\\otsil\\Documents\\GitHub\\MAINSTAY-TV\\Content-data\\ara-africa\\spotlight\\ARA-SPOTLIGHT-002\\build_lime\\cap_103.png"
+  },
+  {
+    "t0": 208.79999999999998,
+    "t1": 210,
+    "text": "TO GO QUIET.",
+    "index": 104,
+    "size": 88,
+    "lines": [
+      "TO GO QUIET."
+    ],
+    "png": "C:\\Users\\otsil\\Documents\\GitHub\\MAINSTAY-TV\\Content-data\\ara-africa\\spotlight\\ARA-SPOTLIGHT-002\\build_lime\\cap_104.png"
+  },
+  {
+    "t0": 210,
+    "t1": 211.45454545454547,
+    "text": "THREE SONGS. THREE WORLDS.",
+    "index": 105,
+    "size": 88,
+    "lines": [
+      "THREE SONGS.",
+      "THREE WORLDS."
+    ],
+    "png": "C:\\Users\\otsil\\Documents\\GitHub\\MAINSTAY-TV\\Content-data\\ara-africa\\spotlight\\ARA-SPOTLIGHT-002\\build_lime\\cap_105.png"
+  },
+  {
+    "t0": 211.45454545454547,
+    "t1": 214,
+    "text": "ONE ARTIST WHO'S {HERE TO STAY}.",
+    "index": 106,
+    "size": 88,
+    "lines": [
+      "ONE ARTIST",
+      "WHO'S HERE",
+      "TO STAY."
+    ],
+    "png": "C:\\Users\\otsil\\Documents\\GitHub\\MAINSTAY-TV\\Content-data\\ara-africa\\spotlight\\ARA-SPOTLIGHT-002\\build_lime\\cap_106.png"
+  },
+  {
+    "t0": 214,
+    "t1": 215.2,
+    "text": "AGREE OR DISAGREE?",
+    "index": 107,
+    "size": 88,
+    "lines": [
+      "AGREE OR",
+      "DISAGREE?"
+    ],
+    "png": "C:\\Users\\otsil\\Documents\\GitHub\\MAINSTAY-TV\\Content-data\\ara-africa\\spotlight\\ARA-SPOTLIGHT-002\\build_lime\\cap_107.png"
+  },
+  {
+    "t0": 215.2,
+    "t1": 216.39999999999998,
+    "text": "TELL ME WHICH ONE",
+    "index": 108,
+    "size": 88,
+    "lines": [
+      "TELL ME",
+      "WHICH ONE"
+    ],
+    "png": "C:\\Users\\otsil\\Documents\\GitHub\\MAINSTAY-TV\\Content-data\\ara-africa\\spotlight\\ARA-SPOTLIGHT-002\\build_lime\\cap_108.png"
+  },
+  {
+    "t0": 216.39999999999998,
+    "t1": 218,
+    "text": "YOU'D {PRESS FIRST}.",
+    "index": 109,
+    "size": 88,
+    "lines": [
+      "YOU'D PRESS",
+      "FIRST."
+    ],
+    "png": "C:\\Users\\otsil\\Documents\\GitHub\\MAINSTAY-TV\\Content-data\\ara-africa\\spotlight\\ARA-SPOTLIGHT-002\\build_lime\\cap_109.png"
+  }
+]

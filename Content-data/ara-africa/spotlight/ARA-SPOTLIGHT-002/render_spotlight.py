@@ -179,6 +179,29 @@ def draw_words(draw, x: float, baseline: float, words: list[tuple[str, bool]], f
     return x - tracking_px
 
 
+# Scoped exception recorded in DESIGN.md: Artist Spotlight uses lime on ink.
+LIME = {
+    "INK": (13, 15, 12),
+    "BLUE": (198, 255, 58),
+    "SOFT": (214, 255, 130),
+    "PAPER": (246, 248, 240),
+    "BODY": (196, 204, 186),
+    "MUTED": (130, 142, 120),
+    "RULE": (38, 46, 32),
+}
+
+
+def apply_palette(name: str) -> None:
+    """Swap the accent palette at runtime (default blue; lime for Artist Spotlight)."""
+    if name != "lime":
+        return
+    g = globals()
+    for key, value in LIME.items():
+        g[key] = value
+    # draw_words binds paper/blue as default args at import time - repoint them
+    draw_words.__defaults__ = (g["PAPER"], g["BLUE"])
+
+
 def wrap_balanced(words: list[tuple[str, bool]], fnt, max_w: float, tracking_px: float,
                   max_lines: int = 3):
     """Return the fewest-line balanced wrap (list of word-lists) or None."""
@@ -1076,11 +1099,20 @@ def stage_assets():
 
 
 def main():
+    global BUILD, OUT_PATH
     ap = argparse.ArgumentParser(description="Render the ARA AFRICA artist-spotlight 002 video.")
     ap.add_argument("stage", nargs="?", default="all",
                     choices=["assets", "audio", "video", "mux", "all"])
     ap.add_argument("--limit", type=int, default=None, help="debug: render only first N video segments")
+    ap.add_argument("--palette", choices=["blue", "lime"], default="blue",
+                    help="blue (default) or lime (Artist Spotlight exception, separate build dir)")
     args = ap.parse_args()
+
+    if args.palette == "lime":
+        apply_palette("lime")
+        BUILD = os.path.join(HERE, "build_lime")
+        OUT_PATH = os.path.join(HERE, OUT_NAME.replace(".mp4", "-lime.mp4"))
+        os.makedirs(BUILD, exist_ok=True)
 
     if args.stage == "audio":
         validate_timeline()

@@ -84,6 +84,28 @@
       "handle": "@mainstaytv",
       "notes": "Same edit, captions and audio bed as the vertical cut; horizontal Blue on Ink layout: left type column (captions, ghost TV, footer), right 1208x680 footage band, wide chapter and end cards."
     },
+    "lime_renders": {
+      "note": "Artist Spotlight lime exception (DESIGN.md, 2026-12-22). Same edit as the Blue on Ink cuts; the blue renders above are untouched.",
+      "vertical_file": "Content-data/ara-africa/spotlight/ARA-SPOTLIGHT-002/ara-africa-spotlight-3-songs-3-worlds-1080x1920-lime.mp4",
+      "vertical_bytes": 56767296,
+      "youtube_file": "Content-data/ara-africa/spotlight/ARA-SPOTLIGHT-002/ara-africa-spotlight-3-songs-3-worlds-1920x1080-lime.mp4",
+      "youtube_bytes": 65424146,
+      "render_command": "python render_spotlight.py all --palette lime / python render_spotlight_youtube.py all --palette lime"
+    },
+    "graphics_kit": {
+      "folder": "Content-data/ara-africa/spotlight/ARA-SPOTLIGHT-002/graphics",
+      "generator": "tools/make_graphics.py (artist_spotlight)",
+      "surfaces": [
+        "yt-thumbnail-1280x720.png",
+        "shorts-cover-1080x1920.png",
+        "tiktok-cover-1080x1920.png",
+        "ig-story-1080x1920.png",
+        "wa-status-1080x1920.png",
+        "ig-feed-1080x1080.png",
+        "ig-feed-1080x1350.png",
+        "wa-channel-header-1910x1000.png"
+      ]
+    },
     "audio_source": "the artist's own uploads (audio.m4a per song); rights confirmed by ARA AFRICA",
     "voiceover": "none (no TTS); timed on-screen captions follow the script",
     "render_status": "rendered 2026-12-21 from the locked edit plan with real source footage and loudness-matched song beds",
