@@ -569,6 +569,61 @@ def artist_spotlight():
     spot_header()
 
 
+SPOT_SHORTS = [
+    ("3-songs-3-moods-45s", ["3 SONGS,", "3 MOODS"]),
+    ("ba-mpatla-45s", ["BA", "MPATLA"]),
+    ("badimo-ba-mpitsa-45s", ["BADIMO BA", "MPITSA"]),
+    ("kalahari-freestyle-45s", ["KALAHARI", "FREESTYLE"]),
+    ("mosetsana-45s", ["MOSETSANA"]),
+    ("not-real-45s", ["NOT REAL"]),
+]
+SHORTS_OUT = ROOT / "Content-data" / "ara-africa" / "shorts" / "graphics"
+
+
+def spot_cover(name, lines):
+    """1080x1920 short cover: same kit chrome, the short's title as the hero."""
+    W, H = 1080, 1920
+    img = lime_background(W, H)
+    draw = ImageDraw.Draw(img)
+    spot_edge(draw, H)
+    lockup(draw, 72, 76, 26, 16, accent=LIME, label=LIME_SOFT)
+    sw = sticker_width("WATCH NOW", 24)
+    spot_sticker(img, W - 72 - sw, 64, "WATCH NOW", size=24)
+    draw = ImageDraw.Draw(img)
+    draw_ticker(draw, W, 150, h=58, size=30, text=SPOT_TICKER, accent=LIME, text_fill=LIME_INK)
+    rule(draw, 72, 274, 132, h=8, fill=LIME)
+    tracked(draw, (72, 310), "ARTIST SPOTLIGHT · SHORT", font(22, 700), LIME_SOFT, 3.5)
+    f_title = font(46, 900)
+    tracked(draw, (72, 350), "ARA ", f_title, LIME_PAPER, -0.9)
+    tracked(draw, (72 + tracked_width("ARA ", f_title, -0.9), 350), "AFRICA", f_title, LIME, -0.9)
+
+    size = fit_stack_size(draw, lines, W - 144, 240, 130)
+    fnt = font(size, 900)
+    tr = -0.035 * size
+    y = 430
+    for i, line in enumerate(lines):
+        tracked(draw, (68, y), line, fnt, LIME if i == len(lines) - 1 else LIME_PAPER, tr)
+        y += round(size * 0.92)
+    if len(lines) == 1:
+        end = 68 + tracked_width(lines[0], fnt, tr)
+        draw.text((end + 10, y - round(size * 0.92)), ".", font=fnt, fill=LIME)
+    rule(draw, 72, y + 18, 172, h=9, fill=LIME)
+
+    ghost_word(img, "TV", 1016, 1200, 340, fill=LIME_RULE)
+    draw = ImageDraw.Draw(img)
+    spot_footer(draw, 72, 1570, HANDLE_TIKTOK, size=28)  # vertical short: TikTok handle
+    meta = "HERE TO STAY"
+    mw = tracked_width(meta, font(22, 700), 3.5)
+    tracked(draw, (1008 - mw, 1588), meta, font(22, 700), LIME_MUTED, 3.5)
+    save_to(img, SHORTS_OUT, name)
+
+
+def shorts_covers():
+    """One 1080x1920 cover per short, in the Artist Spotlight kit style."""
+    for slug, lines in SPOT_SHORTS:
+        spot_cover(f"{slug}-cover-1080x1920.png", lines)
+
+
 def main():
     logo_wordmark()
     monogram()
@@ -583,6 +638,7 @@ def main():
         highlight_cover(lbl)
     watermark()
     artist_spotlight()
+    shorts_covers()
     print("done")
 
 
