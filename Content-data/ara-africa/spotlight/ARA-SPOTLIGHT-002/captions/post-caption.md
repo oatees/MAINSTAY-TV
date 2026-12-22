@@ -41,10 +41,11 @@ MainStay. New music, with context.
 ## Platform variants
 
 - **TikTok / Reels / Shorts (vertical):** use the title above, the short
-  description, and the footer handle `@mainstaytv267` as in the video.
-- **YouTube:** if this cut also goes out as a horizontal video, switch the footer
-  handle to `@mainstaytv` and re-render the chrome; the vertical MP4 as-is carries
-  `@mainstaytv267`.
+  description, and the footer handle `@mainstaytv267` as in the vertical video
+  (`ara-africa-spotlight-3-songs-3-worlds-1080x1920.mp4`).
+- **YouTube (horizontal):** use the long description and chapter markers below
+  with `ara-africa-spotlight-3-songs-3-worlds-1920x1080.mp4`; its footer carries
+  `@mainstaytv`, per DESIGN.md.
 - **Chapter markers (YouTube description), optional:**
   - 0:00 The TV in the field
   - 0:17 01 Kalahari Freestyle

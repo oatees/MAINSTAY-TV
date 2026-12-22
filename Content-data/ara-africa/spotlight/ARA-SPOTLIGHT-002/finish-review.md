@@ -71,6 +71,59 @@ must never grow into the band or the bottom safe zone.
 
 - "This is do or die" is quoted from YouTube auto-captions; confirm the exact line
   before publishing.
-- @mainstaytv267 is the vertical-delivery handle; switch to @mainstaytv if this cut
-  also goes to YouTube/Reels as horizontal.
+- @mainstaytv267 is the vertical-delivery handle; the YouTube cut uses
+  @mainstaytv per DESIGN.md.
 - Package stays `review` until explicit editor approval.
+
+---
+
+# Finish review - YouTube cut, 1920x1080 (inline, degraded)
+
+disposition: ship
+
+Inputs: same request and locked order; the YouTube artifact
+`ara-africa-spotlight-3-songs-3-worlds-1920x1080.mp4` and its renderer
+`render_spotlight_youtube.py`; captures: 43 frames across every beat in
+`tmp-verify/final_frames_yt/`; the recorded direction contract (inherited from
+the surface brief; the horizontal layout adapts its FIRST VIEWPORT, documented in
+the renderer docstring); craft floor.
+
+## persistence
+
+pass. DESIGN.md is the established world; the package stays `review` with the
+YouTube file recorded under `spotlight.youtube_video`; the footer uses
+`@mainstaytv`, the handle DESIGN.md assigns to YouTube. Probe: 1920x1080, 30 fps,
+h264 + aac 48 kHz, 6705 frames, 223.5 s, -15.6 LUFS / -0.9 dBFS.
+
+## fidelity
+
+- TYPE: match - same Archivo 900 caption voice, scaled to a 496 px column.
+- MATERIAL: match - real footage, flat fills, no faked texture.
+- GROUND: match - ink with the soft blue wash, sampled from frames.
+- Edge bar: adaptation - 14 px DESIGN.md component, kept full height.
+- Ticker: omitted - DESIGN.md scopes the ticker strip to vertical templates;
+  the horizontal keeps the chapter row instead. The line still closes the end card.
+- Composition: adaptation - left type column / right 1208x680 16:9 footage band,
+  mirroring the landscape Top 3 pattern (left type field, right imagery). The
+  Mosetsana source is letterboxed in the band, never cropped.
+- Cards: adaptation - chapter cards re-composed wide (number left, title right on
+  the number's baseline, descriptor on the label line); end card splits hero left
+  and ranked editor-order list right.
+- STORY: match - same beats, same order, same verdict as the vertical cut.
+
+## ceiling
+
+reached for this surface. The world's horizontal devices are all used (lockup,
+sticker, chapter row, caption rule, ghost TV, footer, edge bar, wide cards).
+
+## material_fixes
+
+none. The first pass had the card title colliding with the giant number and the
+end-card ghost running into the outro copy; both were fixed before the final
+render (title x=560, end-card ghost moved to the right field at 260 px).
+
+## keep
+
+The strict split: captions stay in the left column and never touch the footage
+band; the band keeps its 16:9 integrity on every source.
+
